@@ -27,15 +27,15 @@ Create a practical personal interlinear resource for confident participation in 
 
 - The private GitHub repository contains the approved Rashi Tefillin guide, ordinary Sunday service map and first interlinear Shacharit section, linked from the HTML app.
 - The original Maariv MVP v1.0 HTML and Markdown source files are preserved in the archive unchanged.
-- **Weekday Shacharit Amidah:** the working baseline and first usable reader are committed. The reader includes the opening verse, nineteen blessings, concluding personal prayers, congregational Kedushah and Modim DeRabbanan, and seasonal/calendar notes. The text is Chabad-based and the pronunciation layer uses practical Sephardic-style transliteration. Phrase-level glosses are in place; full one-to-one lexical alignment and local-edition comparison remain refinements. The reader is working material, not a locally verified transcript or approved release.
+- **Weekday Shacharit Amidah:** the ordinary weekday prayer-text pass and first phrase-interlinear reader are complete and committed as working material. It includes the opening verse, all nineteen blessings and their signatures, concluding personal prayers, congregational Kedushah and Modim DeRabbanan, and seasonal/calendar guidance. The text is Chabad-based and the pronunciation layer uses practical Sephardic-style transliteration. Glosses are phrase-level rather than token-by-token; that limitation is disclosed. The final source sweep added the missing signature to blessing 15, corrected several transliterations and clarified Chabad-specific Ten Days of Repentance practice. This is a complete ordinary-weekday prayer companion, not a locally verified transcript or formally approved release.
 
 ### Next implementation steps
 
-1. Refine word-by-word glossing blessing by blessing, retaining phrase-level glosses where alignment is genuinely ambiguous.
-2. Check the page in a browser on desktop and mobile, and fix any navigation, layout or accessibility issues.
-3. Add exact seasonal and Ten Days of Repentance alternatives as compact optional variants.
-4. Refine local repetition cues after future visits where useful; local confirmation is not a blocker for standard text and general practice.
-5. Preserve the current approved content and Maariv archive unchanged.
+1. Browser-test the page on desktop and mobile when a suitable browser is available; static checks have passed, but live rendering has not yet been verified.
+2. Add fully typeset seasonal and Ten Days of Repentance variants only if they materially help daily use; the current reader clearly identifies the ordinary text and explains the main changes.
+3. Compare against the exact local Siddur Tehillat Hashem printing when convenient, and refine local repetition cues only where observations reveal a real difference.
+4. Treat word-by-word glossing as a future enrichment, not a blocker to using the completed ordinary weekday prayer text.
+5. Preserve the approved Shema section, Tefillin guide, service map and Maariv archive unchanged.
 
 ## Open questions
 
