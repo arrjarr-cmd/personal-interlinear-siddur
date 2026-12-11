@@ -29,7 +29,64 @@
             "(the) everything."
           ],
           "translation": "Blessed are You, Adonai our God, King of the universe, who forms light and creates darkness, makes peace and creates everything.",
-          "words": null
+          "words": [
+            {
+              "hebrew": "בָּרוּךְ",
+              "gloss": "Blessed"
+            },
+            {
+              "hebrew": "אַתָּה",
+              "gloss": "are You"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "אֱלֹהֵינוּ",
+              "gloss": "our God"
+            },
+            {
+              "hebrew": "מֶלֶךְ",
+              "gloss": "King"
+            },
+            {
+              "hebrew": "הָעוֹלָם,",
+              "gloss": "the universe"
+            },
+            {
+              "hebrew": "יוֹצֵר",
+              "gloss": "forming"
+            },
+            {
+              "hebrew": "אוֹר",
+              "gloss": "light"
+            },
+            {
+              "hebrew": "וּבוֹרֵא",
+              "gloss": "and creating"
+            },
+            {
+              "hebrew": "חֹשֶׁךְ,",
+              "gloss": "darkness"
+            },
+            {
+              "hebrew": "עֹשֶׂה",
+              "gloss": "making"
+            },
+            {
+              "hebrew": "שָׁלוֹם",
+              "gloss": "peace"
+            },
+            {
+              "hebrew": "וּבוֹרֵא",
+              "gloss": "and creating"
+            },
+            {
+              "hebrew": "אֶת־הַכֹּל:",
+              "gloss": "(the) everything."
+            }
+          ]
         },
         {
           "id": "s1-2",
@@ -1171,7 +1228,52 @@
             "Your Name."
           ],
           "translation": "Enlighten our eyes with Your Torah; bind our hearts to Your commandments; and unite our hearts to love and revere Your Name.",
-          "words": null
+          "words": [
+            {
+              "hebrew": "וְהָאֵר",
+              "gloss": "And illuminate"
+            },
+            {
+              "hebrew": "עֵינֵינוּ",
+              "gloss": "our eyes"
+            },
+            {
+              "hebrew": "בְּתוֹרָתֶךָ,",
+              "gloss": "with Your Torah"
+            },
+            {
+              "hebrew": "וְדַבֵּק",
+              "gloss": "and attach"
+            },
+            {
+              "hebrew": "לִבֵּנוּ",
+              "gloss": "our heart"
+            },
+            {
+              "hebrew": "בְּמִצְוֹתֶיךָ,",
+              "gloss": "to Your commandments"
+            },
+            {
+              "hebrew": "וְיַחֵד",
+              "gloss": "and unite"
+            },
+            {
+              "hebrew": "לְבָבֵנוּ",
+              "gloss": "our heart"
+            },
+            {
+              "hebrew": "לְאַהֲבָה",
+              "gloss": "to love"
+            },
+            {
+              "hebrew": "וּלְיִרְאָה",
+              "gloss": "and to revere"
+            },
+            {
+              "hebrew": "אֶת־שְׁמֶךָ:",
+              "gloss": "Your Name."
+            }
+          ]
         },
         {
           "id": "s2-7",
@@ -1542,7 +1644,48 @@
             "Your Name."
           ],
           "translation": "You have drawn us near, our King, to Your great Name in love, so that we may thank You, proclaim Your unity and love Your Name.",
-          "words": null
+          "words": [
+            {
+              "hebrew": "וְקֵרַבְתָּנוּ",
+              "gloss": "And You brought us near"
+            },
+            {
+              "hebrew": "מַלְכֵּנוּ",
+              "gloss": "our King"
+            },
+            {
+              "hebrew": "לְשִׁמְךָ",
+              "gloss": "to Your Name"
+            },
+            {
+              "hebrew": "הַגָּדוֹל",
+              "gloss": "the great"
+            },
+            {
+              "hebrew": "בְּאַהֲבָה,",
+              "gloss": "with love"
+            },
+            {
+              "hebrew": "לְהוֹדוֹת",
+              "gloss": "to give thanks"
+            },
+            {
+              "hebrew": "לְךָ",
+              "gloss": "to You"
+            },
+            {
+              "hebrew": "וּלְיַחֶדְךָ",
+              "gloss": "and to proclaim Your unity"
+            },
+            {
+              "hebrew": "וּלְאַהֲבָה",
+              "gloss": "and to love"
+            },
+            {
+              "hebrew": "אֶת־שְׁמֶךָ:",
+              "gloss": "Your Name."
+            }
+          ]
         },
         {
           "id": "s2-14",
@@ -2037,7 +2180,48 @@
             "to them."
           ],
           "translation": "Take care that your hearts are not enticed, so that you turn aside, serve other gods and bow down to them.",
-          "words": null
+          "words": [
+            {
+              "hebrew": "הִשָּׁמְרוּ",
+              "gloss": "Take care"
+            },
+            {
+              "hebrew": "לָכֶם",
+              "gloss": "for yourselves"
+            },
+            {
+              "hebrew": "פֶּן־יִפְתֶּה",
+              "gloss": "lest"
+            },
+            {
+              "hebrew": "לְבַבְכֶם",
+              "gloss": "be enticed"
+            },
+            {
+              "hebrew": "וְסַרְתֶּם",
+              "gloss": "your heart"
+            },
+            {
+              "hebrew": "וַעֲבַדְתֶּם",
+              "gloss": "and you turn aside"
+            },
+            {
+              "hebrew": "אֱלֹהִים",
+              "gloss": "and serve"
+            },
+            {
+              "hebrew": "אֲחֵרִים",
+              "gloss": "other gods"
+            },
+            {
+              "hebrew": "וְהִשְׁתַּחֲוִיתֶם",
+              "gloss": "and bow down"
+            },
+            {
+              "hebrew": "לָהֶם:",
+              "gloss": "to them."
+            }
+          ]
         },
         {
           "id": "s3-12",
@@ -2067,7 +2251,88 @@
             "to you."
           ],
           "translation": "Then Adonai’s anger will burn against you: He will close the heavens so that there is no rain, the ground will not yield its produce, and you will quickly perish from the good land that Adonai is giving you.",
-          "words": null
+          "words": [
+            {
+              "hebrew": "וְחָרָה",
+              "gloss": "And the anger"
+            },
+            {
+              "hebrew": "אַף־יְיָ",
+              "gloss": "of Adonai"
+            },
+            {
+              "hebrew": "בָּכֶם",
+              "gloss": "will burn"
+            },
+            {
+              "hebrew": "וְעָצַר",
+              "gloss": "against you"
+            },
+            {
+              "hebrew": "אֶת־הַשָּׁמַיִם",
+              "gloss": "and He will restrain"
+            },
+            {
+              "hebrew": "וְלֹא־יִהְיֶה",
+              "gloss": "(the direct-object marker)"
+            },
+            {
+              "hebrew": "מָטָר",
+              "gloss": "the heavens"
+            },
+            {
+              "hebrew": "וְהָאֲדָמָה",
+              "gloss": "and there will not be"
+            },
+            {
+              "hebrew": "לֹא",
+              "gloss": "rain"
+            },
+            {
+              "hebrew": "תִתֵּן",
+              "gloss": "and the ground"
+            },
+            {
+              "hebrew": "אֶת־יְבוּלָהּ",
+              "gloss": "will not give"
+            },
+            {
+              "hebrew": "וַאֲבַדְתֶּם",
+              "gloss": "its produce"
+            },
+            {
+              "hebrew": "מְהֵרָה",
+              "gloss": "and you will perish"
+            },
+            {
+              "hebrew": "מֵעַל",
+              "gloss": "quickly"
+            },
+            {
+              "hebrew": "הָאָרֶץ",
+              "gloss": "from upon"
+            },
+            {
+              "hebrew": "הַטּוֹבָה",
+              "gloss": "the good land"
+            },
+            {
+              "hebrew": "אֲשֶׁר",
+              "gloss": "which"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "נֹתֵן",
+              "gloss": "is giving"
+            },
+            {
+              "hebrew": "לָכֶם:",
+              "gloss": "to you."
+            }
+          ]
         },
         {
           "id": "s3-13",
@@ -3359,7 +3624,32 @@
             "left."
           ],
           "translation": "The waters covered their enemies; not one of them remained.",
-          "words": null
+          "words": [
+            {
+              "hebrew": "וַיְכַסּוּ־מַיִם",
+              "gloss": "And the waters covered"
+            },
+            {
+              "hebrew": "צָרֵיהֶם,",
+              "gloss": "their enemies"
+            },
+            {
+              "hebrew": "אֶחָד",
+              "gloss": "one"
+            },
+            {
+              "hebrew": "מֵהֶם",
+              "gloss": "from them"
+            },
+            {
+              "hebrew": "לֹא",
+              "gloss": "was not"
+            },
+            {
+              "hebrew": "נוֹתָר:",
+              "gloss": "left."
+            }
+          ]
         },
         {
           "id": "s4-14",
@@ -3385,7 +3675,72 @@
             "and enduring."
           ],
           "translation": "For this the beloved ones praised and exalted God; the beloved ones offered melodies, songs and praises, blessings and thanksgivings to the King, the living and enduring God.",
-          "words": null
+          "words": [
+            {
+              "hebrew": "עַל־זֹאת",
+              "gloss": "For this"
+            },
+            {
+              "hebrew": "שִׁבְּחוּ",
+              "gloss": "praised"
+            },
+            {
+              "hebrew": "אֲהוּבִים,",
+              "gloss": "the beloved ones"
+            },
+            {
+              "hebrew": "וְרוֹמְמוּ",
+              "gloss": "and exalted"
+            },
+            {
+              "hebrew": "לָאֵל,",
+              "gloss": "God"
+            },
+            {
+              "hebrew": "וְנָתְנוּ",
+              "gloss": "and offered"
+            },
+            {
+              "hebrew": "יְדִידִים",
+              "gloss": "the beloved ones"
+            },
+            {
+              "hebrew": "זְמִירוֹת",
+              "gloss": "melodies"
+            },
+            {
+              "hebrew": "שִׁירוֹת",
+              "gloss": "songs"
+            },
+            {
+              "hebrew": "וְתִשְׁבָּחוֹת,",
+              "gloss": "and praises"
+            },
+            {
+              "hebrew": "בְּרָכוֹת",
+              "gloss": "blessings"
+            },
+            {
+              "hebrew": "וְהוֹדָאוֹת",
+              "gloss": "and thanksgivings"
+            },
+            {
+              "hebrew": "לַמֶּלֶךְ",
+              "gloss": "to the King"
+            },
+            {
+              "hebrew": "אֵל",
+              "gloss": "God"
+            },
+            {
+              "hebrew": "חַי",
+              "gloss": "living"
+            },
+            {
+              "hebrew": "וְקַיָּם:",
+              "gloss": "and enduring."
+            }
+          ]
         },
         {
           "id": "s4-15",
@@ -3417,7 +3772,96 @@
             "to Him."
           ],
           "translation": "Exalted and uplifted, great and awesome: He brings the arrogant down to earth and raises the lowly to the heights; He brings out prisoners, redeems the humble, helps the needy and answers His people Israel when they cry out to Him.",
-          "words": null
+          "words": [
+            {
+              "hebrew": "רָם",
+              "gloss": "Exalted"
+            },
+            {
+              "hebrew": "וְנִשָּׂא",
+              "gloss": "and uplifted"
+            },
+            {
+              "hebrew": "גָּדוֹל",
+              "gloss": "great"
+            },
+            {
+              "hebrew": "וְנוֹרָא,",
+              "gloss": "and awesome"
+            },
+            {
+              "hebrew": "מַשְׁפִּיל",
+              "gloss": "brings low"
+            },
+            {
+              "hebrew": "גֵּאִים",
+              "gloss": "the arrogant"
+            },
+            {
+              "hebrew": "עֲדֵי־אָרֶץ,",
+              "gloss": "to the earth"
+            },
+            {
+              "hebrew": "וּמַגְבִּיהַּ",
+              "gloss": "and raises high"
+            },
+            {
+              "hebrew": "שְׁפָלִים",
+              "gloss": "the lowly"
+            },
+            {
+              "hebrew": "עַד־מָרוֹם,",
+              "gloss": "to the heights"
+            },
+            {
+              "hebrew": "מוֹצִיא",
+              "gloss": "brings out"
+            },
+            {
+              "hebrew": "אֲסִירִים,",
+              "gloss": "prisoners"
+            },
+            {
+              "hebrew": "פּוֹדֶה",
+              "gloss": "redeems"
+            },
+            {
+              "hebrew": "עֲנָוִים,",
+              "gloss": "the humble"
+            },
+            {
+              "hebrew": "עוֹזֵר",
+              "gloss": "helps"
+            },
+            {
+              "hebrew": "דַּלִּים,",
+              "gloss": "the needy"
+            },
+            {
+              "hebrew": "הָעוֹנֶה",
+              "gloss": "the One who answers"
+            },
+            {
+              "hebrew": "לְעַמּוֹ",
+              "gloss": "His people"
+            },
+            {
+              "hebrew": "יִשְׂרָאֵל",
+              "gloss": "Israel"
+            },
+            {
+              "hebrew": "בְּעֵת",
+              "gloss": "at the time"
+            },
+            {
+              "hebrew": "שַׁוְעָם",
+              "gloss": "they cry out"
+            },
+            {
+              "hebrew": "אֵלָיו:",
+              "gloss": "to Him."
+            }
+          ]
         },
         {
           "id": "s4-16",
