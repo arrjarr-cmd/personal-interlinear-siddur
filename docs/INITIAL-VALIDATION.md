@@ -13,6 +13,8 @@ _Date: 11 December 2026_
 - [x] All four prayer groups are present: Yotzer Or, Ahavat Olam, the three paragraphs of Shema, and Emet Veyatziv.
 - [x] All 70 phrase units have Hebrew, transliteration, ordered glosses and natural translation.
 - [x] Hebrew, transliteration and English visibility controls are present.
+- [x] Section introductions and communal-practice notes are rendered.
+- [x] Each content page includes navigation back to the app home.
 - [x] The original Maariv MVP v1.0 HTML and Markdown files are present in the archive.
 
 ## Word alignment
