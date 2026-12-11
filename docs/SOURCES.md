@@ -52,7 +52,8 @@ The approved Rashi Tefillin guide includes its specific sources, including Alter
 
 ### Sunday Tachanun working baseline (11 December 2026)
 
-- [Sefaria, Weekday Siddur Chabad](https://www.sefaria.org/Weekday_Siddur_Chabad) — primary Chabad siddur index and Shacharit Tachnun section. The browser-readable page exposes the contents and links; the full text was cross-checked through the Chabad nusach witness below.
+- [Sefaria, Weekday Siddur Chabad](https://www.sefaria.org/Weekday_Siddur_Chabad) — primary Chabad siddur index.
+- [Sefaria, Weekday Siddur Chabad, Shacharit, Tachnun](https://www.sefaria.org/Weekday_Siddur_Chabad,_Shacharit,_Tachnun) — direct section reference. The browser-readable page exposes the section identity; its full reader text was cross-checked through the Chabad nusach witness below.
 - [Kvius, Nusach Ari (Chabad), Tachnun](https://kvius.com/siddur/chabad/7/) — full Chabad Tachnun sequence and Hebrew text witness. Kvius identifies its Hebrew source as Wikisource and its English translation as Sefaria Community Translation; treated as a corroborating siddur transcription, not as a Chabad institutional ruling.
 - [Chabad.org, Tachanun — The penitential prayers](https://www.chabad.org/library/article_cdo/aid/5776805/jewish/Tachanun.htm) — Chabad's four landmarks, minyan requirement for the Thirteen Attributes, Psalm 25 custom, Monday/Thursday extension and Chabad-specific omission dates.
 - [Chabad.org, Chapter 4: Tefillin](https://www.chabad.org/library/article_cdo/aid/2317443/jewish/Chapter-4-Tefillin.htm) — explicit Chabad instruction to rest the head on the right arm during Shacharit Tachanun and the left arm during Minchah.
