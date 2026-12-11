@@ -12,6 +12,10 @@ Meaningful project, content and application changes are recorded here.
 - The first working pass uses phrase-level glosses and natural translations; full word-by-word alignment and local edition comparison remain explicit refinements.
 - Cross-checked the weekday text against Sefaria's Chabad siddur witness and practical repetition guidance against Chabad.org.
 
+- Final source sweep: added the missing concluding signature **מַצְמִיחַ קֶרֶן יְשׁוּעָה** to blessing 15, corrected transliterations in blessings 4, 7 and 19, and clarified Chabad-specific Ten Days of Repentance insertions and endings.
+- Cross-checked the complete weekday sequence and seasonal wording against Chabad.org's *Transliteration of the Weekday Amidah* and the Ten Days additions against Shulchan Aruch HaRav, chapter 582.
+- Marked the ordinary weekday Amidah prayer-text pass complete as working material; phrase-level glossing and unperformed live browser testing remain clearly disclosed.
+
 ## Earlier project history
 
 - Created the private GitHub repository foundation.
