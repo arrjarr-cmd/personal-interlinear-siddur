@@ -1,9 +1,9 @@
-<!-- Approval record: User approved this section on 2026-11-27. Source file was the review draft dated 2026-11-27; text is preserved verbatim here. -->
+<!-- Approval record: User wholeheartedly approved this section on 2026-11-27. Prayer text and editorial content are preserved from the original review file; only this status metadata is clarified. -->
 
 # Personal Interlinear Siddur
 ## Weekday Chabad Shacharit: Shema and its Blessings
 
-**Review draft — not yet approved for the cumulative master**  
+**Approved section — user approval recorded 27 November 2026.**  
 **Scope:** Yotzer Or · Ahavat Olam · the three paragraphs of Shema · the complete blessing after Shema, ending at Ga’al Yisrael.
 
 This draft uses the Chabad weekday text represented by Sefaria’s *Weekday Siddur Chabad*, checked against the Chabad online siddur material and the Alter Rebbe’s *Shulchan Aruch*. The large blue bilingual *Siddur Tehillat Hashem* used at the Manchester minyan remains the provisional local reference; its exact printing has not yet been checked against this transcription. That comparison is an open local check, not a reason to delay this first learning draft.
@@ -1057,4 +1057,4 @@ Recite Emet Veyatziv through its final blessing, **בָּרוּךְ אַתָּה
 
 **Open local check (not a blocker):** compare the pointed Hebrew and any minor paragraph/typographic differences against the exact printing of the large blue bilingual *Siddur Tehillat Hashem* used at the Manchester minyan. In particular, confirm how that edition visually handles the joined **אֱמֶת** and the pause before **וְיַצִּיב**, and whether the local prayer leader follows the common Chabad spoken cue described above.
 
-**Status:** first complete review draft. It has not been added to the cumulative master and no new project release is implied. Approval or corrections should come before incorporation.
+**Historical draft note (superseded):** When this source file was first prepared, it was a review draft and had not yet been approved for the cumulative master. The user subsequently approved the complete section on 27 November 2026. The original prayer text and editorial content have been preserved.
