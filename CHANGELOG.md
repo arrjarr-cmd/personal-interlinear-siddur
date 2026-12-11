@@ -14,3 +14,6 @@ Meaningful project, content and application changes are recorded here.
 - Added structured prayer data and a toggleable interlinear reader containing 70 phrase units.
 - Added the ordinary Sunday Chabad Shacharit service map and its mobile HTML view.
 - Replaced the initial placeholder landing page with navigation to the three usable sections.
+
+- Preserved the original Maariv MVP v1.0 HTML and Markdown files in the archive.
+- Added validated word-by-word display for 55 of the 70 phrase units; 15 source phrases retain ordered gloss lists where source token counts do not support a safe one-to-one pairing.
