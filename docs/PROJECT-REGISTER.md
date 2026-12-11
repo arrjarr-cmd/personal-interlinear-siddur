@@ -1,0 +1,42 @@
+# Project Register
+
+_Last updated: 2026-12-11_
+
+## Purpose
+
+Create a practical personal interlinear resource for confident participation in the user's ordinary Sunday Chabad weekday Shacharit and Rashi Tefillin gathering.
+
+## Approved milestones
+
+| Item | Status | Notes |
+|---|---|---|
+| Weekday Maariv MVP v1.0 | Complete; preserved | Earlier separate project milestone. Do not merge its Ashkenazi text into Chabad Shacharit. |
+| Chabad Rashi Tefillin Guide v1.0 | Approved | Standalone practical guide. Local minyan uses Rashi Tefillin only. |
+| Ordinary Sunday Chabad Shacharit service map | Approved | Ordinary weekday baseline; special-day variations kept separate. |
+| First interlinear Shacharit section | Approved | Yotzer Or, Ahavat Olam, all three paragraphs of Shema, and Emet Veyatziv. Approved 2026-11-27. |
+
+## Local practice and edition
+
+- Communal siddur: large blue bilingual Siddur Tehillat Hashem.
+- Exact edition/printing: not yet confirmed.
+- Page numbers: not yet recorded; app must not depend on them.
+- Local Tefillin practice observed: Rashi only; no Rabbeinu Tam sequence.
+- Further local service customs: continue observing over additional Sundays; record only when confirmed.
+
+## Active work
+
+1. Establish repository and preserve project documentation.
+2. Build a simple responsive HTML application shell.
+3. Transfer the approved Tefillin guide, service map and interlinear section into structured, verified content.
+4. Continue developing remaining ordinary Sunday Shacharit sections in service order.
+5. Confirm the local siddur printing and genuinely relevant local customs as opportunities arise.
+
+## Open questions
+
+- Exact Siddur Tehillat Hashem edition/printing.
+- Local cues and customs not yet observed sufficiently to confirm.
+- Full verified pointed text and interlinear data for Shacharit sections not yet approved.
+
+## Release policy
+
+A release represents a reviewed, usable milestone. Drafting, discussing or transferring material does not automatically justify a version increment. Preserve prior releases and record material changes in CHANGELOG.md.
