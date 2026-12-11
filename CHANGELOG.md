@@ -2,10 +2,15 @@
 
 Meaningful project, content and application changes are recorded here.
 
-## 2026-12-11 — Amidah working baseline
+## 2026-12-11 — Weekday Amidah working reader
 
-- Added `docs/AMIDAH-WORKING-BASELINE.md`, recording the weekday nineteen-blessing structure, Chabad wording checkpoints, seasonal/calendar variants, minyan participation and editorial plan.
-- Established the practical workflow distinction between committed working material and locally confirmed/approved content. Unconfirmed local details are follow-up refinements, not blockers to useful progress.
+- Added `content/shacharit/amidah.html`, a standalone reader for the weekday nineteen-blessing Chabad Amidah.
+- Included the opening verse, all nineteen blessings, the closing personal prayers, congregational Kedushah with prayer-leader cues, and Modim DeRabbanan.
+- Added winter Gevurot wording, the diaspora winter rain request, and orientation notes for common calendar insertions.
+- Added independent Hebrew, transliteration and English display controls, responsive layout and a Hebrew size control.
+- Linked the Amidah from the home page and updated the Shacharit content guide and project register.
+- The first working pass uses phrase-level glosses and natural translations; full word-by-word alignment and local edition comparison remain explicit refinements.
+- Cross-checked the weekday text against Sefaria's Chabad siddur witness and practical repetition guidance against Chabad.org.
 
 ## Earlier project history
 
