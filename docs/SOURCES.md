@@ -53,3 +53,7 @@ The approved Rashi Tefillin guide includes its specific sources, including Alter
 ### Local practice
 
 The local communal Siddur Tehillat Hashem remains the practical reference. Its exact edition/printing has not yet been confirmed; do not infer page numbers or unobserved local customs.
+## Weekday Amidah final audit — 11 December 2026
+
+- [Chabad.org — Transliteration of the Weekday Amidah](https://www.chabad.org/library/article_cdo/aid/867673/jewish/Transliteration.htm) — final line-by-line witness for the ordinary weekday text, seasonal substitutions, the nineteen blessing signatures, and the Ten Days of Repentance insertions. Used to restore the missing signature in blessing 15 and to clarify Chabad's ordinary endings.
+- [Alter Rebbe, Shulchan Aruch HaRav, Chapter 582](https://www.chabad.org/library/article_cdo/aid/3376113/jewish/Shulchan-Aruch-Chapter-582-Order-of-Prayers-During-the-Ten-Days-of-Repentance-and-Rosh-HaShanah.htm) — primary halachic reference for the four Ten Days additions within the Amidah.
