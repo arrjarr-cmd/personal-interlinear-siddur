@@ -28,3 +28,17 @@ Consult as relevant:
 ## Source log
 
 Specific editions, URLs, page references and consultation dates should be added as individual sections are verified. Do not invent bibliographic details.
+
+## Sources used in the initial Chabad Shacharit build
+
+### Shacharit sequence and practice
+- [Sefaria, Weekday Siddur Chabad](https://www.sefaria.org/Weekday_Siddur_Chabad) — primary online Chabad siddur witness and section order.
+- [Kvius, Nusach Ari (Chabad)](https://kvius.com/siddur/chabad/) — Alter Rebbe siddur contents and weekday Shacharit sequence.
+- [Alter Rebbe, Shulchan Aruch HaRav, Orach Chaim 51](https://www.chabad.org/library/article_cdo/aid/3285916/jewish/Shulchan-Aruch-Chapter-51-Laws-Relating-to-Prayers-from-Baruch-SheAmar-until-Yishtabach.htm) — Pesukei Dezimra.
+- The approved interlinear source document records the textual witness and the distinction between the Chabad morning wording אַהֲבַת עוֹלָם and alternative liturgical forms.
+
+### Tefillin
+The approved Rashi Tefillin guide includes its specific sources, including Alter Rebbe, Shulchan Aruch HaRav, Orach Chaim 25, 34 and 61, and relevant Chabad.org practical guidance. See `content/tefillin-guide-v1.0.html`.
+
+### Local practice
+The local communal Siddur Tehillat Hashem remains the practical reference. Its exact edition/printing has not yet been confirmed; do not infer page numbers or unobserved local customs.
