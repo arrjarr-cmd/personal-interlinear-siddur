@@ -25,6 +25,9 @@ Create a practical personal interlinear resource for confident participation in 
 
 ## Active work
 
+- The private GitHub repository is established. The approved Rashi Tefillin guide, ordinary Sunday service map and first interlinear Shacharit section have been transferred into the repository and linked from the HTML app.
+- The original Maariv MVP v1.0 HTML and Markdown source files have been copied into the archive unchanged.
+
 1. Establish repository and preserve project documentation.
 2. Build a simple responsive HTML application shell.
 3. Transfer the approved Tefillin guide, service map and interlinear section into structured, verified content.
