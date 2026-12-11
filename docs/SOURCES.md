@@ -61,6 +61,16 @@ The approved Rashi Tefillin guide includes its specific sources, including Alter
 - [Chabad.org, Minyan: The Prayer Quorum](https://www.chabad.org/parshah/article_cdo/aid/1178873/jewish/Minyan-The-Prayer-Quorum.htm) — Thirteen Attributes among prayers requiring a minyan.
 - [Chabad.org, Why Is Tachanun Longer on Mondays and Thursdays?](https://www.chabad.org/library/article_cdo/aid/3248625/jewish/Why-Is-Tachanun-Longer-on-Mondays-and-Thursdays.htm) — explanation of the longer Monday/Thursday supplications.
 
+### Ashrei and Uva Letzion working baseline (11 December 2026)
+
+- [Sefaria, Weekday Siddur Chabad, Shacharit, Ashrei Uva LeZion](https://www.sefaria.org/Weekday_Siddur_Chabad,_Shacharit,_Ashrei_Uva_LeZion) — direct primary Chabad siddur section reference.
+- [Kvius, Nusach Ari (Chabad), Ashrei Uva LeZion](https://kvius.com/siddur/chabad/9/) — full pointed Hebrew sequence, including Ashrei, Lamnatzeach, Uva Letzion/Kedushah de-Sidra and the Kaddish Shalem label. Kvius identifies its Hebrew source as Wikisource and its English translation as Sefaria Community Translation; treated as a corroborating siddur transcription, not an institutional ruling.
+- [Chabad.org, Siddur Illuminated by Chassidus — Weekday Shacharis](https://www.chabad.org/torah-texts/1627773/Online-Siddur-with-Commentary/) — Chabad-published siddur contents identify Ashrei and Uva Letzion as the relevant post-Tachanun Shacharit sections.
+- [Shulchan Aruch, Orach Chaim 132:1](https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.132.1) — Kedushah de-Sidra, Aramaic translation and individual recitation. The relevant siman 132 is not present in the surviving Alter Rebbe Shulchan Aruch; do not attribute this siman's ruling to him.
+- [Shulchan Aruch, Orach Chaim 132:2](https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.132.2) — the instruction not to leave before Kedushah de-Sidra and the adjacent post-prayer order.
+- [Mishnah Berurah Digest, Orach Chaim 132:1](https://mishnaberurayomi.org/pdf_digest/Chelek_2/0305_Siman_132_Seif_1.pdf) — concise explanation of individual recitation, preference to say the Hebrew verses with the congregation, and quiet Aramaic translation; used as explanatory secondary guidance, not as Chabad-specific custom.
+- [Peninei Halakhah, Prayer 23:2](https://www.sefaria.org/Peninei_Halakhah%2C_Prayer.23.2) — comparative note on individual recitation and the widespread sitting custom; not treated as a binding Chabad ruling.
+
 ### Local practice
 
-The local communal Siddur Tehillat Hashem remains the practical reference. Its exact edition/printing has not yet been confirmed; do not infer page numbers or unobserved local customs.
+The local communal Siddur Tehillat Hashem remains the practical reference. Its exact edition/printing has not been confirmed; do not infer page numbers or unobserved local customs.
