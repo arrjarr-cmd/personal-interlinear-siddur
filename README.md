@@ -1,0 +1,45 @@
+# Personal Interlinear Siddur
+
+A personal, mobile-friendly learning and prayer companion for **ordinary Sunday Chabad weekday Shacharit and Rashi Tefillin**.
+
+## Guiding principle
+
+Build the minimum viable siddur that helps me participate confidently in my actual Chabad service. Keep the text accurate, the interface calm and practical, and the project small enough to maintain.
+
+## Liturgical and learning conventions
+
+- Follow Chabad-Lubavitch weekday practice and the Nusach HaAri tradition as arranged by the Alter Rebbe.
+- Preserve the Chabad Hebrew text, spelling, pointing and word order.
+- Use practical Sephardic pronunciation and consistent Latin-letter transliteration.
+- Display Hebrew with full niqqud.
+- Provide word-by-word English glosses and natural translations.
+- Distinguish individual recitation, congregational responses, prayer-leader material and minyan-dependent passages.
+- Keep special-day variations separate from the ordinary Sunday baseline.
+- Do not make the app depend on page numbers.
+
+## Current scope
+
+1. Practical Rashi Tefillin guide for the local Sunday gathering.
+2. Ordinary Sunday Chabad Shacharit service map.
+3. Interlinear prayer text with independently toggleable Hebrew, transliteration and English glosses.
+4. A simple responsive HTML application.
+
+The local communal siddur is a large blue bilingual **Siddur Tehillat Hashem**. Exact edition/printing and some local customs remain to be confirmed. The local minyan uses Rashi Tefillin only; no Rabbeinu Tam sequence is part of the current practical scope.
+
+## Repository structure
+
+- `index.html` — application entry point.
+- `docs/` — project register, sources, customs and editorial decisions.
+- `content/` — structured prayer and guide content as it is verified and approved.
+- `archive/maariv-v1.0/` — preserved earlier Maariv milestone; not part of Chabad Shacharit.
+- `CHANGELOG.md` — meaningful project and application changes.
+
+## Editorial workflow
+
+For each new prayer section: verify Chabad source and sequence; record relevant customs/variants; prepare pointed Hebrew, Sephardic transliteration, word glosses and natural translation; review communal instructions; then obtain approval before adding it to the cumulative master.
+
+Do not treat a draft as approved or create a release merely because material has been discussed. Preserve approved material and earlier releases.
+
+## Status
+
+The Rashi Tefillin guide v1.0, ordinary Sunday service map and first interlinear section (Yotzer Or, Ahavat Olam, the three paragraphs of Shema, and Emet Veyatziv) have been approved. The application shell is being established; full verified content integration is the next stage.
