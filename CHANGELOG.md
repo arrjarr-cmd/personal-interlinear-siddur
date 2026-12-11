@@ -2,6 +2,17 @@
 
 Meaningful project, content and application changes are recorded here.
 
+## 2026-12-11 — Ashrei and Uva Letzion working reader
+
+- Added `content/shacharit/ashrei-uva-letzion.html`, a standalone responsive interlinear reader.
+- Included the full Ashrei frame and Psalm 145, Lamnatzeach (Psalm 20) for a Tachanun day, Uva Letzion, the Hebrew biblical verses and Aramaic renderings of Kedushah de-Sidra, the following verses and supplications, and the Kaddish Shalem handover.
+- Added independent Hebrew, transliteration and English display controls, responsive layout, Hebrew size control, communal cues and compact special-day notes.
+- Distinguished Kedushah de-Sidra from the responsive Kedushah of the Amidah repetition; explained individual recitation and the quiet Aramaic translation.
+- Recorded an important source limitation: Orach Chaim 132 is not present in the surviving Alter Rebbe Shulchan Aruch. The individual-recitation rule is therefore attributed to Shulchan Aruch 132 and its glosses, not to the Alter Rebbe.
+- Linked the reader from the home page and updated the Shacharit content guide, project register and sources log.
+- Cross-checked the order and pointed Hebrew against Sefaria's Weekday Siddur Chabad, Kvius's Chabad siddur transcription, and Chabad.org's weekday Shacharit siddur contents; checked Kedushah de-Sidra practice against Shulchan Aruch 132 and explanatory sources.
+- Committed as working material, not formally approved. Exact local Siddur Tehillat Hashem printing, local posture and pacing remain unverified. Browser rendering was not available for live testing.
+
 ## 2026-12-11 — Sunday Chabad Tachanun working reader
 
 - Added `content/shacharit/tachanun-sunday.html`, a standalone responsive reader for ordinary Sunday Chabad Tachanun.
