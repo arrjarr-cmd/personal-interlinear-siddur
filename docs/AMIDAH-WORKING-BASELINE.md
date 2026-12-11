@@ -117,4 +117,5 @@ Do not wait for local page numbers or unobserved local cues. Mark genuinely loca
 
 - The exact local Siddur Tehillat Hashem edition/printing has not been identified.
 - Local posture and small congregational customs during the repetition remain unconfirmed.
-- The complete pointed text and full interlinear glosses must still be prepared as the next content task.
+- The first complete pointed-text reader is now committed at `content/shacharit/amidah.html`. It includes phrase-level glosses and natural translations; one-to-one lexical alignment remains a staged refinement.
+- Compare the working reader against the local Siddur Tehillat Hashem printing when practical, correcting any genuine textual differences without holding up use.
