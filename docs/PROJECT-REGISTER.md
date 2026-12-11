@@ -16,7 +16,7 @@ Create a practical personal interlinear resource for confident participation in 
 | First interlinear Shacharit section | Approved | Yotzer Or, Ahavat Olam, all three paragraphs of Shema, and Emet Veyatziv. Approved 2026-11-27. |
 | Weekday Shacharit Amidah | Working reader complete | Ordinary weekday prayer-text pass and phrase-level reader committed; not formally approved or locally edition-checked. |
 | Sunday Chabad Tachanun | Working reader committed | Ordinary Sunday sequence, practical posture and communal cues; awaiting user review and local edition comparison. |
-| Ashrei and Uva Letzion | Working reader committed | Ashrei, Lamnatzeach, Uva Letzion/Kedushah de-Sidra, special-day notes and Kaddish Shalem handover; awaiting user review and local edition comparison. |
+| Ashrei and Uva Letzion | Working reader committed | Ashrei, Lamnatzeach, Uva Letzion/Kedushah de-Sidra, special-day notes and Kaddish Shalem handover; awaiting user review and local edition comparison. |\n| Sunday Song of the Day and Hoshieinu | Working reader committed | Tefillah LeDavid, Beit Yaakov, Psalm 124, Sunday Psalm 24, Hoshieinu and Kaddish/Kaveh handover; awaiting user review and local edition comparison. |
 
 ## Local practice and edition
 
@@ -40,10 +40,10 @@ Create a practical personal interlinear resource for confident participation in 
 1. Browser-test the pages on desktop and mobile when a suitable browser is available; static source checks are possible, but live rendering has not yet been verified.
 2. Compare the Tachanun and Ashrei/Uva Letzion readers with the exact local Siddur Tehillat Hashem printing when convenient; page numbers and local pacing remain unknown.
 3. Observe the actual local posture and pacing during another Sunday; follow the prayer leader where local practice is unconfirmed.
-4. Continue with the Song of the Day and its immediate transition after Kaddish Shalem, using the approved service map.
+4. Compare the Song of the Day and Hoshieinu reader with the exact local Siddur Tehillat Hashem printing when convenient; confirm the Kaddish/Kaveh handover in the room.
 5. Preserve the approved Shema section, Tefillin guide, service map and Maariv archive unchanged.
 
-## Open questions
+- **Sunday Song of the Day and Hoshieinu:** added `content/shacharit/song-of-day-sunday.html` and linked it from the home page. Covers Tefillah LeDavid (Psalm 86), Beit Yaakov and associated verses, Psalm 124, Sunday Psalm 24, Hoshieinu and the Kaddish/Kaveh handover. The ordinary Sunday sequence is working material, not formally approved.\n\n## Open questions
 
 - Exact Siddur Tehillat Hashem edition/printing.
 - Local Tachanun pacing, face-covering custom, and any local omissions.
