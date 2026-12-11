@@ -28,17 +28,16 @@ Create a practical personal interlinear resource for confident participation in 
 - The private GitHub repository is established. The approved Rashi Tefillin guide, ordinary Sunday service map and first interlinear Shacharit section have been transferred into the repository and linked from the HTML app.
 - The original Maariv MVP v1.0 HTML and Markdown source files have been copied into the archive unchanged.
 
-1. Establish repository and preserve project documentation.
-2. Build a simple responsive HTML application shell.
-3. Transfer the approved Tefillin guide, service map and interlinear section into structured, verified content.
-4. Continue developing remaining ordinary Sunday Shacharit sections in service order.
-5. Confirm the local siddur printing and genuinely relevant local customs as opportunities arise.
+1. Review the initial app on desktop and the user's Android handset; make only practical usability corrections.
+2. Continue building the next Shacharit prayer sections in service order, verifying Chabad text before adding them.
+3. Confirm the local Siddur Tehillat Hashem printing and genuinely relevant local customs as opportunities arise.
+4. Preserve the current approved content and Maariv archive unchanged.
 
 ## Open questions
 
 - Exact Siddur Tehillat Hashem edition/printing.
 - Local cues and customs not yet observed sufficiently to confirm.
-- Full verified pointed text and interlinear data for Shacharit sections not yet approved.
+- Verified pointed text and interlinear data for Shacharit sections beyond the first approved unit.
 
 ## Release policy
 
