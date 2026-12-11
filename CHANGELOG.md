@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-11 — Sunday Song of the Day and Hoshieinu working reader
+
+- Added `content/shacharit/song-of-day-sunday.html`, a standalone responsive interlinear reader for the ordinary Sunday Chabad sequence after Uva Letzion.
+- Included Tefillah LeDavid (Psalm 86), Beit Yaakov and its accompanying verses, Shir HaMa’alot (Psalm 124), the Sunday Song of the Day (Psalm 24), and Hoshieinu.
+- Explained that Tefillah LeDavid is omitted when Tachanun is omitted; Hoshieinu follows the daily psalm throughout the year.
+- Added independent Hebrew, transliteration and English controls, adjustable Hebrew size, communal cues and the Kaddish/Kaveh handover.
+- Cross-checked the pointed Hebrew and order against Kvius’s Chabad siddur transcription and Chabad.org’s conclusion-of-Shacharis guidance. Kaddish placement is identified as a local-sequence check rather than overstated as uniform.
+- Linked the reader from the home page and updated the Shacharit content guide, project register and sources log.
+- Committed as working material, not formally approved; exact local Siddur Tehillat Hashem printing and local Kaddish pacing remain unverified. Browser rendering was not available for live testing.
+
+
 Meaningful project, content and application changes are recorded here.
 
 ## 2026-12-11 — Ashrei and Uva Letzion working reader
