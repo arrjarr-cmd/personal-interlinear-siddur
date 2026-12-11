@@ -74,3 +74,10 @@ The approved Rashi Tefillin guide includes its specific sources, including Alter
 ### Local practice
 
 The local communal Siddur Tehillat Hashem remains the practical reference. Its exact edition/printing has not been confirmed; do not infer page numbers or unobserved local customs.
+
+### Sunday Song of the Day and Hoshieinu working baseline (11 December 2026)
+
+- [Kvius, Nusach Ari (Chabad), Song of the Day](https://kvius.com/siddur/chabad/10/) — pointed Hebrew witness for Tefillah LeDavid, Beit Yaakov and accompanying verses, Shir HaMa’alot, the Sunday Psalm 24, Hoshieinu and the following Kaddish marker. Kvius identifies its Hebrew source as Wikisource and its English translation as Sefaria Community Translation; used as a corroborating siddur transcription, not an institutional ruling.
+- [Chabad.org, The Conclusion of Shacharis](https://www.chabad.org/library/article_cdo/aid/4153543/jewish/The-Conclusion-of-Shacharis.htm) — Chabad-specific guidance that Hoshieinu follows Shir Shel Yom throughout the year; discusses Kaddish after Shir Shel Yom, Kaveh and Aleinu, and special additions after the daily psalm.
+- [Shulchan Aruch HaRav.com, Chapter 33: Ashrei-Aleinu](https://shulchanaruchharav.com/halacha/summary-of-laws/chapter-33-ashrei-aleinu) — secondary practical summary of the post-Uva Letzion order and Kaddish stages; used as a cross-check, not as a substitute for the Alter Rebbe’s siddur.
+- [Sefaria, Weekday Siddur Chabad](https://www.sefaria.org/Weekday_Siddur_Chabad) — table of contents confirms Song of the Day, Mourner’s Kaddish, Kaveh and Aleinu as distinct concluding sections.
