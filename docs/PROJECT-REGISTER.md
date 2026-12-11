@@ -16,6 +16,7 @@ Create a practical personal interlinear resource for confident participation in 
 | First interlinear Shacharit section | Approved | Yotzer Or, Ahavat Olam, all three paragraphs of Shema, and Emet Veyatziv. Approved 2026-11-27. |
 | Weekday Shacharit Amidah | Working reader complete | Ordinary weekday prayer-text pass and phrase-level reader committed; not formally approved or locally edition-checked. |
 | Sunday Chabad Tachanun | Working reader committed | Ordinary Sunday sequence, practical posture and communal cues; awaiting user review and local edition comparison. |
+| Ashrei and Uva Letzion | Working reader committed | Ashrei, Lamnatzeach, Uva Letzion/Kedushah de-Sidra, special-day notes and Kaddish Shalem handover; awaiting user review and local edition comparison. |
 
 ## Local practice and edition
 
@@ -32,20 +33,22 @@ Create a practical personal interlinear resource for confident participation in 
 - The original Maariv MVP v1.0 HTML and Markdown source files are preserved in the archive unchanged.
 - **Weekday Shacharit Amidah:** the ordinary weekday prayer-text pass and first phrase-interlinear reader are complete and committed as working material. It includes the opening verse, all nineteen blessings and their signatures, concluding personal prayers, congregational Kedushah and Modim DeRabbanan, and seasonal/calendar guidance. The text is Chabad-based and the pronunciation layer uses practical Sephardic-style transliteration. Glosses are phrase-level rather than token-by-token; that limitation is disclosed. Do not reopen the ordinary text pass unnecessarily.
 - **Sunday Tachanun:** added `content/shacharit/tachanun-sunday.html` and linked it from the home page. The reader covers Vidui/Ashamnu, El Erech Apayim, minyan-dependent Thirteen Attributes, Rachum VeChanun, Psalm 25, the short daily Avinu Malkeinu, Ve'anachnu Lo Neda and the Half-Kaddish handover. It explicitly excludes the longer Monday/Thursday supplications from the Sunday baseline. It is working material, not formally approved.
+- **Ashrei and Uva Letzion:** added `content/shacharit/ashrei-uva-letzion.html` and linked it from the home page. The working sequence includes the full Ashrei frame and Psalm 145, Lamnatzeach for Tachanun days, Uva Letzion and Kedushah de-Sidra (Hebrew and Aramaic), the closing verses, and the Kaddish Shalem handover. The reader explains solo recitation, the quiet Aramaic rendering, and the distinction from the Amidah's responsive Kedushah. It is working material, not formally approved.
 
 ## Next implementation steps
 
 1. Browser-test the pages on desktop and mobile when a suitable browser is available; static source checks are possible, but live rendering has not yet been verified.
-2. Compare the new Tachanun reader with the exact local Siddur Tehillat Hashem printing when convenient; page numbers and local pacing remain unknown.
-3. Observe the actual local posture, face-covering and pace during another Sunday; the right-arm Shacharit practice itself is independently confirmed in Chabad guidance.
-4. Continue with Ashrei and Uva Letzion, the next section in the approved service map.
+2. Compare the Tachanun and Ashrei/Uva Letzion readers with the exact local Siddur Tehillat Hashem printing when convenient; page numbers and local pacing remain unknown.
+3. Observe the actual local posture and pacing during another Sunday; follow the prayer leader where local practice is unconfirmed.
+4. Continue with the Song of the Day and its immediate transition after Kaddish Shalem, using the approved service map.
 5. Preserve the approved Shema section, Tefillin guide, service map and Maariv archive unchanged.
 
 ## Open questions
 
 - Exact Siddur Tehillat Hashem edition/printing.
-- Local Tachanun pacing, whether the congregation covers the face with tallit or another garment, and any local omissions.
-- Local placement of customary Kaddishim; compare only when practical.
+- Local Tachanun pacing, face-covering custom, and any local omissions.
+- Whether the congregation sits or stands for Kedushah de-Sidra; local practice not yet observed.
+- Exact placement of customary Kaddishim and the Sunday Song of the Day handover.
 
 ## Release and working-draft policy
 
