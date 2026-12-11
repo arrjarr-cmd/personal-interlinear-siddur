@@ -1000,3 +1000,61 @@ The redeemed sang a new song to Your great Name on the shore of the sea. Togethe
 ### The closing declaration and blessing
 
 **Hebrew**  
+וְנֶאֱמַר, גֹּאֲלֵנוּ יְיָ צְבָאוֹת שְׁמוֹ, קְדוֹשׁ יִשְׂרָאֵל:
+
+**Transliteration**  
+Ve-ne'emar: go'alenu Adonai Tzeva'ot shemo, Kedosh Yisrael.
+
+**Word glosses, in order**  
+And it is said; our Redeemer; Adonai; of Hosts; is His Name; the Holy One; of Israel.
+
+**Natural translation**  
+And it is said: “Our Redeemer—Adonai of Hosts is His Name, the Holy One of Israel.”
+
+**Hebrew**  
+בָּרוּךְ אַתָּה יְיָ, גָּאַל יִשְׂרָאֵל:
+
+**Transliteration**  
+Barukh attah Adonai, ga'al Yisrael.
+
+**Word glosses, in order**  
+Blessed; are You; Adonai; who redeemed; Israel.
+
+**Natural translation**  
+Blessed are You, Adonai, who has redeemed Israel.
+
+---
+
+# Practical service cues
+
+## Following the prayer leader
+
+- **Yotzer Or:** the angelic **קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ** and **בָּרוּךְ כְּבוֹד יְיָ מִמְּקוֹמוֹ** are part of the first blessing. They are not the minyan-dependent Kedushah of the Amidah. The Alter Rebbe rules that this descriptive Kedushah may be recited by an individual; with the congregation, join the verses as your community does. 
+- **Ahavat Olam:** finish the blessing and move straight into Shema. Do not answer Amen between Ahavat Olam and Shema.
+- **First verse of Shema:** say it audibly and with intention; cover the eyes with the right hand. Say **בָּרוּךְ שֵׁם** quietly.
+- **The three paragraphs:** recite all three yourself, following the prayer leader's pace. The prayer leader does not replace your own recitation of Shema.
+
+## The final three words and the 248-word arrangement
+
+The traditional Shema arrangement is counted as 245 words. The first **אֱמֶת** of the following blessing is joined to the end of the Shema, and the prayer leader's repeated three words **יְיָ אֱלֹהֵיכֶם אֱמֶת** supply the count of 248 for those listening.
+
+**When praying with a minyan:** finish the final verse quietly with **אֲנִי יְיָ אֱלֹהֵיכֶם אֱמֶת**. Then pause and listen as the prayer leader repeats **יְיָ אֱלֹהֵיכֶם אֱמֶת** aloud. You may say the phrase together with the prayer leader, but you do not have to repeat it; after the prayer leader's repetition, continue with **וְיַצִּיב**, without saying another separate **אֱמֶת**. The prayer leader, following Chabad practice, has included **אֱמֶת** in his own quiet recitation and repeats the three words aloud for the congregation. If you are still in the middle of Shema when the prayer leader says the phrase, you may pause and listen; hearing it counts, and you need not repeat the words later.
+
+**When praying alone:** follow the Chabad arrangement: in the first pass, finish the verse at **אֲנִי יְיָ אֱלֹהֵיכֶם**, omitting **אֱמֶת**; then repeat the entire closing phrase **אֲנִי יְיָ אֱלֹהֵיכֶם אֱמֶת**. After that, continue with **וְיַצִּיב**. Do not add **אֵל מֶלֶךְ נֶאֱמָן** before Shema.
+
+## From Emet Veyatziv to the Amidah
+
+Recite Emet Veyatziv through its final blessing, **בָּרוּךְ אַתָּה יְיָ גָּאַל יִשְׂרָאֵל**. The Amidah follows immediately: do not pause for conversation or insert another prayer. Lubavitch practice is to pace your recitation so that you finish **גָּאַל יִשְׂרָאֵל** together with the prayer leader; the chazzan concludes in his normal voice, and the congregation does not answer Amen. If you finish before the prayer leader, do not insert an Amen when you hear his conclusion; proceed to the Amidah without an unnecessary interruption. If you need to wait because the minyan is not yet ready to begin the Amidah, pause before **שִׁירָה חֲדָשָׁה**, not after **גָּאַל יִשְׂרָאֵל**. Once you have finished the blessing, begin the Amidah immediately.
+
+---
+
+# Sources and review points
+
+**Primary text used:** [Sefaria, *Weekday Siddur Chabad, Shacharit, Blessings of the Shema*](https://www.sefaria.org/Weekday_Siddur_Chabad,_Shacharit,_Blessings_of_the_Shema.5?lang=he), especially the Chabad sequence and the concluding passage **מִי־כָמֹכָה ... וְנֶאֱמַר גֹּאֲלֵנוּ ... גָּאַל יִשְׂרָאֵל**. Sefaria describes the Weekday Siddur Chabad as based on the kabbalistic tradition of the Arizal as arranged by Rabbi Schneur Zalman of Liadi.  
+**Halachic and practice checks:** [Alter Rebbe, *Shulchan Aruch*, chapter 59](https://www.chabad.org/library/article_cdo/aid/3291746/jewish/Shulchan-Aruch-Chapter-59-Laws-Relating-to-First-Blessing-Yotzer-Or.htm), on the Kedushah of Yotzer Or; [Chabad.org, “Why Do We Repeat the Final Words of the Shema?”](https://www.chabad.org/library/article_cdo/aid/7331312/jewish/Why-Do-We-Repeat-the-Final-Words-of-the-Shema.htm); [Alter Rebbe, *Shulchan Aruch*, chapter 111](https://www.chabad.org/library/article_cdo/aid/3299206/jewish/Shulchan-Aruch-Chapter-111-Laws-Relating-to-the-Link-between-Gaal-Yisrael-and-Shemoneh-Esreh.htm), on connecting Ga’al Yisrael to the Amidah; and [Chabad.org, “What You Need to Know About Leading Prayers”](https://www.chabad.org/library/article_cdo/aid/6679782/jewish/What-You-Need-to-Know-About-Leading-Prayers.htm).
+
+**Important distinction:** the transliteration follows Sephardic/Israeli pronunciation, but the Hebrew text remains the Chabad nusach. Do not treat transliteration choices as textual variants.
+
+**Open local check (not a blocker):** compare the pointed Hebrew and any minor paragraph/typographic differences against the exact printing of the large blue bilingual *Siddur Tehillat Hashem* used at the Manchester minyan. In particular, confirm how that edition visually handles the joined **אֱמֶת** and the pause before **וְיַצִּיב**, and whether the local prayer leader follows the common Chabad spoken cue described above.
+
+**Status:** first complete review draft. It has not been added to the cumulative master and no new project release is implied. Approval or corrections should come before incorporation.
