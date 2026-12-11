@@ -1,6 +1,6 @@
 # Chabad Weekday Shacharit Amidah — Working Baseline
 
-_Status: committed working reference, 2026-12-11. Not a locally verified edition transcript._
+_Status: ordinary weekday prayer text and first phrase-interlinear reader completed as working material, 2026-12-11. Not a locally verified edition transcript._
 
 ## Purpose and scope
 
@@ -47,6 +47,7 @@ The following are deliberate checkpoints when preparing the interlinear text. Th
 - Blessing 11 concludes **מֶלֶךְ אוֹהֵב צְדָקָה וּמִשְׁפָּט** (with the Ten Days of Repentance change to **הַמֶּלֶךְ הַמִּשְׁפָּט**).
 - Blessing 12 includes **שׁוֹבֵר אוֹיְבִים וּמַכְנִיעַ זֵדִים**.
 - Blessing 14 includes the request to establish David's throne in Jerusalem.
+- Blessing 15 concludes with **מַצְמִיחַ קֶרֶן יְשׁוּעָה**; this signature was added in the final source audit.
 - Blessing 17 ends **הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן**.
 - Blessing 18 includes the Chabad form of Modim and its concluding thanksgiving.
 - Blessing 19 concludes **הַמְבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם**.
@@ -59,7 +60,7 @@ The ordinary baseline should show the current seasonal wording while keeping the
 
 - **Rain request (diaspora):** Add **וְתֵן טַל וּמָטָר לִבְרָכָה** in Birkat HaShanim beginning at the evening service before 5 December in an ordinary Gregorian year (with the calendar adjustment in the year before a Gregorian leap year). In 2026 the diaspora start was the evening of 4 December. The current date of this record, 11 December 2026, is within the winter-request period.
 - **Mashiv HaRuach / Morid HaGeshem:** This is a separate seasonal insertion in Gevurot, beginning at Musaf of Shemini Atzeret and ending at Musaf on the first day of Pesach. It is not the same insertion as the rain request in Birkat HaShanim.
-- **Ten Days of Repentance:** Certain blessing endings and insertions change; keep these in a separate variant layer rather than cluttering the ordinary weekday text.
+- **Ten Days of Repentance:** Add Zochreinu in Avot, Mi Chamocha in Gevurot, U'chtov in Modim and U'vesefer in Sim Shalom; change Ha-El HaKadosh to HaMelech HaKadosh and Melech Ohev Tzedakah U'Mishpat to HaMelech HaMishpat. Chabad retains the ordinary Sim Shalom blessing conclusion and the ordinary post-Amidah Oseh Shalom wording; do not import alternative final-blessing endings from other customs. Keep the full insertions in a separate variant layer rather than cluttering the ordinary weekday text.
 - **Rosh Chodesh and Chol HaMoed:** Ya'aleh VeYavo is inserted in Retzeh.
 - **Chanukah and Purim:** Al HaNissim is inserted in Modim.
 - **Fast days:** Anenu and other fast-day material have their own placement and communal distinctions; do not fold them into the ordinary baseline.
@@ -109,6 +110,8 @@ Do not wait for local page numbers or unobserved local cues. Mark genuinely loca
 - [Sefaria — Weekday Siddur Chabad, Shacharit, The Amidah](https://www.sefaria.org/Weekday_Siddur_Chabad,_Shacharit,_The_Amidah) — primary online Chabad text witness.
 - [Sefaria — Weekday Siddur Chabad, Shacharit, Blessings of the Shema](https://www.sefaria.org/Weekday_Siddur_Chabad,_Shacharit,_Blessings_of_the_Shema) — cross-check for Shacharit sequence and transition into the Amidah.
 - [Chabad.org — What to Expect at Morning Synagogue Services](https://www.chabad.org/library/article_cdo/aid/289659/jewish/What-to-Expect-at-Morning-Synagogue-Services.htm) — practical service structure.
+- [Chabad.org — Transliteration of the Weekday Amidah](https://www.chabad.org/library/article_cdo/aid/867673/jewish/Transliteration.htm) — final text, seasonal and Ten Days of Repentance cross-check.
+- [Alter Rebbe, Shulchan Aruch HaRav, Chapter 582](https://www.chabad.org/library/article_cdo/aid/3376113/jewish/Shulchan-Aruch-Chapter-582-Order-of-Prayers-During-the-Ten-Days-of-Repentance-and-Rosh-HaShanah.htm) — Ten Days of Repentance additions.
 - [Chabad.org — Why Does the Chazzan Repeat the Amidah?](https://www.chabad.org/library/article_cdo/aid/110581/jewish/Why-Does-the-Chazzan-Repeat-the-Amidah.htm) — repetition and congregational participation.
 - [Chabad.org — When is the Blessing Administered?](https://www.chabad.org/library/article_cdo/aid/108873/jewish/When-is-the-Blessing-Administered.htm) — diaspora Birkat Kohanim practice.
 - [Chabad.org — When Do We Begin Saying Vesein Tal U'Matar?](https://www.chabad.org/library/article_cdo/aid/102909/jewish/When-Do-We-Begin-Saying-Vesein-Tal-UMatar.htm) — diaspora rain-request timing.
@@ -117,5 +120,5 @@ Do not wait for local page numbers or unobserved local cues. Mark genuinely loca
 
 - The exact local Siddur Tehillat Hashem edition/printing has not been identified.
 - Local posture and small congregational customs during the repetition remain unconfirmed.
-- The first complete pointed-text reader is now committed at `content/shacharit/amidah.html`. It includes phrase-level glosses and natural translations; one-to-one lexical alignment remains a staged refinement.
+- The complete ordinary weekday pointed-text reader is committed at `content/shacharit/amidah.html`. It includes phrase-level glosses and natural translations, rather than one-to-one glosses for every token. That limitation is explicit in the reader; lexical enrichment can be done later without blocking use of this complete prayer-text companion.
 - Compare the working reader against the local Siddur Tehillat Hashem printing when practical, correcting any genuine textual differences without holding up use.
