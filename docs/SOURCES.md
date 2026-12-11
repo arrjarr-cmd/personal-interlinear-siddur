@@ -32,13 +32,22 @@ Specific editions, URLs, page references and consultation dates should be added 
 ## Sources used in the initial Chabad Shacharit build
 
 ### Shacharit sequence and practice
+
 - [Sefaria, Weekday Siddur Chabad](https://www.sefaria.org/Weekday_Siddur_Chabad) — primary online Chabad siddur witness and section order.
 - [Kvius, Nusach Ari (Chabad)](https://kvius.com/siddur/chabad/) — Alter Rebbe siddur contents and weekday Shacharit sequence.
 - [Alter Rebbe, Shulchan Aruch HaRav, Orach Chaim 51](https://www.chabad.org/library/article_cdo/aid/3285916/jewish/Shulchan-Aruch-Chapter-51-Laws-Relating-to-Prayers-from-Baruch-SheAmar-until-Yishtabach.htm) — Pesukei Dezimra.
-- The approved interlinear source document records the textual witness and the distinction between the Chabad morning wording אַהֲבַת עוֹלָם and alternative liturgical forms.
+- The approved interlinear source document records the textual witness and the distinction between the Chabad morning wording אהבת עולם and alternative liturgical forms.
 
 ### Tefillin
+
 The approved Rashi Tefillin guide includes its specific sources, including Alter Rebbe, Shulchan Aruch HaRav, Orach Chaim 25, 34 and 61, and relevant Chabad.org practical guidance. See `content/tefillin-guide-v1.0.html`.
 
+### Amidah working baseline (11 December 2026)
+
+- [Sefaria, Weekday Siddur Chabad, Shacharit, The Amidah](https://www.sefaria.org/Weekday_Siddur_Chabad,_Shacharit,_The_Amidah) — primary online Chabad text witness for the weekday Amidah.
+- [Sefaria, Weekday Siddur Chabad, Shacharit, Blessings of the Shema](https://www.sefaria.org/Weekday_Siddur_Chabad,_Shacharit,_Blessings_of_the_Shema) — Shacharit sequence and transition into the Amidah.
+- Chabad.org practical guidance on the morning service, the chazzan's repetition, Birkat Kohanim and the diaspora rain-request date is recorded in `docs/AMIDAH-WORKING-BASELINE.md`.
+
 ### Local practice
+
 The local communal Siddur Tehillat Hashem remains the practical reference. Its exact edition/printing has not yet been confirmed; do not infer page numbers or unobserved local customs.
