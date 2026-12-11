@@ -27,14 +27,14 @@ Create a practical personal interlinear resource for confident participation in 
 
 - The private GitHub repository contains the approved Rashi Tefillin guide, ordinary Sunday service map and first interlinear Shacharit section, linked from the HTML app.
 - The original Maariv MVP v1.0 HTML and Markdown source files are preserved in the archive unchanged.
-- **Weekday Shacharit Amidah:** a committed working baseline now records the nineteen-blessing structure, key Chabad textual checkpoints, seasonal/calendar variants and practical minyan participation. This is working project material, not a locally verified transcript or approved interlinear release.
+- **Weekday Shacharit Amidah:** the working baseline and first usable reader are committed. The reader includes the opening verse, nineteen blessings, concluding personal prayers, congregational Kedushah and Modim DeRabbanan, and seasonal/calendar notes. The text is Chabad-based and the pronunciation layer uses practical Sephardic-style transliteration. Phrase-level glosses are in place; full one-to-one lexical alignment and local-edition comparison remain refinements. The reader is working material, not a locally verified transcript or approved release.
 
 ### Next implementation steps
 
-1. Prepare the complete pointed Chabad Shacharit Amidah text with practical Sephardic transliteration, phrase glosses and natural translations.
-2. Add distinct congregational material for Kedushah and Modim DeRabbanan, and clear cues for the silent Amidah versus the repetition.
-3. Integrate the section into the app in service order and validate it on desktop/mobile.
-4. Refine local details after future visits where useful; local confirmation is not a blocker for standard text and general practice.
+1. Refine word-by-word glossing blessing by blessing, retaining phrase-level glosses where alignment is genuinely ambiguous.
+2. Check the page in a browser on desktop and mobile, and fix any navigation, layout or accessibility issues.
+3. Add exact seasonal and Ten Days of Repentance alternatives as compact optional variants.
+4. Refine local repetition cues after future visits where useful; local confirmation is not a blocker for standard text and general practice.
 5. Preserve the current approved content and Maariv archive unchanged.
 
 ## Open questions
