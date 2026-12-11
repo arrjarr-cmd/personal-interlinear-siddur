@@ -46,7 +46,9 @@ The approved Rashi Tefillin guide includes its specific sources, including Alter
 
 - [Sefaria, Weekday Siddur Chabad, Shacharit, The Amidah](https://www.sefaria.org/Weekday_Siddur_Chabad,_Shacharit,_The_Amidah) — primary online Chabad text witness for the weekday Amidah.
 - [Sefaria, Weekday Siddur Chabad, Shacharit, Blessings of the Shema](https://www.sefaria.org/Weekday_Siddur_Chabad,_Shacharit,_Blessings_of_the_Shema) — Shacharit sequence and transition into the Amidah.
+- [Sefaria, Weekday Siddur Chabad, Mincha, Amidah](https://www.sefaria.org/Weekday_Siddur_Chabad,_Mincha,_Amidah?lang=he) — cross-check for the weekday blessings, seasonal insertions, Kedushah, Modim DeRabbanan and concluding prayers.
 - Chabad.org practical guidance on the morning service, the chazzan's repetition, Birkat Kohanim and the diaspora rain-request date is recorded in `docs/AMIDAH-WORKING-BASELINE.md`.
+- The first Amidah reader uses phrase-level glosses and natural translations. Full one-to-one lexical alignment remains an explicit follow-up rather than being guessed.
 
 ### Local practice
 
