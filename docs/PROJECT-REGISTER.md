@@ -25,20 +25,26 @@ Create a practical personal interlinear resource for confident participation in 
 
 ## Active work
 
-- The private GitHub repository is established. The approved Rashi Tefillin guide, ordinary Sunday service map and first interlinear Shacharit section have been transferred into the repository and linked from the HTML app.
-- The original Maariv MVP v1.0 HTML and Markdown source files have been copied into the archive unchanged.
+- The private GitHub repository contains the approved Rashi Tefillin guide, ordinary Sunday service map and first interlinear Shacharit section, linked from the HTML app.
+- The original Maariv MVP v1.0 HTML and Markdown source files are preserved in the archive unchanged.
+- **Weekday Shacharit Amidah:** a committed working baseline now records the nineteen-blessing structure, key Chabad textual checkpoints, seasonal/calendar variants and practical minyan participation. This is working project material, not a locally verified transcript or approved interlinear release.
 
-1. Review the initial app on desktop and the user's Android handset; make only practical usability corrections.
-2. Continue building the next Shacharit prayer sections in service order, verifying Chabad text before adding them.
-3. Confirm the local Siddur Tehillat Hashem printing and genuinely relevant local customs as opportunities arise.
-4. Preserve the current approved content and Maariv archive unchanged.
+### Next implementation steps
+
+1. Prepare the complete pointed Chabad Shacharit Amidah text with practical Sephardic transliteration, phrase glosses and natural translations.
+2. Add distinct congregational material for Kedushah and Modim DeRabbanan, and clear cues for the silent Amidah versus the repetition.
+3. Integrate the section into the app in service order and validate it on desktop/mobile.
+4. Refine local details after future visits where useful; local confirmation is not a blocker for standard text and general practice.
+5. Preserve the current approved content and Maariv archive unchanged.
 
 ## Open questions
 
 - Exact Siddur Tehillat Hashem edition/printing.
-- Local cues and customs not yet observed sufficiently to confirm.
-- Verified pointed text and interlinear data for Shacharit sections beyond the first approved unit.
+- Local posture and minor congregational customs during the repetition.
+- Any genuine textual differences in the local printing; compare when practical, without delaying the working version.
 
-## Release policy
+## Release and working-draft policy
 
-A release represents a reviewed, usable milestone. Drafting, discussing or transferring material does not automatically justify a version increment. Preserve prior releases and record material changes in CHANGELOG.md.
+A useful working draft may be committed as soon as it is coherent and checked. Clearly label provisional material and distinguish standard Chabad practice from local customs that have not been observed. Do not hold up useful work merely because a local detail remains unconfirmed.
+
+Approval remains meaningful: do not label new prayer content approved or issue a polished release until the relevant review has occurred. Committing working material is not the same as claiming final approval.
