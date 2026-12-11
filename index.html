@@ -1,119 +1,28 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f5ef">
-  <title>Personal Interlinear Siddur — Sunday Chabad Shacharit</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --paper: #f7f5ef;
-      --surface: #fffefa;
-      --ink: #24231f;
-      --muted: #706d64;
-      --line: #dedbd1;
-      --accent: #385c52;
-      --accent-soft: #e8eee9;
-      --hebrew-size: 2rem;
-      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.55; }
-    header { padding: 1.4rem 1rem 1rem; background: var(--surface); border-bottom: 1px solid var(--line); }
-    .wrap { width: min(100% - 2rem, 900px); margin-inline: auto; }
-    h1 { margin: 0; font-size: 1.45rem; line-height: 1.25; }
-    .subtitle { color: var(--muted); margin: .35rem 0 0; }
-    main { padding-block: 1rem 3rem; }
-    .toolbar { position: sticky; top: 0; z-index: 2; padding: .8rem 1rem; background: color-mix(in srgb, var(--paper) 94%, transparent); border-bottom: 1px solid var(--line); backdrop-filter: blur(8px); }
-    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem 1rem; }
-    .toggle { display: inline-flex; align-items: center; gap: .4rem; font-size: .92rem; }
-    button, input { accent-color: var(--accent); }
-    button { border: 1px solid var(--line); border-radius: 999px; padding: .48rem .8rem; background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; }
-    button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-    .size-control { display: inline-flex; align-items: center; gap: .45rem; color: var(--muted); font-size: .9rem; }
-    .section { margin: 1rem 0; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); overflow: hidden; }
-    .section summary { cursor: pointer; padding: 1rem; font-weight: 650; list-style-position: inside; }
-    .section-body { padding: 0 1rem 1rem; }
-    .status { color: var(--muted); font-size: .92rem; margin: .25rem 0 .75rem; }
-    .notice { padding: .9rem 1rem; background: var(--accent-soft); border-radius: 10px; }
-    .prayer-line { display: grid; grid-template-columns: 1fr; gap: .35rem; padding: .9rem 0; border-top: 1px solid var(--line); }
-    .hebrew { direction: rtl; text-align: right; font-size: var(--hebrew-size); line-height: 1.9; font-family: "Noto Serif Hebrew", "Times New Roman", serif; }
-    .transliteration { color: #4e625b; font-size: 1rem; }
-    .gloss { color: var(--muted); font-size: .94rem; }
-    .hidden-layer { display: none !important; }
-    footer { color: var(--muted); font-size: .85rem; padding: 1rem 0 2rem; }
-    @media (min-width: 680px) {
-      header { padding-top: 2rem; }
-      h1 { font-size: 1.8rem; }
-      .prayer-line { gap: .45rem; }
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="wrap">
-      <h1>Sunday Chabad Shacharit</h1>
-      <p class="subtitle">Personal Interlinear Siddur · Chabad text · Sephardic pronunciation</p>
-    </div>
-  </header>
-
-  <div class="toolbar">
-    <div class="wrap controls" aria-label="Display settings">
-      <label class="toggle"><input type="checkbox" data-layer-toggle="hebrew" checked> Hebrew</label>
-      <label class="toggle"><input type="checkbox" data-layer-toggle="transliteration" checked> Transliteration</label>
-      <label class="toggle"><input type="checkbox" data-layer-toggle="gloss" checked> English gloss</label>
-      <label class="size-control">Hebrew size <input id="hebrew-size" type="range" min="24" max="48" value="32"></label>
-    </div>
-  </div>
-
-  <main class="wrap">
-    <p class="notice">This is the application foundation. Approved prayer and guide content will be added only from the verified project materials; no placeholder text is presented as liturgy.</p>
-
-    <details class="section" open>
-      <summary>1. Tefillin</summary>
-      <div class="section-body">
-        <p class="status">Chabad Rashi Tefillin Guide v1.0 — approved; content transfer pending.</p>
-        <p>The practical guide will appear here, including the order of placement, wrapping, blessings and relevant prayers.</p>
-      </div>
-    </details>
-
-    <details class="section">
-      <summary>2. Sunday Shacharit — service map</summary>
-      <div class="section-body">
-        <p class="status">Ordinary Sunday Chabad Shacharit service map — approved; content transfer pending.</p>
-        <p>The service sequence, communal responses, prayer-leader cues and minyan-dependent passages will appear here.</p>
-      </div>
-    </details>
-
-    <details class="section">
-      <summary>3. Interlinear prayers</summary>
-      <div class="section-body">
-        <p class="status">First section approved 27 November 2026; verified text transfer pending.</p>
-        <p>Yotzer Or · Ahavat Olam · Shema (three paragraphs) · Emet Veyatziv.</p>
-        <div class="prayer-line" aria-label="Interlinear content layout example">
-          <div class="hebrew" data-layer="hebrew" lang="he" dir="rtl">דּוּגְמָה לְמִבְנֶה הַשּׁוּרָה</div>
-          <div class="transliteration" data-layer="transliteration">Example transliteration layout</div>
-          <div class="gloss" data-layer="gloss">Example word-by-word gloss layout</div>
-        </div>
-      </div>
-    </details>
-
-    <footer>Personal study and prayer aid. Follow the local Chabad congregation's instructions where local practice is still being confirmed.</footer>
-  </main>
-
-  <script>
-    document.querySelectorAll("[data-layer-toggle]").forEach((control) => {
-      control.addEventListener("change", () => {
-        const layer = control.dataset.layerToggle;
-        document.querySelectorAll('[data-layer="' + layer + '"]').forEach((element) => {
-          element.classList.toggle("hidden-layer", !control.checked);
-        });
-      });
-    });
-    document.getElementById("hebrew-size").addEventListener("input", (event) => {
-      document.documentElement.style.setProperty("--hebrew-size", event.target.value + "px");
-    });
-  </script>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f5ef">
+<title>Personal Interlinear Siddur — Sunday Chabad Shacharit</title>
+<style>
+:root{--paper:#f7f5ef;--surface:#fffefa;--ink:#24231f;--muted:#706d64;--line:#dedbd1;--accent:#385c52;--soft:#e8eee9;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);line-height:1.55}
+header{background:var(--surface);border-bottom:1px solid var(--line);padding:1.6rem 1rem}.wrap{width:min(100% - 2rem,900px);margin:auto}
+h1{font-size:1.65rem;line-height:1.2;margin:0}.subtitle{color:var(--muted);margin:.4rem 0 0}
+main{padding:1.2rem 0 3rem}.intro{background:var(--soft);padding:1rem 1.1rem;border-radius:12px;margin-bottom:1rem}
+.grid{display:grid;grid-template-columns:1fr;gap:.8rem}.card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.1rem;color:inherit;text-decoration:none}
+.card:hover{border-color:var(--accent)}.card h2{font-size:1.15rem;margin:0 0 .35rem}.card p{color:var(--muted);margin:0}
+.kicker{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+footer{font-size:.85rem;color:var(--muted);padding:1rem 0 2rem}
+@media(min-width:680px){header{padding:2.2rem 1rem}h1{font-size:1.9rem}.grid{grid-template-columns:1fr 1fr}}
+</style></head>
+<body><header><div class="wrap"><div class="kicker">Personal Interlinear Siddur</div><h1>Sunday Chabad Shacharit</h1><p class="subtitle">Chabad liturgical text · Sephardic pronunciation · practical communal guide</p></div></header>
+<main class="wrap">
+<p class="intro">A practical companion for the ordinary Sunday Chabad morning service. Choose a section below. Hebrew, transliteration and English can be toggled independently in the interlinear reader.</p>
+<div class="grid">
+<a class="card" href="content/tefillin-guide-v1.0.html"><h2>1. Rashi Tefillin</h2><p>Approved practical guide v1.0 · placement, blessing, wrapping and common cautions.</p></a>
+<a class="card" href="content/shacharit/service-map.html"><h2>2. Sunday service map</h2><p>Service order, communal cues, minyan-dependent passages and Sunday-specific notes.</p></a>
+<a class="card" href="content/shacharit/interlinear.html"><h2>3. Shema and its blessings</h2><p>70 phrase units across Yotzer Or, Ahavat Olam, the three paragraphs of Shema and Emet Veyatziv.</p></a>
+</div>
+<footer>Ordinary Sunday baseline. Special-day variations are kept separate. The exact local Siddur Tehillat Hashem printing and some local customs remain to be confirmed.</footer>
+</main></body></html>
