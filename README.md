@@ -42,4 +42,4 @@ Do not treat a draft as approved or create a release merely because material has
 
 ## Status
 
-The Rashi Tefillin guide v1.0, ordinary Sunday service map and first interlinear section (Yotzer Or, Ahavat Olam, the three paragraphs of Shema, and Emet Veyatziv) have been approved. The HTML application now links to the approved Tefillin guide v1.0, the ordinary Sunday service map, and the approved Shema-and-blessings interlinear reader. The original Maariv v1.0 source files are preserved in the archive.
+The Rashi Tefillin guide v1.0, ordinary Sunday service map and first interlinear section (Yotzer Or, Ahavat Olam, the three paragraphs of Shema, and Emet Veyatziv) have been approved. The HTML application now links to the approved Tefillin guide v1.0, the ordinary Sunday service map, and the approved Shema-and-blessings interlinear reader. Open `index.html` to use the app locally; its pages use relative links and require no build step. The original Maariv v1.0 source files are preserved in the archive.
