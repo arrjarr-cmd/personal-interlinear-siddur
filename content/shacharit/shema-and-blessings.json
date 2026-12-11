@@ -28,7 +28,8 @@
             "and creating",
             "(the) everything."
           ],
-          "translation": "Blessed are You, Adonai our God, King of the universe, who forms light and creates darkness, makes peace and creates everything."
+          "translation": "Blessed are You, Adonai our God, King of the universe, who forms light and creates darkness, makes peace and creates everything.",
+          "words": null
         },
         {
           "id": "s1-2",
@@ -49,7 +50,57 @@
             "the work",
             "of creation."
           ],
-          "translation": "Who illuminates the earth and its inhabitants with compassion, and in His goodness renews the work of creation every day, continually."
+          "translation": "Who illuminates the earth and its inhabitants with compassion, and in His goodness renews the work of creation every day, continually.",
+          "words": [
+            {
+              "hebrew": "הַמֵּאִיר",
+              "gloss": "The One who illuminates"
+            },
+            {
+              "hebrew": "לָאָרֶץ",
+              "gloss": "the earth"
+            },
+            {
+              "hebrew": "וְלַדָּרִים",
+              "gloss": "and those who dwell"
+            },
+            {
+              "hebrew": "עָלֶיהָ",
+              "gloss": "upon it"
+            },
+            {
+              "hebrew": "בְּרַחֲמִים,",
+              "gloss": "with compassion"
+            },
+            {
+              "hebrew": "וּבְטוּבוֹ",
+              "gloss": "and in His goodness"
+            },
+            {
+              "hebrew": "מְחַדֵּשׁ",
+              "gloss": "renews"
+            },
+            {
+              "hebrew": "בְּכָל־",
+              "gloss": "every"
+            },
+            {
+              "hebrew": "יוֹם",
+              "gloss": "day"
+            },
+            {
+              "hebrew": "תָּמִיד",
+              "gloss": "continually"
+            },
+            {
+              "hebrew": "מַעֲשֵׂה",
+              "gloss": "the work"
+            },
+            {
+              "hebrew": "בְרֵאשִׁית:",
+              "gloss": "of creation."
+            }
+          ]
         },
         {
           "id": "s1-3",
@@ -68,7 +119,49 @@
             "the earth",
             "of Your possessions/creatures."
           ],
-          "translation": "How manifold are Your works, Adonai! You made them all with wisdom; the earth is filled with Your creatures."
+          "translation": "How manifold are Your works, Adonai! You made them all with wisdom; the earth is filled with Your creatures.",
+          "words": [
+            {
+              "hebrew": "מַה־",
+              "gloss": "How great"
+            },
+            {
+              "hebrew": "רַבּוּ",
+              "gloss": "are"
+            },
+            {
+              "hebrew": "מַעֲשֶׂיךָ",
+              "gloss": "Your works"
+            },
+            {
+              "hebrew": "יְיָ,",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "כֻּלָּם",
+              "gloss": "all of them"
+            },
+            {
+              "hebrew": "בְּחָכְמָה",
+              "gloss": "with wisdom"
+            },
+            {
+              "hebrew": "עָשִׂיתָ,",
+              "gloss": "You made"
+            },
+            {
+              "hebrew": "מָלְאָה",
+              "gloss": "is full"
+            },
+            {
+              "hebrew": "הָאָרֶץ",
+              "gloss": "the earth"
+            },
+            {
+              "hebrew": "קִנְיָנֶךָ:",
+              "gloss": "of Your possessions/creatures."
+            }
+          ]
         },
         {
           "id": "s1-4",
@@ -86,7 +179,45 @@
             "from ages",
             "of eternity."
           ],
-          "translation": "The King, exalted alone from of old, praised and glorified, exalted beyond all time."
+          "translation": "The King, exalted alone from of old, praised and glorified, exalted beyond all time.",
+          "words": [
+            {
+              "hebrew": "הַמֶּלֶךְ",
+              "gloss": "The King"
+            },
+            {
+              "hebrew": "הַמְרוֹמָם",
+              "gloss": "the exalted One"
+            },
+            {
+              "hebrew": "לְבַדּוֹ",
+              "gloss": "alone"
+            },
+            {
+              "hebrew": "מֵאָז,",
+              "gloss": "from of old"
+            },
+            {
+              "hebrew": "הַמְשֻׁבָּח",
+              "gloss": "the praised One"
+            },
+            {
+              "hebrew": "וְהַמְפֹאָר",
+              "gloss": "and the glorified One"
+            },
+            {
+              "hebrew": "וְהַמִּתְנַשֵּׂא",
+              "gloss": "and the exalted One"
+            },
+            {
+              "hebrew": "מִימוֹת",
+              "gloss": "from ages"
+            },
+            {
+              "hebrew": "עוֹלָם:",
+              "gloss": "of eternity."
+            }
+          ]
         },
         {
           "id": "s1-5",
@@ -109,7 +240,65 @@
             "stronghold",
             "around us."
           ],
-          "translation": "Eternal God, in Your abundant compassion have mercy upon us. Master of our strength, Rock of our refuge, Shield of our salvation, our stronghold."
+          "translation": "Eternal God, in Your abundant compassion have mercy upon us. Master of our strength, Rock of our refuge, Shield of our salvation, our stronghold.",
+          "words": [
+            {
+              "hebrew": "אֱלֹהֵי",
+              "gloss": "God of"
+            },
+            {
+              "hebrew": "עוֹלָם,",
+              "gloss": "eternity"
+            },
+            {
+              "hebrew": "בְּרַחֲמֶיךָ",
+              "gloss": "with Your compassion"
+            },
+            {
+              "hebrew": "הָרַבִּים",
+              "gloss": "great"
+            },
+            {
+              "hebrew": "רַחֵם",
+              "gloss": "have mercy"
+            },
+            {
+              "hebrew": "עָלֵינוּ,",
+              "gloss": "upon us"
+            },
+            {
+              "hebrew": "אֲדוֹן",
+              "gloss": "Master"
+            },
+            {
+              "hebrew": "עֻזֵּנוּ",
+              "gloss": "our strength"
+            },
+            {
+              "hebrew": "צוּר",
+              "gloss": "Rock"
+            },
+            {
+              "hebrew": "מִשְׂגַּבֵּנוּ,",
+              "gloss": "our fortress"
+            },
+            {
+              "hebrew": "מָגֵן",
+              "gloss": "Shield"
+            },
+            {
+              "hebrew": "יִשְׁעֵנוּ",
+              "gloss": "our salvation"
+            },
+            {
+              "hebrew": "מִשְׂגָּב",
+              "gloss": "stronghold"
+            },
+            {
+              "hebrew": "בַּעֲדֵנוּ:",
+              "gloss": "around us."
+            }
+          ]
         },
         {
           "id": "s1-6",
@@ -134,7 +323,73 @@
             "around",
             "His might."
           ],
-          "translation": "Blessed God, great in knowledge, prepared and brought forth the sun’s radiance. The Good One fashioned glory for His Name and placed the luminaries around His power."
+          "translation": "Blessed God, great in knowledge, prepared and brought forth the sun’s radiance. The Good One fashioned glory for His Name and placed the luminaries around His power.",
+          "words": [
+            {
+              "hebrew": "אֵל",
+              "gloss": "God"
+            },
+            {
+              "hebrew": "בָּרוּךְ",
+              "gloss": "blessed"
+            },
+            {
+              "hebrew": "גְּדוֹל",
+              "gloss": "great"
+            },
+            {
+              "hebrew": "דֵּעָה,",
+              "gloss": "in knowledge"
+            },
+            {
+              "hebrew": "הֵכִין",
+              "gloss": "prepared"
+            },
+            {
+              "hebrew": "וּפָעַל",
+              "gloss": "and brought about"
+            },
+            {
+              "hebrew": "זָהֳרֵי",
+              "gloss": "the radiance"
+            },
+            {
+              "hebrew": "חַמָּה,",
+              "gloss": "of the sun"
+            },
+            {
+              "hebrew": "טוֹב",
+              "gloss": "the Good One"
+            },
+            {
+              "hebrew": "יָצַר",
+              "gloss": "fashioned"
+            },
+            {
+              "hebrew": "כָּבוֹד",
+              "gloss": "glory"
+            },
+            {
+              "hebrew": "לִשְׁמוֹ,",
+              "gloss": "for His Name"
+            },
+            {
+              "hebrew": "מְאוֹרוֹת",
+              "gloss": "luminaries"
+            },
+            {
+              "hebrew": "נָתַן",
+              "gloss": "placed"
+            },
+            {
+              "hebrew": "סְבִיבוֹת",
+              "gloss": "around"
+            },
+            {
+              "hebrew": "עֻזּוֹ:",
+              "gloss": "His might."
+            }
+          ]
         },
         {
           "id": "s1-7",
@@ -153,7 +408,49 @@
             "of God",
             "and His holiness."
           ],
-          "translation": "The foremost of His holy hosts, the exalted ones of Shaddai, continually proclaim the glory of God and His holiness."
+          "translation": "The foremost of His holy hosts, the exalted ones of Shaddai, continually proclaim the glory of God and His holiness.",
+          "words": [
+            {
+              "hebrew": "פִּנּוֹת",
+              "gloss": "The foremost ones"
+            },
+            {
+              "hebrew": "צְבָאָיו",
+              "gloss": "of His hosts"
+            },
+            {
+              "hebrew": "קְדוֹשִׁים,",
+              "gloss": "are holy"
+            },
+            {
+              "hebrew": "רוֹמְמֵי",
+              "gloss": "the exalted ones"
+            },
+            {
+              "hebrew": "שַׁדַּי,",
+              "gloss": "of Shaddai"
+            },
+            {
+              "hebrew": "תָּמִיד",
+              "gloss": "continually"
+            },
+            {
+              "hebrew": "מְסַפְּרִים",
+              "gloss": "proclaim"
+            },
+            {
+              "hebrew": "כְּבוֹד־",
+              "gloss": "the glory"
+            },
+            {
+              "hebrew": "אֵל",
+              "gloss": "of God"
+            },
+            {
+              "hebrew": "וּקְדֻשָּׁתוֹ:",
+              "gloss": "and His holiness."
+            }
+          ]
         },
         {
           "id": "s1-8",
@@ -181,7 +478,85 @@
             "they will glorify You",
             "forever/selah."
           ],
-          "translation": "May You be blessed, Adonai our God, in the heavens above and on the earth below, beyond all praise of the work of Your hands. May the lights You created glorify You forever."
+          "translation": "May You be blessed, Adonai our God, in the heavens above and on the earth below, beyond all praise of the work of Your hands. May the lights You created glorify You forever.",
+          "words": [
+            {
+              "hebrew": "תִּתְבָּרֵךְ",
+              "gloss": "May You be blessed"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "אֱלֹהֵינוּ",
+              "gloss": "our God"
+            },
+            {
+              "hebrew": "בַּשָּׁמַיִם",
+              "gloss": "in the heavens"
+            },
+            {
+              "hebrew": "מִמַּעַל",
+              "gloss": "from above"
+            },
+            {
+              "hebrew": "וְעַל־",
+              "gloss": "and upon"
+            },
+            {
+              "hebrew": "הָאָרֶץ",
+              "gloss": "the earth"
+            },
+            {
+              "hebrew": "מִתָּחַת,",
+              "gloss": "from below"
+            },
+            {
+              "hebrew": "עַל",
+              "gloss": "above"
+            },
+            {
+              "hebrew": "כָּל־",
+              "gloss": "every"
+            },
+            {
+              "hebrew": "שֶׁבַח",
+              "gloss": "praise"
+            },
+            {
+              "hebrew": "מַעֲשֵׂה",
+              "gloss": "the work"
+            },
+            {
+              "hebrew": "יָדֶיךָ.",
+              "gloss": "of Your hands"
+            },
+            {
+              "hebrew": "וְעַל־",
+              "gloss": "and upon"
+            },
+            {
+              "hebrew": "מְאוֹרֵי־",
+              "gloss": "the lights"
+            },
+            {
+              "hebrew": "אוֹר",
+              "gloss": "which"
+            },
+            {
+              "hebrew": "שֶׁיָּצַרְתָּ",
+              "gloss": "You created"
+            },
+            {
+              "hebrew": "יְפָאֲרוּךָ",
+              "gloss": "they will glorify You"
+            },
+            {
+              "hebrew": "סֶלָה:",
+              "gloss": "forever/selah."
+            }
+          ]
         },
         {
           "id": "s1-9",
@@ -199,7 +574,45 @@
             "the earth",
             "is His glory."
           ],
-          "translation": "Holy, holy, holy is Adonai of Hosts; the whole earth is filled with His glory."
+          "translation": "Holy, holy, holy is Adonai of Hosts; the whole earth is filled with His glory.",
+          "words": [
+            {
+              "hebrew": "קָדוֹשׁ",
+              "gloss": "Holy"
+            },
+            {
+              "hebrew": "קָדוֹשׁ",
+              "gloss": "holy"
+            },
+            {
+              "hebrew": "קָדוֹשׁ",
+              "gloss": "holy"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "צְבָאוֹת,",
+              "gloss": "of hosts"
+            },
+            {
+              "hebrew": "מְלֹא",
+              "gloss": "full"
+            },
+            {
+              "hebrew": "כָל־",
+              "gloss": "all"
+            },
+            {
+              "hebrew": "הָאָרֶץ",
+              "gloss": "the earth"
+            },
+            {
+              "hebrew": "כְּבוֹדוֹ:",
+              "gloss": "is His glory."
+            }
+          ]
         },
         {
           "id": "s1-10",
@@ -218,7 +631,8 @@
             "praise",
             "and say."
           ],
-          "translation": "The Ofanim and the holy living creatures, with great tumult, rise opposite the Seraphim; responding to them, they praise and say:"
+          "translation": "The Ofanim and the holy living creatures, with great tumult, rise opposite the Seraphim; responding to them, they praise and say:",
+          "words": null
         },
         {
           "id": "s1-11",
@@ -231,7 +645,25 @@
             "of Adonai",
             "from His place."
           ],
-          "translation": "Blessed is the glory of Adonai from His place."
+          "translation": "Blessed is the glory of Adonai from His place.",
+          "words": [
+            {
+              "hebrew": "בָּרוּךְ",
+              "gloss": "Blessed"
+            },
+            {
+              "hebrew": "כְּבוֹד־",
+              "gloss": "be the glory"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "of Adonai"
+            },
+            {
+              "hebrew": "מִמְּקוֹמוֹ:",
+              "gloss": "from His place."
+            }
+          ]
         },
         {
           "id": "s1-12",
@@ -251,7 +683,8 @@
             "and praises",
             "they will make heard."
           ],
-          "translation": "To the blessed God they offer pleasant songs; to the King, the living and enduring God, they sing melodies and make praises heard."
+          "translation": "To the blessed God they offer pleasant songs; to the King, the living and enduring God, they sing melodies and make praises heard.",
+          "words": null
         },
         {
           "id": "s1-13",
@@ -281,7 +714,93 @@
             "Master",
             "of wonders."
           ],
-          "translation": "For He alone is exalted and holy: He performs mighty deeds, creates new things, is Master of battles, sows righteousness, brings deliverance to blossom, creates healing, inspires awe-filled praise, and is Master of wonders."
+          "translation": "For He alone is exalted and holy: He performs mighty deeds, creates new things, is Master of battles, sows righteousness, brings deliverance to blossom, creates healing, inspires awe-filled praise, and is Master of wonders.",
+          "words": [
+            {
+              "hebrew": "כִּי",
+              "gloss": "For"
+            },
+            {
+              "hebrew": "הוּא",
+              "gloss": "He"
+            },
+            {
+              "hebrew": "לְבַדּוֹ",
+              "gloss": "alone"
+            },
+            {
+              "hebrew": "מָרוֹם",
+              "gloss": "is exalted"
+            },
+            {
+              "hebrew": "וְקָדוֹשׁ,",
+              "gloss": "and holy"
+            },
+            {
+              "hebrew": "פּוֹעֵל",
+              "gloss": "performs"
+            },
+            {
+              "hebrew": "גְּבוּרוֹת,",
+              "gloss": "mighty deeds"
+            },
+            {
+              "hebrew": "עוֹשֶׂה",
+              "gloss": "makes"
+            },
+            {
+              "hebrew": "חֲדָשׁוֹת,",
+              "gloss": "new things"
+            },
+            {
+              "hebrew": "בַּעַל",
+              "gloss": "Master"
+            },
+            {
+              "hebrew": "מִלְחָמוֹת,",
+              "gloss": "of battles"
+            },
+            {
+              "hebrew": "זוֹרֵעַ",
+              "gloss": "sows"
+            },
+            {
+              "hebrew": "צְדָקוֹת,",
+              "gloss": "righteousness"
+            },
+            {
+              "hebrew": "מַצְמִיחַ",
+              "gloss": "causes to flourish"
+            },
+            {
+              "hebrew": "יְשׁוּעוֹת,",
+              "gloss": "deliverances"
+            },
+            {
+              "hebrew": "בּוֹרֵא",
+              "gloss": "creates"
+            },
+            {
+              "hebrew": "רְפוּאוֹת,",
+              "gloss": "healing"
+            },
+            {
+              "hebrew": "נוֹרָא",
+              "gloss": "awesome"
+            },
+            {
+              "hebrew": "תְהִלּוֹת,",
+              "gloss": "in praises"
+            },
+            {
+              "hebrew": "אֲדוֹן",
+              "gloss": "Master"
+            },
+            {
+              "hebrew": "הַנִּפְלָאוֹת:",
+              "gloss": "of wonders."
+            }
+          ]
         },
         {
           "id": "s1-14",
@@ -304,7 +823,65 @@
             "forever",
             "is His kindness."
           ],
-          "translation": "He renews the work of creation every day, continually, in His goodness. As it is said: “The One who makes great lights, for His kindness is everlasting.”"
+          "translation": "He renews the work of creation every day, continually, in His goodness. As it is said: “The One who makes great lights, for His kindness is everlasting.”",
+          "words": [
+            {
+              "hebrew": "הַמְחַדֵּשׁ",
+              "gloss": "The One who renews"
+            },
+            {
+              "hebrew": "בְּטוּבוֹ",
+              "gloss": "in His goodness"
+            },
+            {
+              "hebrew": "בְּכָל־",
+              "gloss": "every"
+            },
+            {
+              "hebrew": "יוֹם",
+              "gloss": "day"
+            },
+            {
+              "hebrew": "תָּמִיד",
+              "gloss": "continually"
+            },
+            {
+              "hebrew": "מַעֲשֵׂה",
+              "gloss": "the work"
+            },
+            {
+              "hebrew": "בְרֵאשִׁית.",
+              "gloss": "of creation"
+            },
+            {
+              "hebrew": "כָּאָמוּר,",
+              "gloss": "as it is said"
+            },
+            {
+              "hebrew": "לְעֹשֵׂה",
+              "gloss": "the One who makes"
+            },
+            {
+              "hebrew": "אוֹרִים",
+              "gloss": "great"
+            },
+            {
+              "hebrew": "גְּדֹלִים,",
+              "gloss": "lights"
+            },
+            {
+              "hebrew": "כִּי",
+              "gloss": "for"
+            },
+            {
+              "hebrew": "לְעוֹלָם",
+              "gloss": "forever"
+            },
+            {
+              "hebrew": "חַסְדּוֹ:",
+              "gloss": "is His kindness."
+            }
+          ]
         },
         {
           "id": "s1-15",
@@ -318,7 +895,29 @@
             "Creator of",
             "the luminaries."
           ],
-          "translation": "Blessed are You, Adonai, Creator of the luminaries. **Practical cue:** The congregation joins the angelic verses **קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ** and **בָּרוּךְ כְּבוֹד יְיָ מִמְּקוֹמוֹ** when these are recited together. The Alter Rebbe rules that this Kedushah is descriptive of the angels’ praise, so an individual may recite it too. When said with the congregation it is said aloud; it may be recited while seated. It is not the responsive Kedushah of the Amidah."
+          "translation": "Blessed are You, Adonai, Creator of the luminaries. **Practical cue:** The congregation joins the angelic verses **קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ** and **בָּרוּךְ כְּבוֹד יְיָ מִמְּקוֹמוֹ** when these are recited together. The Alter Rebbe rules that this Kedushah is descriptive of the angels’ praise, so an individual may recite it too. When said with the congregation it is said aloud; it may be recited while seated. It is not the responsive Kedushah of the Amidah.",
+          "words": [
+            {
+              "hebrew": "בָּרוּךְ",
+              "gloss": "Blessed"
+            },
+            {
+              "hebrew": "אַתָּה",
+              "gloss": "are You"
+            },
+            {
+              "hebrew": "יְיָ,",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "יוֹצֵר",
+              "gloss": "Creator of"
+            },
+            {
+              "hebrew": "הַמְּאוֹרוֹת:",
+              "gloss": "the luminaries."
+            }
+          ]
         }
       ]
     },
@@ -341,7 +940,8 @@
             "You have shown",
             "upon us."
           ],
-          "translation": "You have loved us with an everlasting love, Adonai our God; You have shown us great and abundant compassion."
+          "translation": "You have loved us with an everlasting love, Adonai our God; You have shown us great and abundant compassion.",
+          "words": null
         },
         {
           "id": "s2-2",
@@ -359,7 +959,45 @@
             "who trusted",
             "in You."
           ],
-          "translation": "Our Father, our King: for the sake of Your great Name, and for the sake of our ancestors who trusted in You."
+          "translation": "Our Father, our King: for the sake of Your great Name, and for the sake of our ancestors who trusted in You.",
+          "words": [
+            {
+              "hebrew": "אָבִינוּ",
+              "gloss": "Our Father"
+            },
+            {
+              "hebrew": "מַלְכֵּנוּ,",
+              "gloss": "our King"
+            },
+            {
+              "hebrew": "בַּעֲבוּר",
+              "gloss": "for the sake of"
+            },
+            {
+              "hebrew": "שִׁמְךָ",
+              "gloss": "Your Name"
+            },
+            {
+              "hebrew": "הַגָּדוֹל",
+              "gloss": "the great"
+            },
+            {
+              "hebrew": "וּבַעֲבוּר",
+              "gloss": "and for the sake of"
+            },
+            {
+              "hebrew": "אֲבוֹתֵינוּ",
+              "gloss": "our ancestors"
+            },
+            {
+              "hebrew": "שֶׁבָּטְחוּ",
+              "gloss": "who trusted"
+            },
+            {
+              "hebrew": "בְךָ:",
+              "gloss": "in You."
+            }
+          ]
         },
         {
           "id": "s2-3",
@@ -378,7 +1016,49 @@
             "favour us, please",
             "and teach us."
           ],
-          "translation": "You taught them the statutes of life, to do Your will with a whole heart; may You likewise favour us and teach us."
+          "translation": "You taught them the statutes of life, to do Your will with a whole heart; may You likewise favour us and teach us.",
+          "words": [
+            {
+              "hebrew": "וַתְּלַמְּדֵם",
+              "gloss": "And You taught them"
+            },
+            {
+              "hebrew": "חֻקֵּי",
+              "gloss": "statutes"
+            },
+            {
+              "hebrew": "חַיִּים,",
+              "gloss": "of life"
+            },
+            {
+              "hebrew": "לַעֲשׂוֹת",
+              "gloss": "to do"
+            },
+            {
+              "hebrew": "רְצוֹנְךָ",
+              "gloss": "Your will"
+            },
+            {
+              "hebrew": "בְּלֵבָב",
+              "gloss": "with a whole"
+            },
+            {
+              "hebrew": "שָׁלֵם,",
+              "gloss": "heart"
+            },
+            {
+              "hebrew": "כֵּן",
+              "gloss": "so"
+            },
+            {
+              "hebrew": "תְּחָנֵּנוּ",
+              "gloss": "favour us, please"
+            },
+            {
+              "hebrew": "וּתְלַמְּדֵנוּ:",
+              "gloss": "and teach us."
+            }
+          ]
         },
         {
           "id": "s2-4",
@@ -399,7 +1079,57 @@
             "to understand",
             "and to gain insight."
           ],
-          "translation": "Our Father, compassionate Father, merciful One, have mercy upon us, please, and place understanding in our hearts, so that we may understand and gain insight."
+          "translation": "Our Father, compassionate Father, merciful One, have mercy upon us, please, and place understanding in our hearts, so that we may understand and gain insight.",
+          "words": [
+            {
+              "hebrew": "אָבִינוּ",
+              "gloss": "Our Father"
+            },
+            {
+              "hebrew": "אָב",
+              "gloss": "Father"
+            },
+            {
+              "hebrew": "הָרַחֲמָן,",
+              "gloss": "of compassion"
+            },
+            {
+              "hebrew": "הַמְרַחֵם,",
+              "gloss": "the One who has mercy"
+            },
+            {
+              "hebrew": "רַחֵם־",
+              "gloss": "have mercy"
+            },
+            {
+              "hebrew": "נָא",
+              "gloss": "please"
+            },
+            {
+              "hebrew": "עָלֵינוּ,",
+              "gloss": "upon us"
+            },
+            {
+              "hebrew": "וְתֵן",
+              "gloss": "and give"
+            },
+            {
+              "hebrew": "בְּלִבֵּנוּ",
+              "gloss": "in our heart"
+            },
+            {
+              "hebrew": "בִּינָה",
+              "gloss": "understanding"
+            },
+            {
+              "hebrew": "לְהָבִין",
+              "gloss": "to understand"
+            },
+            {
+              "hebrew": "וּלְהַשְׂכִּיל:",
+              "gloss": "and to gain insight."
+            }
+          ]
         },
         {
           "id": "s2-5",
@@ -419,7 +1149,8 @@
             "of Your Torah",
             "with love."
           ],
-          "translation": "May we hear, learn and teach; observe and act; and lovingly fulfil all the teachings of Your Torah."
+          "translation": "May we hear, learn and teach; observe and act; and lovingly fulfil all the teachings of Your Torah.",
+          "words": null
         },
         {
           "id": "s2-6",
@@ -439,7 +1170,8 @@
             "and to revere",
             "Your Name."
           ],
-          "translation": "Enlighten our eyes with Your Torah; bind our hearts to Your commandments; and unite our hearts to love and revere Your Name."
+          "translation": "Enlighten our eyes with Your Torah; bind our hearts to Your commandments; and unite our hearts to love and revere Your Name.",
+          "words": null
         },
         {
           "id": "s2-7",
@@ -456,7 +1188,41 @@
             "forever",
             "and ever."
           ],
-          "translation": "May we never be ashamed, disgraced or caused to stumble, forever and ever."
+          "translation": "May we never be ashamed, disgraced or caused to stumble, forever and ever.",
+          "words": [
+            {
+              "hebrew": "וְלֹא־",
+              "gloss": "And may we not"
+            },
+            {
+              "hebrew": "נֵבוֹשׁ,",
+              "gloss": "be ashamed"
+            },
+            {
+              "hebrew": "וְלֹא־",
+              "gloss": "and may we not"
+            },
+            {
+              "hebrew": "נִכָּלֵם,",
+              "gloss": "be disgraced"
+            },
+            {
+              "hebrew": "וְלֹא־",
+              "gloss": "and may we not"
+            },
+            {
+              "hebrew": "נִכָּשֵׁל,",
+              "gloss": "stumble/fail"
+            },
+            {
+              "hebrew": "לְעוֹלָם",
+              "gloss": "forever"
+            },
+            {
+              "hebrew": "וָעֶד:",
+              "gloss": "and ever."
+            }
+          ]
         },
         {
           "id": "s2-8",
@@ -474,7 +1240,45 @@
             "and be glad",
             "in Your salvation."
           ],
-          "translation": "For we have trusted in Your great and awesome holy Name; let us rejoice and be glad in Your deliverance."
+          "translation": "For we have trusted in Your great and awesome holy Name; let us rejoice and be glad in Your deliverance.",
+          "words": [
+            {
+              "hebrew": "כִּי",
+              "gloss": "For"
+            },
+            {
+              "hebrew": "בְשֵׁם",
+              "gloss": "in the Name"
+            },
+            {
+              "hebrew": "קָדְשְׁךָ",
+              "gloss": "of Your holiness"
+            },
+            {
+              "hebrew": "הַגָּדוֹל",
+              "gloss": "the great"
+            },
+            {
+              "hebrew": "וְהַנּוֹרָא",
+              "gloss": "and the awesome"
+            },
+            {
+              "hebrew": "בָּטָחְנוּ,",
+              "gloss": "we have trusted"
+            },
+            {
+              "hebrew": "נָגִילָה",
+              "gloss": "let us rejoice"
+            },
+            {
+              "hebrew": "וְנִשְׂמְחָה",
+              "gloss": "and be glad"
+            },
+            {
+              "hebrew": "בִּישׁוּעָתֶךָ:",
+              "gloss": "in Your salvation."
+            }
+          ]
         },
         {
           "id": "s2-9",
@@ -493,7 +1297,49 @@
             "selah",
             "and ever."
           ],
-          "translation": "May Your compassion, Adonai our God, and Your abundant kindness never leave us, forever and ever."
+          "translation": "May Your compassion, Adonai our God, and Your abundant kindness never leave us, forever and ever.",
+          "words": [
+            {
+              "hebrew": "וְרַחֲמֶיךָ",
+              "gloss": "And Your compassion"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "אֱלֹהֵינוּ,",
+              "gloss": "our God"
+            },
+            {
+              "hebrew": "וַחֲסָדֶיךָ",
+              "gloss": "and Your kindnesses"
+            },
+            {
+              "hebrew": "הָרַבִּים,",
+              "gloss": "the many"
+            },
+            {
+              "hebrew": "אַל",
+              "gloss": "may they not"
+            },
+            {
+              "hebrew": "יַעַזְבֻנוּ",
+              "gloss": "forsake us"
+            },
+            {
+              "hebrew": "נֶצַח",
+              "gloss": "forever"
+            },
+            {
+              "hebrew": "סֶלָה",
+              "gloss": "selah"
+            },
+            {
+              "hebrew": "וָעֶד:",
+              "gloss": "and ever."
+            }
+          ]
         },
         {
           "id": "s2-10",
@@ -513,7 +1359,53 @@
             "corners",
             "of the earth."
           ],
-          "translation": "Hasten and bring blessing and peace upon us soon; bring us peacefully from the four corners of the earth."
+          "translation": "Hasten and bring blessing and peace upon us soon; bring us peacefully from the four corners of the earth.",
+          "words": [
+            {
+              "hebrew": "מַהֵר",
+              "gloss": "Hasten"
+            },
+            {
+              "hebrew": "וְהָבֵא",
+              "gloss": "and bring"
+            },
+            {
+              "hebrew": "עָלֵינוּ",
+              "gloss": "upon us"
+            },
+            {
+              "hebrew": "בְּרָכָה",
+              "gloss": "blessing"
+            },
+            {
+              "hebrew": "וְשָׁלוֹם",
+              "gloss": "and peace"
+            },
+            {
+              "hebrew": "מְהֵרָה,",
+              "gloss": "soon"
+            },
+            {
+              "hebrew": "וַהֲבִיאֵנוּ",
+              "gloss": "and bring us"
+            },
+            {
+              "hebrew": "לְשָׁלוֹם",
+              "gloss": "in peace"
+            },
+            {
+              "hebrew": "מֵאַרְבַּע",
+              "gloss": "from four"
+            },
+            {
+              "hebrew": "כַּנְפוֹת",
+              "gloss": "corners"
+            },
+            {
+              "hebrew": "הָאָרֶץ:",
+              "gloss": "of the earth."
+            }
+          ]
         },
         {
           "id": "s2-11",
@@ -531,7 +1423,45 @@
             "upright/freely",
             "to our land."
           ],
-          "translation": "Break the yoke of the nations from our necks, and lead us swiftly, upright and free, to our land."
+          "translation": "Break the yoke of the nations from our necks, and lead us swiftly, upright and free, to our land.",
+          "words": [
+            {
+              "hebrew": "וּשְׁבוֹר",
+              "gloss": "And break"
+            },
+            {
+              "hebrew": "עֹל",
+              "gloss": "the yoke"
+            },
+            {
+              "hebrew": "הַגּוֹיִם",
+              "gloss": "of the nations"
+            },
+            {
+              "hebrew": "מֵעַל",
+              "gloss": "from upon"
+            },
+            {
+              "hebrew": "צַוָּארֵנוּ,",
+              "gloss": "our neck"
+            },
+            {
+              "hebrew": "וְתוֹלִיכֵנוּ",
+              "gloss": "and lead us"
+            },
+            {
+              "hebrew": "מְהֵרָה",
+              "gloss": "soon"
+            },
+            {
+              "hebrew": "קוֹמְמִיּוּת",
+              "gloss": "upright/freely"
+            },
+            {
+              "hebrew": "לְאַרְצֵנוּ:",
+              "gloss": "to our land."
+            }
+          ]
         },
         {
           "id": "s2-12",
@@ -550,7 +1480,49 @@
             "people",
             "and language."
           ],
-          "translation": "For You are God who brings deliverance; You chose us from every people and language."
+          "translation": "For You are God who brings deliverance; You chose us from every people and language.",
+          "words": [
+            {
+              "hebrew": "כִּי",
+              "gloss": "For"
+            },
+            {
+              "hebrew": "אֵל",
+              "gloss": "God"
+            },
+            {
+              "hebrew": "פּוֹעֵל",
+              "gloss": "working"
+            },
+            {
+              "hebrew": "יְשׁוּעוֹת",
+              "gloss": "deliverances"
+            },
+            {
+              "hebrew": "אָתָּה,",
+              "gloss": "are You"
+            },
+            {
+              "hebrew": "וּבָנוּ",
+              "gloss": "and in us"
+            },
+            {
+              "hebrew": "בָחַרְתָּ",
+              "gloss": "You chose"
+            },
+            {
+              "hebrew": "מִכָּל",
+              "gloss": "from every"
+            },
+            {
+              "hebrew": "עַם",
+              "gloss": "people"
+            },
+            {
+              "hebrew": "וְלָשׁוֹן:",
+              "gloss": "and language."
+            }
+          ]
         },
         {
           "id": "s2-13",
@@ -569,7 +1541,8 @@
             "and to love",
             "Your Name."
           ],
-          "translation": "You have drawn us near, our King, to Your great Name in love, so that we may thank You, proclaim Your unity and love Your Name."
+          "translation": "You have drawn us near, our King, to Your great Name in love, so that we may thank You, proclaim Your unity and love Your Name.",
+          "words": null
         },
         {
           "id": "s2-14",
@@ -585,7 +1558,37 @@
             "Israel",
             "with love."
           ],
-          "translation": "Blessed are You, Adonai, who lovingly chooses His people Israel. **Practical cue:** Do **not** insert Amen between Ahavat Olam and Shema. This blessing concludes the blessings before Shema; an Amen here would interrupt the sequence. Begin Shema immediately after its closing words."
+          "translation": "Blessed are You, Adonai, who lovingly chooses His people Israel. **Practical cue:** Do **not** insert Amen between Ahavat Olam and Shema. This blessing concludes the blessings before Shema; an Amen here would interrupt the sequence. Begin Shema immediately after its closing words.",
+          "words": [
+            {
+              "hebrew": "בָּרוּךְ",
+              "gloss": "Blessed"
+            },
+            {
+              "hebrew": "אַתָּה",
+              "gloss": "are You"
+            },
+            {
+              "hebrew": "יְיָ,",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "הַבּוֹחֵר",
+              "gloss": "the One who chooses"
+            },
+            {
+              "hebrew": "בְּעַמּוֹ",
+              "gloss": "His people"
+            },
+            {
+              "hebrew": "יִשְׂרָאֵל",
+              "gloss": "Israel"
+            },
+            {
+              "hebrew": "בְּאַהֲבָה:",
+              "gloss": "with love."
+            }
+          ]
         }
       ]
     },
@@ -606,7 +1609,33 @@
             "Adonai",
             "one."
           ],
-          "translation": "Hear, Israel: Adonai is our God, Adonai is One."
+          "translation": "Hear, Israel: Adonai is our God, Adonai is One.",
+          "words": [
+            {
+              "hebrew": "שְׁמַע",
+              "gloss": "Hear"
+            },
+            {
+              "hebrew": "יִשְׂרָאֵל",
+              "gloss": "Israel"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "אֱלֹהֵינוּ",
+              "gloss": "our God"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "אֶחָד:",
+              "gloss": "one."
+            }
+          ]
         },
         {
           "id": "s3-2",
@@ -621,7 +1650,33 @@
             "for ever",
             "and ever."
           ],
-          "translation": "Blessed be the name of the glory of His kingdom for ever and ever. **Practical cue:** Say the first verse clearly and audibly, traditionally with the right hand covering the eyes, concentrating on the declaration. Say **בָּרוּךְ שֵׁם** quietly. Then continue directly into the first paragraph. ## First paragraph — וְאָהַבְתָּ"
+          "translation": "Blessed be the name of the glory of His kingdom for ever and ever. **Practical cue:** Say the first verse clearly and audibly, traditionally with the right hand covering the eyes, concentrating on the declaration. Say **בָּרוּךְ שֵׁם** quietly. Then continue directly into the first paragraph. ## First paragraph — וְאָהַבְתָּ",
+          "words": [
+            {
+              "hebrew": "בָּרוּךְ",
+              "gloss": "Blessed"
+            },
+            {
+              "hebrew": "שֵׁם",
+              "gloss": "be the name"
+            },
+            {
+              "hebrew": "כְּבוֹד",
+              "gloss": "of the glory"
+            },
+            {
+              "hebrew": "מַלְכוּתוֹ",
+              "gloss": "of His kingdom"
+            },
+            {
+              "hebrew": "לְעוֹלָם",
+              "gloss": "for ever"
+            },
+            {
+              "hebrew": "וָעֶד:",
+              "gloss": "and ever."
+            }
+          ]
         },
         {
           "id": "s3-3",
@@ -643,7 +1698,8 @@
             "all",
             "your might."
           ],
-          "translation": "You shall love Adonai your God with all your heart, with all your soul and with all your might."
+          "translation": "You shall love Adonai your God with all your heart, with all your soul and with all your might.",
+          "words": null
         },
         {
           "id": "s3-4",
@@ -661,7 +1717,45 @@
             "upon",
             "your heart."
           ],
-          "translation": "These words that I command you today shall be upon your heart."
+          "translation": "These words that I command you today shall be upon your heart.",
+          "words": [
+            {
+              "hebrew": "וְהָיוּ",
+              "gloss": "And they shall be"
+            },
+            {
+              "hebrew": "הַדְּבָרִים",
+              "gloss": "the words"
+            },
+            {
+              "hebrew": "הָאֵלֶּה",
+              "gloss": "these"
+            },
+            {
+              "hebrew": "אֲשֶׁר",
+              "gloss": "that"
+            },
+            {
+              "hebrew": "אָנֹכִי",
+              "gloss": "I"
+            },
+            {
+              "hebrew": "מְצַוְּךָ",
+              "gloss": "am commanding you"
+            },
+            {
+              "hebrew": "הַיּוֹם",
+              "gloss": "today"
+            },
+            {
+              "hebrew": "עַל־",
+              "gloss": "upon"
+            },
+            {
+              "hebrew": "לְבָבֶךָ:",
+              "gloss": "your heart."
+            }
+          ]
         },
         {
           "id": "s3-5",
@@ -680,7 +1774,49 @@
             "and when you lie down",
             "and when you rise."
           ],
-          "translation": "Teach them diligently to your children, and speak of them when you sit at home, when you walk along the way, when you lie down and when you rise."
+          "translation": "Teach them diligently to your children, and speak of them when you sit at home, when you walk along the way, when you lie down and when you rise.",
+          "words": [
+            {
+              "hebrew": "וְשִׁנַּנְתָּם",
+              "gloss": "And you shall impress/repeat them"
+            },
+            {
+              "hebrew": "לְבָנֶיךָ",
+              "gloss": "to your children"
+            },
+            {
+              "hebrew": "וְדִבַּרְתָּ",
+              "gloss": "and you shall speak"
+            },
+            {
+              "hebrew": "בָּם",
+              "gloss": "about them"
+            },
+            {
+              "hebrew": "בְּשִׁבְתְּךָ",
+              "gloss": "when you sit"
+            },
+            {
+              "hebrew": "בְּבֵיתֶךָ",
+              "gloss": "in your house"
+            },
+            {
+              "hebrew": "וּבְלֶכְתְּךָ",
+              "gloss": "and when you walk"
+            },
+            {
+              "hebrew": "בַדֶּרֶךְ",
+              "gloss": "on the way"
+            },
+            {
+              "hebrew": "וּבְשָׁכְבְּךָ",
+              "gloss": "and when you lie down"
+            },
+            {
+              "hebrew": "וּבְקוּמֶךָ:",
+              "gloss": "and when you rise."
+            }
+          ]
         },
         {
           "id": "s3-6",
@@ -697,7 +1833,41 @@
             "between",
             "your eyes."
           ],
-          "translation": "Bind them as a sign upon your arm, and let them be frontlets between your eyes."
+          "translation": "Bind them as a sign upon your arm, and let them be frontlets between your eyes.",
+          "words": [
+            {
+              "hebrew": "וּקְשַׁרְתָּם",
+              "gloss": "And you shall bind them"
+            },
+            {
+              "hebrew": "לְאוֹת",
+              "gloss": "as a sign"
+            },
+            {
+              "hebrew": "עַל־",
+              "gloss": "upon"
+            },
+            {
+              "hebrew": "יָדֶךָ",
+              "gloss": "your hand/arm"
+            },
+            {
+              "hebrew": "וְהָיוּ",
+              "gloss": "and they shall be"
+            },
+            {
+              "hebrew": "לְטֹטָפֹת",
+              "gloss": "as frontlets"
+            },
+            {
+              "hebrew": "בֵּין",
+              "gloss": "between"
+            },
+            {
+              "hebrew": "עֵינֶיךָ:",
+              "gloss": "your eyes."
+            }
+          ]
         },
         {
           "id": "s3-7",
@@ -712,7 +1882,8 @@
             "and on",
             "your gates."
           ],
-          "translation": "Write them on the doorposts of your house and on your gates. ## Second paragraph — וְהָיָה אִם־שָׁמֹעַ"
+          "translation": "Write them on the doorposts of your house and on your gates. ## Second paragraph — וְהָיָה אִם־שָׁמֹעַ",
+          "words": null
         },
         {
           "id": "s3-8",
@@ -743,7 +1914,8 @@
             "all",
             "your soul."
           ],
-          "translation": "If you truly heed My commandments that I command you today, loving Adonai your God and serving Him with all your heart and all your soul…"
+          "translation": "If you truly heed My commandments that I command you today, loving Adonai your God and serving Him with all your heart and all your soul…",
+          "words": null
         },
         {
           "id": "s3-9",
@@ -762,7 +1934,49 @@
             "your new wine",
             "and your oil."
           ],
-          "translation": "I shall give the rain for your land in its proper season, the early rain and the late rain, and you will gather your grain, wine and oil."
+          "translation": "I shall give the rain for your land in its proper season, the early rain and the late rain, and you will gather your grain, wine and oil.",
+          "words": [
+            {
+              "hebrew": "וְנָתַתִּי",
+              "gloss": "And I shall give"
+            },
+            {
+              "hebrew": "מְטַר־",
+              "gloss": "the rain"
+            },
+            {
+              "hebrew": "אַרְצְכֶם",
+              "gloss": "of your land"
+            },
+            {
+              "hebrew": "בְּעִתּוֹ",
+              "gloss": "in its season"
+            },
+            {
+              "hebrew": "יוֹרֶה",
+              "gloss": "the early rain"
+            },
+            {
+              "hebrew": "וּמַלְקוֹשׁ",
+              "gloss": "and the late rain"
+            },
+            {
+              "hebrew": "וְאָסַפְתָּ",
+              "gloss": "and you shall gather"
+            },
+            {
+              "hebrew": "דְגָנֶךָ",
+              "gloss": "your grain"
+            },
+            {
+              "hebrew": "וְתִירֹשְׁךָ",
+              "gloss": "your new wine"
+            },
+            {
+              "hebrew": "וְיִצְהָרֶךָ:",
+              "gloss": "and your oil."
+            }
+          ]
         },
         {
           "id": "s3-10",
@@ -777,7 +1991,33 @@
             "and you shall eat",
             "and be satisfied."
           ],
-          "translation": "I shall provide vegetation in your fields for your livestock, and you will eat and be satisfied."
+          "translation": "I shall provide vegetation in your fields for your livestock, and you will eat and be satisfied.",
+          "words": [
+            {
+              "hebrew": "וְנָתַתִּי",
+              "gloss": "And I shall give"
+            },
+            {
+              "hebrew": "עֵשֶׂב",
+              "gloss": "grass/vegetation"
+            },
+            {
+              "hebrew": "בְּשָׂדְךָ",
+              "gloss": "in your field"
+            },
+            {
+              "hebrew": "לִבְהֶמְתֶּךָ",
+              "gloss": "for your livestock"
+            },
+            {
+              "hebrew": "וְאָכַלְתָּ",
+              "gloss": "and you shall eat"
+            },
+            {
+              "hebrew": "וְשָׂבָעְתָּ:",
+              "gloss": "and be satisfied."
+            }
+          ]
         },
         {
           "id": "s3-11",
@@ -796,7 +2036,8 @@
             "and bow down",
             "to them."
           ],
-          "translation": "Take care that your hearts are not enticed, so that you turn aside, serve other gods and bow down to them."
+          "translation": "Take care that your hearts are not enticed, so that you turn aside, serve other gods and bow down to them.",
+          "words": null
         },
         {
           "id": "s3-12",
@@ -825,7 +2066,8 @@
             "is giving",
             "to you."
           ],
-          "translation": "Then Adonai’s anger will burn against you: He will close the heavens so that there is no rain, the ground will not yield its produce, and you will quickly perish from the good land that Adonai is giving you."
+          "translation": "Then Adonai’s anger will burn against you: He will close the heavens so that there is no rain, the ground will not yield its produce, and you will quickly perish from the good land that Adonai is giving you.",
+          "words": null
         },
         {
           "id": "s3-13",
@@ -851,7 +2093,77 @@
             "between",
             "your eyes."
           ],
-          "translation": "Place these words of Mine upon your heart and your soul; bind them as a sign upon your arm, and let them be frontlets between your eyes."
+          "translation": "Place these words of Mine upon your heart and your soul; bind them as a sign upon your arm, and let them be frontlets between your eyes.",
+          "words": [
+            {
+              "hebrew": "וְשַׂמְתֶּם",
+              "gloss": "And you shall place"
+            },
+            {
+              "hebrew": "אֶת־",
+              "gloss": "(the direct-object marker)"
+            },
+            {
+              "hebrew": "דְּבָרַי",
+              "gloss": "My words"
+            },
+            {
+              "hebrew": "אֵלֶּה",
+              "gloss": "these"
+            },
+            {
+              "hebrew": "עַל־",
+              "gloss": "upon"
+            },
+            {
+              "hebrew": "לְבַבְכֶם",
+              "gloss": "your heart"
+            },
+            {
+              "hebrew": "וְעַל־",
+              "gloss": "and upon"
+            },
+            {
+              "hebrew": "נַפְשְׁכֶם",
+              "gloss": "your soul"
+            },
+            {
+              "hebrew": "וּקְשַׁרְתֶּם",
+              "gloss": "and you shall bind"
+            },
+            {
+              "hebrew": "אֹתָם",
+              "gloss": "them"
+            },
+            {
+              "hebrew": "לְאוֹת",
+              "gloss": "as a sign"
+            },
+            {
+              "hebrew": "עַל־",
+              "gloss": "upon"
+            },
+            {
+              "hebrew": "יֶדְכֶם",
+              "gloss": "your hand/arm"
+            },
+            {
+              "hebrew": "וְהָיוּ",
+              "gloss": "and they shall be"
+            },
+            {
+              "hebrew": "לְטֹטָפֹת",
+              "gloss": "as frontlets"
+            },
+            {
+              "hebrew": "בֵּין",
+              "gloss": "between"
+            },
+            {
+              "hebrew": "עֵינֵיכֶם:",
+              "gloss": "your eyes."
+            }
+          ]
         },
         {
           "id": "s3-14",
@@ -872,7 +2184,57 @@
             "and when you lie down",
             "and when you rise."
           ],
-          "translation": "Teach them to your children, speaking of them when you sit at home, when you walk along the way, when you lie down and when you rise."
+          "translation": "Teach them to your children, speaking of them when you sit at home, when you walk along the way, when you lie down and when you rise.",
+          "words": [
+            {
+              "hebrew": "וְלִמַּדְתֶּם",
+              "gloss": "And you shall teach"
+            },
+            {
+              "hebrew": "אֹתָם",
+              "gloss": "them"
+            },
+            {
+              "hebrew": "אֶת־",
+              "gloss": "(the direct-object marker)"
+            },
+            {
+              "hebrew": "בְּנֵיכֶם",
+              "gloss": "your children"
+            },
+            {
+              "hebrew": "לְדַבֵּר",
+              "gloss": "to speak"
+            },
+            {
+              "hebrew": "בָּם",
+              "gloss": "about them"
+            },
+            {
+              "hebrew": "בְּשִׁבְתְּךָ",
+              "gloss": "when you sit"
+            },
+            {
+              "hebrew": "בְּבֵיתֶךָ",
+              "gloss": "in your house"
+            },
+            {
+              "hebrew": "וּבְלֶכְתְּךָ",
+              "gloss": "and when you walk"
+            },
+            {
+              "hebrew": "בַדֶּרֶךְ",
+              "gloss": "on the way"
+            },
+            {
+              "hebrew": "וּבְשָׁכְבְּךָ",
+              "gloss": "and when you lie down"
+            },
+            {
+              "hebrew": "וּבְקוּמֶךָ:",
+              "gloss": "and when you rise."
+            }
+          ]
         },
         {
           "id": "s3-15",
@@ -887,7 +2249,8 @@
             "and on",
             "your gates."
           ],
-          "translation": "Write them on the doorposts of your house and on your gates."
+          "translation": "Write them on the doorposts of your house and on your gates.",
+          "words": null
         },
         {
           "id": "s3-16",
@@ -913,7 +2276,77 @@
             "upon",
             "the earth."
           ],
-          "translation": "So that your days and the days of your children may be prolonged upon the land that Adonai swore to your ancestors to give them, for as long as the heavens are over the earth. ## Third paragraph — וַיֹּאמֶר יְיָ"
+          "translation": "So that your days and the days of your children may be prolonged upon the land that Adonai swore to your ancestors to give them, for as long as the heavens are over the earth. ## Third paragraph — וַיֹּאמֶר יְיָ",
+          "words": [
+            {
+              "hebrew": "לְמַעַן",
+              "gloss": "So that"
+            },
+            {
+              "hebrew": "יִרְבּוּ",
+              "gloss": "may increase"
+            },
+            {
+              "hebrew": "יְמֵיכֶם",
+              "gloss": "your days"
+            },
+            {
+              "hebrew": "וִימֵי",
+              "gloss": "and the days"
+            },
+            {
+              "hebrew": "בְנֵיכֶם",
+              "gloss": "of your children"
+            },
+            {
+              "hebrew": "עַל",
+              "gloss": "upon"
+            },
+            {
+              "hebrew": "הָאֲדָמָה",
+              "gloss": "the ground"
+            },
+            {
+              "hebrew": "אֲשֶׁר",
+              "gloss": "which"
+            },
+            {
+              "hebrew": "נִשְׁבַּע",
+              "gloss": "swore"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "לַאֲבֹתֵיכֶם",
+              "gloss": "to your ancestors"
+            },
+            {
+              "hebrew": "לָתֵת",
+              "gloss": "to give"
+            },
+            {
+              "hebrew": "לָהֶם",
+              "gloss": "to them"
+            },
+            {
+              "hebrew": "כִּימֵי",
+              "gloss": "like the days"
+            },
+            {
+              "hebrew": "הַשָּׁמַיִם",
+              "gloss": "of the heavens"
+            },
+            {
+              "hebrew": "עַל־",
+              "gloss": "upon"
+            },
+            {
+              "hebrew": "הָאָרֶץ:",
+              "gloss": "the earth."
+            }
+          ]
         },
         {
           "id": "s3-17",
@@ -927,7 +2360,29 @@
             "Moses",
             "saying."
           ],
-          "translation": "Adonai spoke to Moses, saying:"
+          "translation": "Adonai spoke to Moses, saying:",
+          "words": [
+            {
+              "hebrew": "וַיֹּאמֶר",
+              "gloss": "And He said"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "אֶל־",
+              "gloss": "to"
+            },
+            {
+              "hebrew": "מֹשֶׁה",
+              "gloss": "Moses"
+            },
+            {
+              "hebrew": "לֵּאמֹר:",
+              "gloss": "saying."
+            }
+          ]
         },
         {
           "id": "s3-18",
@@ -955,7 +2410,85 @@
             "a thread",
             "of blue-purple."
           ],
-          "translation": "Speak to the children of Israel and tell them to make fringes on the corners of their garments throughout their generations, and to place a thread of blue-purple wool on the fringe of each corner."
+          "translation": "Speak to the children of Israel and tell them to make fringes on the corners of their garments throughout their generations, and to place a thread of blue-purple wool on the fringe of each corner.",
+          "words": [
+            {
+              "hebrew": "דַּבֵּר",
+              "gloss": "Speak"
+            },
+            {
+              "hebrew": "אֶל־",
+              "gloss": "to"
+            },
+            {
+              "hebrew": "בְּנֵי",
+              "gloss": "the children"
+            },
+            {
+              "hebrew": "יִשְׂרָאֵל",
+              "gloss": "of Israel"
+            },
+            {
+              "hebrew": "וְאָמַרְתָּ",
+              "gloss": "and you shall say"
+            },
+            {
+              "hebrew": "אֲלֵהֶם",
+              "gloss": "to them"
+            },
+            {
+              "hebrew": "וְעָשׂוּ",
+              "gloss": "and they shall make"
+            },
+            {
+              "hebrew": "לָהֶם",
+              "gloss": "for themselves"
+            },
+            {
+              "hebrew": "צִיצִת",
+              "gloss": "fringes"
+            },
+            {
+              "hebrew": "עַל־",
+              "gloss": "on"
+            },
+            {
+              "hebrew": "כַּנְפֵי",
+              "gloss": "the corners"
+            },
+            {
+              "hebrew": "בִגְדֵיהֶם",
+              "gloss": "of their garments"
+            },
+            {
+              "hebrew": "לְדֹרֹתָם",
+              "gloss": "for their generations"
+            },
+            {
+              "hebrew": "וְנָתְנוּ",
+              "gloss": "and they shall place"
+            },
+            {
+              "hebrew": "עַל־",
+              "gloss": "on"
+            },
+            {
+              "hebrew": "צִיצִת",
+              "gloss": "the fringe"
+            },
+            {
+              "hebrew": "הַכָּנָף",
+              "gloss": "of the corner"
+            },
+            {
+              "hebrew": "פְּתִיל",
+              "gloss": "a thread"
+            },
+            {
+              "hebrew": "תְּכֵלֶת:",
+              "gloss": "of blue-purple."
+            }
+          ]
         },
         {
           "id": "s3-19",
@@ -984,7 +2517,8 @@
             "you are straying after",
             "them."
           ],
-          "translation": "They shall be fringes for you; when you see them, you will remember all the commandments of Adonai and do them, and not stray after your heart and your eyes, after which you are prone to wander."
+          "translation": "They shall be fringes for you; when you see them, you will remember all the commandments of Adonai and do them, and not stray after your heart and your eyes, after which you are prone to wander.",
+          "words": null
         },
         {
           "id": "s3-20",
@@ -1002,7 +2536,45 @@
             "holy",
             "to your God."
           ],
-          "translation": "Thus you will remember and do all My commandments, and be holy to your God."
+          "translation": "Thus you will remember and do all My commandments, and be holy to your God.",
+          "words": [
+            {
+              "hebrew": "לְמַעַן",
+              "gloss": "So that"
+            },
+            {
+              "hebrew": "תִּזְכְּרוּ",
+              "gloss": "you may remember"
+            },
+            {
+              "hebrew": "וַעֲשִׂיתֶם",
+              "gloss": "and do"
+            },
+            {
+              "hebrew": "אֶת־",
+              "gloss": "(the direct-object marker)"
+            },
+            {
+              "hebrew": "כָּל־",
+              "gloss": "all"
+            },
+            {
+              "hebrew": "מִצְוֹתָי",
+              "gloss": "My commandments"
+            },
+            {
+              "hebrew": "וִהְיִיתֶם",
+              "gloss": "and you shall be"
+            },
+            {
+              "hebrew": "קְדֹשִׁים",
+              "gloss": "holy"
+            },
+            {
+              "hebrew": "לֵאלֹהֵיכֶם:",
+              "gloss": "to your God."
+            }
+          ]
         },
         {
           "id": "s3-21",
@@ -1025,7 +2597,65 @@
             "Adonai",
             "your God."
           ],
-          "translation": "I am Adonai your God, who brought you out of the land of Egypt to be your God. I am Adonai your God."
+          "translation": "I am Adonai your God, who brought you out of the land of Egypt to be your God. I am Adonai your God.",
+          "words": [
+            {
+              "hebrew": "אֲנִי",
+              "gloss": "I"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "אֱלֹהֵיכֶם",
+              "gloss": "your God"
+            },
+            {
+              "hebrew": "אֲשֶׁר",
+              "gloss": "who"
+            },
+            {
+              "hebrew": "הוֹצֵאתִי",
+              "gloss": "brought out"
+            },
+            {
+              "hebrew": "אֶתְכֶם",
+              "gloss": "you"
+            },
+            {
+              "hebrew": "מֵאֶרֶץ",
+              "gloss": "from the land"
+            },
+            {
+              "hebrew": "מִצְרַיִם",
+              "gloss": "of Egypt"
+            },
+            {
+              "hebrew": "לִהְיוֹת",
+              "gloss": "to be"
+            },
+            {
+              "hebrew": "לָכֶם",
+              "gloss": "for you"
+            },
+            {
+              "hebrew": "לֵאלֹהִים",
+              "gloss": "God"
+            },
+            {
+              "hebrew": "אֲנִי",
+              "gloss": "I"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "אֱלֹהֵיכֶם:",
+              "gloss": "your God."
+            }
+          ]
         }
       ]
     },
@@ -1061,7 +2691,93 @@
             "for ever",
             "and ever."
           ],
-          "translation": "This matter is true, firm, established, enduring, upright, faithful, beloved, cherished, desirable, pleasant, awe-inspiring, mighty, well-ordered, accepted, good and beautiful for us for ever."
+          "translation": "This matter is true, firm, established, enduring, upright, faithful, beloved, cherished, desirable, pleasant, awe-inspiring, mighty, well-ordered, accepted, good and beautiful for us for ever.",
+          "words": [
+            {
+              "hebrew": "אֱמֶת",
+              "gloss": "Truth"
+            },
+            {
+              "hebrew": "וְיַצִּיב",
+              "gloss": "and firm"
+            },
+            {
+              "hebrew": "וְנָכוֹן",
+              "gloss": "and established"
+            },
+            {
+              "hebrew": "וְקַיָּם",
+              "gloss": "and enduring"
+            },
+            {
+              "hebrew": "וְיָשָׁר",
+              "gloss": "and upright"
+            },
+            {
+              "hebrew": "וְנֶאֱמָן",
+              "gloss": "and faithful"
+            },
+            {
+              "hebrew": "וְאָהוּב",
+              "gloss": "and beloved"
+            },
+            {
+              "hebrew": "וְחָבִיב",
+              "gloss": "and cherished"
+            },
+            {
+              "hebrew": "וְנֶחְמָד",
+              "gloss": "and desirable"
+            },
+            {
+              "hebrew": "וְנָעִים",
+              "gloss": "and pleasant"
+            },
+            {
+              "hebrew": "וְנוֹרָא",
+              "gloss": "and awe-inspiring"
+            },
+            {
+              "hebrew": "וְאַדִּיר",
+              "gloss": "and mighty"
+            },
+            {
+              "hebrew": "וּמְתֻקָּן",
+              "gloss": "and prepared/ordered"
+            },
+            {
+              "hebrew": "וּמְקֻבָּל",
+              "gloss": "and accepted"
+            },
+            {
+              "hebrew": "וְטוֹב",
+              "gloss": "and good"
+            },
+            {
+              "hebrew": "וְיָפֶה",
+              "gloss": "and beautiful"
+            },
+            {
+              "hebrew": "הַדָּבָר",
+              "gloss": "the matter"
+            },
+            {
+              "hebrew": "הַזֶּה",
+              "gloss": "this"
+            },
+            {
+              "hebrew": "עָלֵינוּ",
+              "gloss": "upon us"
+            },
+            {
+              "hebrew": "לְעוֹלָם",
+              "gloss": "for ever"
+            },
+            {
+              "hebrew": "וָעֶד:",
+              "gloss": "and ever."
+            }
+          ]
         },
         {
           "id": "s4-2",
@@ -1090,7 +2806,89 @@
             "for ever",
             "endures."
           ],
-          "translation": "In truth: God of eternity, our King, Rock of Jacob and Shield of our salvation. From generation to generation He endures; His Name endures, His throne is established, and His kingdom and faithfulness endure for ever."
+          "translation": "In truth: God of eternity, our King, Rock of Jacob and Shield of our salvation. From generation to generation He endures; His Name endures, His throne is established, and His kingdom and faithfulness endure for ever.",
+          "words": [
+            {
+              "hebrew": "אֱמֶת",
+              "gloss": "Truth"
+            },
+            {
+              "hebrew": "אֱלֹהֵי",
+              "gloss": "God of"
+            },
+            {
+              "hebrew": "עוֹלָם",
+              "gloss": "eternity"
+            },
+            {
+              "hebrew": "מַלְכֵּנוּ",
+              "gloss": "our King"
+            },
+            {
+              "hebrew": "צוּר",
+              "gloss": "Rock of"
+            },
+            {
+              "hebrew": "יַעֲקֹב",
+              "gloss": "Jacob"
+            },
+            {
+              "hebrew": "מָגֵן",
+              "gloss": "Shield of"
+            },
+            {
+              "hebrew": "יִשְׁעֵנוּ,",
+              "gloss": "our salvation"
+            },
+            {
+              "hebrew": "לְדֹר",
+              "gloss": "from generation"
+            },
+            {
+              "hebrew": "וָדֹר",
+              "gloss": "to generation"
+            },
+            {
+              "hebrew": "הוּא",
+              "gloss": "He"
+            },
+            {
+              "hebrew": "קַיָּם,",
+              "gloss": "endures"
+            },
+            {
+              "hebrew": "וּשְׁמוֹ",
+              "gloss": "and His Name"
+            },
+            {
+              "hebrew": "קַיָּם,",
+              "gloss": "endures"
+            },
+            {
+              "hebrew": "וְכִסְאוֹ",
+              "gloss": "and His throne"
+            },
+            {
+              "hebrew": "נָכוֹן,",
+              "gloss": "is established"
+            },
+            {
+              "hebrew": "וּמַלְכוּתוֹ",
+              "gloss": "and His kingdom"
+            },
+            {
+              "hebrew": "וֶאֱמוּנָתוֹ",
+              "gloss": "and His faithfulness"
+            },
+            {
+              "hebrew": "לָעַד",
+              "gloss": "for ever"
+            },
+            {
+              "hebrew": "קַיֶּמֶת:",
+              "gloss": "endures."
+            }
+          ]
         },
         {
           "id": "s4-3",
@@ -1107,7 +2905,41 @@
             "and for the ages",
             "of ages."
           ],
-          "translation": "His words are living and enduring, faithful and cherished for ever and for all eternity."
+          "translation": "His words are living and enduring, faithful and cherished for ever and for all eternity.",
+          "words": [
+            {
+              "hebrew": "וּדְבָרָיו",
+              "gloss": "And His words"
+            },
+            {
+              "hebrew": "חָיִים",
+              "gloss": "are living"
+            },
+            {
+              "hebrew": "וְקַיָּמִים,",
+              "gloss": "and enduring"
+            },
+            {
+              "hebrew": "נֶאֱמָנִים",
+              "gloss": "faithful"
+            },
+            {
+              "hebrew": "וְנֶחְמָדִים",
+              "gloss": "and cherished"
+            },
+            {
+              "hebrew": "לָעַד",
+              "gloss": "for ever"
+            },
+            {
+              "hebrew": "וּלְעוֹלְמֵי",
+              "gloss": "and for the ages"
+            },
+            {
+              "hebrew": "עוֹלָמִים:",
+              "gloss": "of ages."
+            }
+          ]
         },
         {
           "id": "s4-4",
@@ -1140,7 +2972,8 @@
             "a statute",
             "and it shall not pass away."
           ],
-          "translation": "For our ancestors and for us, for our children and our generations, and for all the generations of the descendants of Israel Your servants—for the earlier generations and the later ones—this is a good and enduring promise, true and faithful, a law that will not pass away."
+          "translation": "For our ancestors and for us, for our children and our generations, and for all the generations of the descendants of Israel Your servants—for the earlier generations and the later ones—this is a good and enduring promise, true and faithful, a law that will not pass away.",
+          "words": null
         },
         {
           "id": "s4-5",
@@ -1177,7 +3010,8 @@
             "besides You",
             "forever/selah."
           ],
-          "translation": "Truly, You are Adonai our God and the God of our ancestors: our King and the King of our ancestors, our Redeemer and the Redeemer of our ancestors, our Rock and the Rock of our salvation, our Ransomer and our Rescuer. Your Name is eternal; we have no God besides You."
+          "translation": "Truly, You are Adonai our God and the God of our ancestors: our King and the King of our ancestors, our Redeemer and the Redeemer of our ancestors, our Rock and the Rock of our salvation, our Ransomer and our Rescuer. Your Name is eternal; we have no God besides You.",
+          "words": null
         },
         {
           "id": "s4-6",
@@ -1199,7 +3033,61 @@
             "generation",
             "and generation."
           ],
-          "translation": "You have always been the help of our ancestors, a Shield and Saviour for them and for their children after them in every generation."
+          "translation": "You have always been the help of our ancestors, a Shield and Saviour for them and for their children after them in every generation.",
+          "words": [
+            {
+              "hebrew": "עֶזְרַת",
+              "gloss": "The help of"
+            },
+            {
+              "hebrew": "אֲבוֹתֵינוּ",
+              "gloss": "our ancestors"
+            },
+            {
+              "hebrew": "אַתָּה־",
+              "gloss": "You"
+            },
+            {
+              "hebrew": "הוּא",
+              "gloss": "are"
+            },
+            {
+              "hebrew": "מֵעוֹלָם,",
+              "gloss": "from of old"
+            },
+            {
+              "hebrew": "מָגֵן",
+              "gloss": "a Shield"
+            },
+            {
+              "hebrew": "וּמוֹשִׁיעַ",
+              "gloss": "and a Saviour"
+            },
+            {
+              "hebrew": "לָהֶם",
+              "gloss": "for them"
+            },
+            {
+              "hebrew": "וְלִבְנֵיהֶם",
+              "gloss": "and for their children"
+            },
+            {
+              "hebrew": "אַחֲרֵיהֶם",
+              "gloss": "after them"
+            },
+            {
+              "hebrew": "בְּכָל־",
+              "gloss": "in every"
+            },
+            {
+              "hebrew": "דּוֹר",
+              "gloss": "generation"
+            },
+            {
+              "hebrew": "וָדוֹר:",
+              "gloss": "and generation."
+            }
+          ]
         },
         {
           "id": "s4-7",
@@ -1216,7 +3104,41 @@
             "the ends",
             "of the earth."
           ],
-          "translation": "Your dwelling is in the highest heavens, and Your judgements and righteousness reach to the ends of the earth."
+          "translation": "Your dwelling is in the highest heavens, and Your judgements and righteousness reach to the ends of the earth.",
+          "words": [
+            {
+              "hebrew": "בְּרוּם",
+              "gloss": "In the height"
+            },
+            {
+              "hebrew": "עוֹלָם",
+              "gloss": "of the universe"
+            },
+            {
+              "hebrew": "מוֹשָׁבֶךָ,",
+              "gloss": "is Your dwelling"
+            },
+            {
+              "hebrew": "וּמִשְׁפָּטֶיךָ",
+              "gloss": "and Your judgements"
+            },
+            {
+              "hebrew": "וְצִדְקָתְךָ",
+              "gloss": "and Your righteousness"
+            },
+            {
+              "hebrew": "עַד",
+              "gloss": "to"
+            },
+            {
+              "hebrew": "אַפְסֵי־",
+              "gloss": "the ends"
+            },
+            {
+              "hebrew": "אָרֶץ:",
+              "gloss": "of the earth."
+            }
+          ]
         },
         {
           "id": "s4-8",
@@ -1236,7 +3158,8 @@
             "upon",
             "his heart."
           ],
-          "translation": "Truly, fortunate is the person who listens to Your commandments and places Your Torah and Your word upon his heart."
+          "translation": "Truly, fortunate is the person who listens to Your commandments and places Your Torah and Your word upon his heart.",
+          "words": null
         },
         {
           "id": "s4-9",
@@ -1256,7 +3179,53 @@
             "for fathers",
             "and children."
           ],
-          "translation": "Truly, You are Master over Your people, a mighty King who champions their cause, for parents and children."
+          "translation": "Truly, You are Master over Your people, a mighty King who champions their cause, for parents and children.",
+          "words": [
+            {
+              "hebrew": "אֱמֶת,",
+              "gloss": "In truth"
+            },
+            {
+              "hebrew": "אַתָּה־",
+              "gloss": "You"
+            },
+            {
+              "hebrew": "הוּא",
+              "gloss": "are"
+            },
+            {
+              "hebrew": "אָדוֹן",
+              "gloss": "Master"
+            },
+            {
+              "hebrew": "לְעַמֶּךָ,",
+              "gloss": "over Your people"
+            },
+            {
+              "hebrew": "וּמֶלֶךְ",
+              "gloss": "and a King"
+            },
+            {
+              "hebrew": "גִּבּוֹר",
+              "gloss": "mighty"
+            },
+            {
+              "hebrew": "לָרִיב",
+              "gloss": "to fight"
+            },
+            {
+              "hebrew": "רִיבָם,",
+              "gloss": "their fight"
+            },
+            {
+              "hebrew": "לְאָבוֹת",
+              "gloss": "for fathers"
+            },
+            {
+              "hebrew": "וּבָנִים:",
+              "gloss": "and children."
+            }
+          ]
         },
         {
           "id": "s4-10",
@@ -1278,7 +3247,61 @@
             "Redeemer",
             "or Saviour."
           ],
-          "translation": "Truly, You are the first and You are the last; apart from You we have no King, Redeemer or Saviour."
+          "translation": "Truly, You are the first and You are the last; apart from You we have no King, Redeemer or Saviour.",
+          "words": [
+            {
+              "hebrew": "אֱמֶת,",
+              "gloss": "In truth"
+            },
+            {
+              "hebrew": "אַתָּה־",
+              "gloss": "You"
+            },
+            {
+              "hebrew": "הוּא",
+              "gloss": "are"
+            },
+            {
+              "hebrew": "רִאשׁוֹן,",
+              "gloss": "first"
+            },
+            {
+              "hebrew": "וְאַתָּה־",
+              "gloss": "and You"
+            },
+            {
+              "hebrew": "הוּא",
+              "gloss": "are"
+            },
+            {
+              "hebrew": "אַחֲרוֹן,",
+              "gloss": "last"
+            },
+            {
+              "hebrew": "וּמִבַּלְעָדֶיךָ",
+              "gloss": "and apart from You"
+            },
+            {
+              "hebrew": "אֵין",
+              "gloss": "there is no"
+            },
+            {
+              "hebrew": "לָנוּ",
+              "gloss": "for us"
+            },
+            {
+              "hebrew": "מֶלֶךְ",
+              "gloss": "King"
+            },
+            {
+              "hebrew": "גּוֹאֵל",
+              "gloss": "Redeemer"
+            },
+            {
+              "hebrew": "וּמוֹשִׁיעַ:",
+              "gloss": "or Saviour."
+            }
+          ]
         },
         {
           "id": "s4-11",
@@ -1296,7 +3319,8 @@
             "of slaves",
             "You freed us."
           ],
-          "translation": "Truly, from Egypt You redeemed us, Adonai our God, and from the house of slavery You set us free."
+          "translation": "Truly, from Egypt You redeemed us, Adonai our God, and from the house of slavery You set us free.",
+          "words": null
         },
         {
           "id": "s4-12",
@@ -1318,7 +3342,8 @@
             "and Your beloved ones",
             "You brought across."
           ],
-          "translation": "You struck down all their firstborn, but Israel, Your firstborn, You redeemed. You split the Sea of Reeds for them, drowned the arrogant, and brought Your beloved people across."
+          "translation": "You struck down all their firstborn, but Israel, Your firstborn, You redeemed. You split the Sea of Reeds for them, drowned the arrogant, and brought Your beloved people across.",
+          "words": null
         },
         {
           "id": "s4-13",
@@ -1333,7 +3358,8 @@
             "was not",
             "left."
           ],
-          "translation": "The waters covered their enemies; not one of them remained."
+          "translation": "The waters covered their enemies; not one of them remained.",
+          "words": null
         },
         {
           "id": "s4-14",
@@ -1358,7 +3384,8 @@
             "living",
             "and enduring."
           ],
-          "translation": "For this the beloved ones praised and exalted God; the beloved ones offered melodies, songs and praises, blessings and thanksgivings to the King, the living and enduring God."
+          "translation": "For this the beloved ones praised and exalted God; the beloved ones offered melodies, songs and praises, blessings and thanksgivings to the King, the living and enduring God.",
+          "words": null
         },
         {
           "id": "s4-15",
@@ -1389,7 +3416,8 @@
             "they cry out",
             "to Him."
           ],
-          "translation": "Exalted and uplifted, great and awesome: He brings the arrogant down to earth and raises the lowly to the heights; He brings out prisoners, redeems the humble, helps the needy and answers His people Israel when they cry out to Him."
+          "translation": "Exalted and uplifted, great and awesome: He brings the arrogant down to earth and raises the lowly to the heights; He brings out prisoners, redeems the humble, helps the needy and answers His people Israel when they cry out to Him.",
+          "words": null
         },
         {
           "id": "s4-16",
@@ -1414,7 +3442,8 @@
             "joy",
             "and they all said."
           ],
-          "translation": "Praises to God Most High, their Redeemer—blessed and praised is He! Moses and the children of Israel sang to You with great joy, and they all said:"
+          "translation": "Praises to God Most High, their Redeemer—blessed and praised is He! Moses and the children of Israel sang to You with great joy, and they all said:",
+          "words": null
         },
         {
           "id": "s4-17",
@@ -1435,7 +3464,57 @@
             "doing",
             "wonders."
           ],
-          "translation": "Who is like You among the mighty, Adonai? Who is like You, majestic in holiness, awesome in praises, performing wonders?"
+          "translation": "Who is like You among the mighty, Adonai? Who is like You, majestic in holiness, awesome in praises, performing wonders?",
+          "words": [
+            {
+              "hebrew": "מִי־",
+              "gloss": "Who"
+            },
+            {
+              "hebrew": "כָמֹכָה",
+              "gloss": "is like You"
+            },
+            {
+              "hebrew": "בָּאֵלִם",
+              "gloss": "among the mighty ones"
+            },
+            {
+              "hebrew": "יְיָ,",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "מִי",
+              "gloss": "who"
+            },
+            {
+              "hebrew": "כָּמֹכָה",
+              "gloss": "is like You"
+            },
+            {
+              "hebrew": "נֶאְדָּר",
+              "gloss": "majestic"
+            },
+            {
+              "hebrew": "בַּקֹּדֶשׁ,",
+              "gloss": "in holiness"
+            },
+            {
+              "hebrew": "נוֹרָא",
+              "gloss": "awesome"
+            },
+            {
+              "hebrew": "תְהִלּוֹת,",
+              "gloss": "in praises"
+            },
+            {
+              "hebrew": "עֹשֵׂה־",
+              "gloss": "doing"
+            },
+            {
+              "hebrew": "פֶלֶא:",
+              "gloss": "wonders."
+            }
+          ]
         },
         {
           "id": "s4-18",
@@ -1462,7 +3541,81 @@
             "for ever",
             "and ever."
           ],
-          "translation": "The redeemed sang a new song to Your great Name on the shore of the sea. Together they all gave thanks, proclaimed You King and said: “Adonai shall reign for ever and ever.”"
+          "translation": "The redeemed sang a new song to Your great Name on the shore of the sea. Together they all gave thanks, proclaimed You King and said: “Adonai shall reign for ever and ever.”",
+          "words": [
+            {
+              "hebrew": "שִׁירָה",
+              "gloss": "A new"
+            },
+            {
+              "hebrew": "חֲדָשָׁה",
+              "gloss": "song"
+            },
+            {
+              "hebrew": "שִׁבְּחוּ",
+              "gloss": "praised"
+            },
+            {
+              "hebrew": "גְאוּלִים",
+              "gloss": "the redeemed ones"
+            },
+            {
+              "hebrew": "לְשִׁמְךָ",
+              "gloss": "Your Name"
+            },
+            {
+              "hebrew": "הַגָּדוֹל",
+              "gloss": "the great"
+            },
+            {
+              "hebrew": "עַל־",
+              "gloss": "on"
+            },
+            {
+              "hebrew": "שְׂפַת",
+              "gloss": "the shore"
+            },
+            {
+              "hebrew": "הַיָּם,",
+              "gloss": "of the sea"
+            },
+            {
+              "hebrew": "יַחַד",
+              "gloss": "together"
+            },
+            {
+              "hebrew": "כֻּלָּם",
+              "gloss": "all of them"
+            },
+            {
+              "hebrew": "הוֹדוּ",
+              "gloss": "gave thanks"
+            },
+            {
+              "hebrew": "וְהִמְלִיכוּ",
+              "gloss": "and proclaimed as King"
+            },
+            {
+              "hebrew": "וְאָמְרוּ:",
+              "gloss": "and said"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "יִמְלֹךְ",
+              "gloss": "shall reign"
+            },
+            {
+              "hebrew": "לְעוֹלָם",
+              "gloss": "for ever"
+            },
+            {
+              "hebrew": "וָעֶד:",
+              "gloss": "and ever."
+            }
+          ]
         },
         {
           "id": "s4-19",
@@ -1478,7 +3631,37 @@
             "the Holy One",
             "of Israel."
           ],
-          "translation": "And it is said: “Our Redeemer—Adonai of Hosts is His Name, the Holy One of Israel.”"
+          "translation": "And it is said: “Our Redeemer—Adonai of Hosts is His Name, the Holy One of Israel.”",
+          "words": [
+            {
+              "hebrew": "וְנֶאֱמַר,",
+              "gloss": "And it is said"
+            },
+            {
+              "hebrew": "גֹּאֲלֵנוּ",
+              "gloss": "our Redeemer"
+            },
+            {
+              "hebrew": "יְיָ",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "צְבָאוֹת",
+              "gloss": "of Hosts"
+            },
+            {
+              "hebrew": "שְׁמוֹ,",
+              "gloss": "is His Name"
+            },
+            {
+              "hebrew": "קְדוֹשׁ",
+              "gloss": "the Holy One"
+            },
+            {
+              "hebrew": "יִשְׂרָאֵל:",
+              "gloss": "of Israel."
+            }
+          ]
         },
         {
           "id": "s4-20",
@@ -1492,7 +3675,29 @@
             "who redeemed",
             "Israel."
           ],
-          "translation": "Blessed are You, Adonai, who has redeemed Israel."
+          "translation": "Blessed are You, Adonai, who has redeemed Israel.",
+          "words": [
+            {
+              "hebrew": "בָּרוּךְ",
+              "gloss": "Blessed"
+            },
+            {
+              "hebrew": "אַתָּה",
+              "gloss": "are You"
+            },
+            {
+              "hebrew": "יְיָ,",
+              "gloss": "Adonai"
+            },
+            {
+              "hebrew": "גָּאַל",
+              "gloss": "who redeemed"
+            },
+            {
+              "hebrew": "יִשְׂרָאֵל:",
+              "gloss": "Israel."
+            }
+          ]
         }
       ]
     }
