@@ -12,10 +12,10 @@
 
 ## 2026-12-12 — Weekday Shacharit opening route (working first pass)
 
-- Added `content/shacharit/opening.html` with a practical route from waking and morning preparation through Korbanot and Pesukei Dezimra to the existing Yotzer Or reader.
-- Added full line Hebrew, practical Sephardic transliteration, natural English and token-level glosses for Modeh Ani and the opening Hodu verse; linked the existing Rashi Tefillin and Shema readers.
-- Added a home-page card and a link from the Sunday service map; recorded the sequence and scope in `docs/SHACHARIT-OPENING-AUDIT.md`.
-- This is a first-pass route, not full interlinear coverage: the rest of the Morning Blessings, preparatory passages, Korbanot, Hodu and weekday Pesukei Dezimra remain in the printed communal siddur. Those sections still need full prayer text and individual glosses. Local placement of customary Kaddishim remains to be confirmed.
+- Added `content/shacharit/opening.html`, linked from the home page and Sunday service map, with the route from waking through the existing Yotzer Or reader.
+- Added full pointed Hebrew, practical Sephardic transliteration, natural English and shared token glosses for Modeh Ani, handwashing, Asher Yatzar, Elohai Neshamah, the short Morning Blessings, Torah blessings, the opening intention, Ma Tovu, Hodu, Baruch She'amar, Psalm 100, Yehi Kevod, Psalms 146–150, closing verses and Yishtabach. Added the congregational Kaddish and Barchu response cues.
+- Linked the existing Rashi Tefillin, Psalm 145 and Shema readers. Checked source order against Sefaria/Kvius Chabad siddur witnesses and Chabad.org service guidance.
+- Kept long individual Korbanot/study readings and Vayevarech David/Az Yashir as printed-siddur follow-along material to keep the Sunday MVP focused; exact local placement of customary Kaddish remains unconfirmed. Source link coverage was statically checked; live browser rendering remains untested.
 
 
 ## 2026-12-11 — Kaveh, Ein Kelokeinu and Aleinu working reader
