@@ -62,3 +62,11 @@ Create a practical personal interlinear resource for confident participation in 
 A useful working draft may be committed as soon as it is coherent and checked. Clearly label provisional material and distinguish standard Chabad practice from local customs that have not been observed. Do not hold up useful work merely because a local detail remains unconfirmed.
 
 Approval remains meaningful: do not label new prayer content approved or issue a polished release until the relevant review has occurred. Committing working material is not the same as claiming final approval.
+
+### Word-by-word interlinear glosses — 12 December 2026
+
+- Implemented a shared word-level renderer and contextual glossary across the six current Shacharit readers: Shema and blessings, weekday Amidah, Sunday Tachanun, Ashrei / Uva Letzion, Sunday Song of the Day, and Kaveh / Ein Kelokeinu / Pitum HaKetoret / Aleinu.
+- Each Hebrew word is aligned with its own transliteration taken from the existing line transliteration, plus an individual concise English gloss. Existing line translations and prayer text were preserved.
+- Each of the three word-level layers follows its independent Hebrew, transliteration or English visibility control.
+- Static source validation covers 212 prayer lines and 3,587 word cells. All 212 lines have a complete token alignment; browser rendering and mobile interaction still require a live-device check.
+- Glosses are contextual learning aids, not full grammatical or lexicographical analysis. Mishnaic, Aramaic and technical incense terms have explicit contextual entries.
