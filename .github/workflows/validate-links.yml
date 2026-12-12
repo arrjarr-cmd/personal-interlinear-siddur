@@ -1,0 +1,18 @@
+name: Validate local site links
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  local-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Check local HTML links and assets
+        run: python3 scripts/check_links.py
