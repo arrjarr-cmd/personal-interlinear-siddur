@@ -1,3 +1,9 @@
+## 2026-12-12 — Complete the ordinary Sunday Shacharit opening
+
+- Added the full Vayevarech David and Az Yashir readings to the opening reader, in the Chabad order after the weekday Hallel psalms and before Yishtabach. Included niqqud, practical transliteration, natural English and shared word-level glosses.
+- Confirmed the ordinary Sunday route follows weekday liturgy; Hallel and Torah reading are calendar-dependent, while Sunday Psalm 24 is covered in the Song of the Day reader. Long personal Korbanot/study readings remain clearly marked for follow-along in the printed Siddur Tehillat Hashem.
+- Cross-checked text and sequence against Kvius’s Chabad siddur and Chabad.org Shacharis guidance.
+
 ## 2026-12-12 — Post-prayer practices supplements and Shacharit integration
 
 - Added `content/post-prayer/six-remembrances.html`, a separate interlinear reader for the six Chabad siddur remembrances, with full niqqud, practical Sephardic-style transliteration, natural English and phrase-level glosses.
