@@ -30,7 +30,7 @@ The local communal siddur is a large blue bilingual **Siddur Tehillat Hashem**. 
 ## Repository structure
 
 - `index.html` — application entry point.
-- `docs/` — project register, sources, customs, editorial decisions and the [practical review checklist](docs/PRACTICAL-REVIEW-CHECKLIST.md).
+- `docs/` — project register, sources, customs, editorial decisions, the [practical review checklist](docs/PRACTICAL-REVIEW-CHECKLIST.md), [pronunciation key](docs/PRONUNCIATION-GUIDE.md) and [repository audit](docs/REPOSITORY-AUDIT.md).
 - `content/` — structured prayer and guide content as it is verified and approved.
 - `archive/maariv-v1.0/` — preserved earlier Maariv milestone; not part of Chabad Shacharit.
 - `CHANGELOG.md` — meaningful project and application changes.

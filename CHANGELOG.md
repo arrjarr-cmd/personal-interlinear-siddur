@@ -1,3 +1,12 @@
+## 2026-12-12 — Focused gloss review and repository audit
+
+- Corrected a targeted set of clear English word-gloss errors, including unrelated senses and wrong parts of speech. This was not an exhaustive lexical review.
+- Added a practical pronunciation key and linked it from the landing page and shared reader controls.
+- Added a repository audit separating confirmed findings from unresolved local-edition, custom, transliteration and device questions.
+- Rechecked the deployed opening reader at desktop width and a 360 CSS-pixel viewport; layer controls, keyboard size adjustment, progress/navigation and status features worked without horizontal overflow or console errors.
+- The link workflow passed at pre-audit main commit [run #94](https://github.com/arrjarr-cmd/personal-interlinear-siddur/actions/runs/49036694275). The user confirms Android online/offline use; this work did not test Android.
+- No Hebrew, transliteration, prayer sequence or natural line translation was changed by this glossary/documentation pass, and no working prayer material was newly approved.
+
 ## 2026-12-12 — Reader controls and cache refresh
 
 - Added independent Hebrew, transliteration and English visibility controls to the opening Shacharit reader, with an adjustable Hebrew size slider.
