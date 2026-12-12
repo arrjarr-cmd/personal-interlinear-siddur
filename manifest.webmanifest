@@ -1,0 +1,13 @@
+{
+  "name": "Personal Interlinear Siddur",
+  "short_name": "Personal Siddur",
+  "description": "A practical companion for ordinary Sunday Chabad weekday Shacharit.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#f7f5ef",
+  "icons": [
+    { "src": "icons/siddur-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
