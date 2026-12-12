@@ -46,3 +46,8 @@ The Chabad monthly Tehillim portion is recited after morning prayers. The person
 All six current Shacharit readers include a shared word-by-word layer. Each Hebrew word is paired with its corresponding pronunciation from the existing line transliteration and a concise English gloss. The Hebrew, transliteration and English word rows follow the reader's existing independent visibility controls. Line-level Hebrew, transliteration and natural English translation remain in place. The shared implementation and curated contextual glossary live in `word-glosses.js`.
 
 Coverage: Shema and its blessings; weekday Amidah (including its opening, congregational responses and conclusion); Sunday Tachanun; Ashrei and Uva Letzion; Sunday Song of the Day; and Kaveh, Ein Kelokeinu, Pitum HaKetoret and Aleinu.
+
+
+### Opening reader glossary follow-up — 12 December 2026
+
+The opening reader now has contextual glosses for common morning blessing and prayer vocabulary, including forms such as *kiddeshanu* and *be-mitzvotav*. A scan of all 1,675 aligned word cells across its 43 Hebrew segments found no generic fallback labels. Rare or less transparent forms retain concise contextual glosses; use the natural line translation for the complete sense. Unrecognized words elsewhere are labelled “gloss not yet added” rather than being presented as names.
