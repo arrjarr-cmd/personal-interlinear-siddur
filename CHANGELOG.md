@@ -1,3 +1,11 @@
+## 2026-12-12 — Opening word glosses and offline confirmation
+
+- Replaced the generic “name / liturgical term” fallback with the explicit “gloss not yet added” label so unreviewed words are not misidentified.
+- Added contextual English glosses for common morning blessings and prayer vocabulary, including the user's examples קִדְּשָׁנוּ and בְּמִצְוֹתָיו.
+- Scanned 1,675 aligned word cells across 43 Hebrew segments in the opening reader; the updated glossary leaves zero generic fallback labels in that page.
+- Added Chabad.org morning prayer references to the source record and clarified that natural line translations carry the full sense.
+- Recorded the user's confirmation that Android offline use works well and that Pages remains on Build/branch publishing.
+
 ## 2026-12-12 — User device review
 
 - The user confirmed that the installed app works well online on their Android device and that the narrow-screen appearance is satisfactory.
