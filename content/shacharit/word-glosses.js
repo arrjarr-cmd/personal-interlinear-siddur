@@ -1796,7 +1796,7 @@
  function align(he,tr){
   const hs=hTokens(he),ps=tTokens(tr),n=hs.length,m=ps.length;if(!n)return [];
   const dp=Array.from({length:n+1},()=>Array(m+1).fill(Infinity)),back=Array.from({length:n+1},()=>Array(m+1).fill(0));dp[0][0]=0;
-  for(let i=1;i<=n;i++)for(let j=1;j<=m;j++)for(let k=1;k<=Math.min(4,j);k++){const target=translit(hs[i-1]),group=ps.slice(j-k,j).join(""),cost=dist(target,group)/Math.max(3,target.length)+.025*(k-1);if(dp[i-1][j-k]+cost<dp[i][j]){dp[i][j]=dp[i-1][j-k]+cost;back[i][j]=k;}}
+  for(let i=1;i<=n;i++)for(let j=1;j<=m;j++)for(let k=1;k<=Math.min(4,j);k++){const target=translit(hs[i-1]),group=ps.slice(j-k,j).join(""),cost=dist(target,group.toLowerCase())/Math.max(3,target.length)+.025*(k-1);if(dp[i-1][j-k]+cost<dp[i][j]){dp[i][j]=dp[i-1][j-k]+cost;back[i][j]=k;}}
   if(!Number.isFinite(dp[n][m]))return hs.map((word,i)=>({word,translit:ps[i]||translit(word)}));
   const out=Array(n);let i=n,j=m;while(i>0){const k=back[i][j];if(!k)break;out[i-1]=ps.slice(j-k,j).join("-");i--;j-=k;}
   return hs.map((word,i)=>({word,translit:out[i]||translit(word)}));
