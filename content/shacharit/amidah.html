@@ -108,4 +108,5 @@ for(const section of DATA){
 document.querySelectorAll("[data-toggle]").forEach(input=>input.addEventListener("change",()=>document.querySelectorAll('[data-layer="'+input.dataset.toggle+'"]').forEach(el=>el.hidden=!input.checked)));
 document.getElementById("size").addEventListener("input",e=>document.documentElement.style.setProperty("--hebrew-size",e.target.value+"px"));
 </script>
+<script src="word-glosses.js"></script>
 </body></html>
