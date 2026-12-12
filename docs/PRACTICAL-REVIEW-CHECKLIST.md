@@ -18,7 +18,10 @@ Use this checklist before treating a reader as ready for regular use or changing
 - [ ] Check each home-page reader link and each in-reader next, previous and related link.
 - [ ] Run `python3 scripts/check_links.py` and review any missing local targets.
 - [ ] Check keyboard skip link, visible focus, headings, landmarks, control labels and language/direction metadata.
-- [ ] Check Hebrew, transliteration and English toggles independently and confirm natural translations remain available.
+- [ ] Check Hebrew, transliteration and English toggles independently, confirm natural translations remain available, and verify saved preferences restore on a later visit.
+- [ ] Check adjustable Hebrew and transliteration sizes, screen-reader value text, high-contrast colors and keyboard operation.
+- [ ] Confirm uncertain transliteration and gloss rows are withheld with a clear follow-along instruction.
+- [ ] Check section progress, end navigation and return-to-top links.
 - [ ] Review a narrow screen for wrapping, text size, horizontal scrolling and practical touch targets.
 - [ ] Confirm active readers do not depend on uncertain printed page numbers.
 
@@ -29,6 +32,7 @@ Use this checklist before treating a reader as ready for regular use or changing
 - [ ] Verify the manifest, icon, service-worker registration and update path on a supported browser.
 - [ ] Open the home page and each needed reader online before testing airplane-mode navigation.
 - [ ] Check the explicit offline page when an uncached route is requested without a network.
+- [ ] Confirm the reader reports offline/reconnected state and that its reload action refreshes the latest available copy.
 - [ ] Test Android Chrome's actual Add to Home screen / Install app route on a device before describing installation as verified.
 
 ## Project records

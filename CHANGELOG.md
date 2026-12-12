@@ -1,3 +1,9 @@
+## 2026-12-12 — Reader safety and usability improvements
+
+- Withheld transliteration and generated word rows for the later Hodu passage, Vayevarech David and Az Yashir pending source review; pointed Hebrew and natural English remain available.
+- Added shared saved preferences for display layers and text size, an adjustable transliteration size, higher-contrast option, reading progress, end navigation, and offline/reconnect status with a reload action.
+- Updated the practical review checklist, opening audit, Android access guidance, README, project register and Shacharit reader guide to describe the new behavior and its untested device rendering.
+
 ## 2026-12-12 — Repository audit status refresh
 
 - Reviewed the current `main` commit, tracked tree, application readers, documentation, service worker, public site and latest workflow results.
