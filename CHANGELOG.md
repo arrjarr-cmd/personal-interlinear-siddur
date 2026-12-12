@@ -100,3 +100,11 @@ Meaningful project, content and application changes are recorded here.
 - Rebuilt the visible word layer in Shema from the shared alignment logic, checking earlier gloss arrays and phrase-level fallbacks rather than assuming each old list was token-complete.
 - Preserved the original line-level text and natural translations. Individual word layers follow the existing independent visibility controls.
 - Static validation: 212 lines, 3,587 aligned word cells, no alignment failures. Browser rendering/mobile interaction not yet tested.
+
+
+## 2026-12-12 — Android access preparation
+
+- Added a web app manifest, a simple siddur icon and a service worker for best-effort offline access to the home page and pages opened previously.
+- Improved the mobile home page touch targets and added Android Chrome home-screen instructions.
+- Documented that no host was configured. GitHub Pages deployment was blocked by automatic review because it would publicly expose content from this private repository without explicit approval; no deployment workflow was added.
+- Browser/device rendering has not been live-tested. See `docs/ANDROID-ACCESS.md` for the remaining hosting decision and install steps.
