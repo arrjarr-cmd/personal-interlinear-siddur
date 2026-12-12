@@ -81,5 +81,5 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 ## Android access
 
 - **Mobile access preparation (12 December 2026):** added manifest, icon, service-worker caching, and Android Chrome home-screen instructions on the landing page. The cache covers the shell and pages after first successful visit.
-- **Deployment status (12 December 2026):** the repository is public and the Pages site is live. A site-only Actions workflow exists, but its latest run failed during Pages configuration before upload/deploy. Direct Pages settings could not be read in the audit; verify the active source in repository Settings → Pages.
-- The live landing page and opening reader loaded in a desktop browser; no narrow-screen viewport or Android device test was available, so install and offline behavior remain unverified.
+- **Deployment status (12 December 2026):** the repository is public and the Pages site is live. A site-only Actions workflow exists, but its latest run failed during Pages configuration before upload/deploy. The live site serves `archive/maariv-v1.0/README.md`, which the Actions artifact excludes, confirming that the active output is from the repository branch. The Pages settings screen itself could not be read directly. The Actions workflow is manual-only until the Pages source is switched in Settings → Pages.
+- The live landing page, opening reader and archived README loaded in a desktop browser; no narrow-screen viewport or Android device test was available, so install and offline behavior remain unverified.
