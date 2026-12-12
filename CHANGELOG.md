@@ -1,3 +1,15 @@
+## 2026-12-12 — Repository audit and usability fixes
+
+- Audited the public repository, current working branch, recent history, application files, project records, published site output and available deployment logs before implementation.
+- Confirmed the live Pages output is repository-root content from the branch because an archived README is served live but excluded from the site-only Actions artifact; the Pages settings screen could not be read directly. The site-only workflow is manual-only until the Pages source is changed in repository settings.
+- Removed the corrupted Hodu transliteration block from the opening reader and marked it for follow-along in the printed siddur pending source recheck; the shared word renderer now withholds rows when its Hebrew/pronunciation alignment is uncertain.
+- Added contextual gloss overrides for common forms and retained the natural line translation as the reading anchor; word-level English remains a learner aid and requires continued lexical review.
+- Added skip links, visible keyboard focus, main-content landmarks, and practical previous/next or related-reading links across active readers.
+- Added an explicit offline fallback page and strengthened service-worker cache behavior; offline use still requires a prior successful visit to each reader.
+- Added an automated local HTML link and asset checker and a GitHub Actions workflow; the first branch run passed.
+- Updated the README, Android guide, project register, initial validation and opening audit to match the observed public/live deployment and distinguish verified desktop checks from untested Android and narrow-screen behavior.
+- No prayer text was marked newly approved and no deployment to the live site was triggered.
+
 ## 2026-12-12 — Complete the ordinary Sunday Shacharit opening
 
 - Added the full Vayevarech David and Az Yashir readings to the opening reader, in the Chabad order after the weekday Hallel psalms and before Yishtabach. Included niqqud, practical transliteration, natural English and shared word-level glosses.
