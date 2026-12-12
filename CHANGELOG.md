@@ -78,3 +78,11 @@ Meaningful project, content and application changes are recorded here.
 - Replaced the initial placeholder landing page with navigation to the three usable sections.
 - Preserved the original Maariv MVP v1.0 HTML and Markdown files in the archive unchanged.
 - Added validated word-by-word display for 55 of the 70 phrase units; 15 source phrases retain ordered gloss lists where source token counts do not support a safe one-to-one pairing.
+
+## 2026-12-12 — Word-by-word glosses throughout Shacharit
+
+- Added the shared `content/shacharit/word-glosses.js` renderer and contextual glossary.
+- Integrated individual Hebrew / transliteration / English cells into Shema and blessings, weekday Amidah, Sunday Tachanun, Ashrei / Uva Letzion, Sunday Song of the Day, and Kaveh / Ein Kelokeinu / Pitum HaKetoret / Aleinu.
+- Rebuilt the visible word layer in Shema from the shared alignment logic, checking earlier gloss arrays and phrase-level fallbacks rather than assuming each old list was token-complete.
+- Preserved the original line-level text and natural translations. Individual word layers follow the existing independent visibility controls.
+- Static validation: 212 lines, 3,587 aligned word cells, no alignment failures. Browser rendering/mobile interaction not yet tested.
