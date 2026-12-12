@@ -4,7 +4,7 @@ The active baseline is ordinary Sunday Chabad weekday Shacharit.
 
 ## Opening route
 
-- **Opening of weekday Shacharit** — `content/shacharit/opening.html`, working practical reader added 12 December 2026. Includes line text and token glosses for Modeh Ani, handwashing, Asher Yatzar, Elohai Neshamah, the standard short Morning Blessings, Torah blessings, the opening intention and Ma Tovu, Hodu, Baruch She'amar, Psalm 100, Yehi Kevod, Psalms 146–150, closing verses, Vayevarech David, Az Yashir, Yishtabach, and the congregational Kaddish/Barchu cues. It maps the individual Korbanot/study section and links the complete Psalm 145 reader. The long individual Korbanot readings remain a printed-siddur follow-along; communal Pesukei Dezimra through Yishtabach is now fully represented.
+- **Opening of weekday Shacharit** — `content/shacharit/opening.html`, working practical reader added 12 December 2026. Includes line text and token glosses for Modeh Ani, handwashing, Asher Yatzar, Elohai Neshamah, the standard short Morning Blessings, Torah blessings, the opening intention and Ma Tovu, Hodu, its concluding verses, Psalm 67, Baruch She'amar, Psalm 100, Yehi Kevod, Psalms 146–150, closing verses, Vayevarech David, Az Yashir, Yishtabach, and the congregational Kaddish/Barchu cues. It maps the individual Korbanot/study section and links the complete Psalm 145 reader. The long individual Korbanot readings remain a printed-siddur follow-along; communal Pesukei Dezimra through Yishtabach is now fully represented.
 
 ## Interlinear sections
 
