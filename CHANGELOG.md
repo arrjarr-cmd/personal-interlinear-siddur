@@ -1,3 +1,8 @@
+## 2026-12-12 — Post-deployment browser check
+
+- Checked the deployed opening reader in a desktop browser and found a script initialization error that prevented section progress and offline/reconnect status from appearing.
+- Fixed the initialization order and queued a new Pages deployment; the refreshed browser check is still pending.
+
 ## 2026-12-12 — Merge and deployment verification
 
 - Merged the opening reader controls and shared usability updates to `main` as `92c87da`.
