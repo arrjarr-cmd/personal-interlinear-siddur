@@ -1,3 +1,9 @@
+## 2026-12-12 — Refresh online assets without losing offline access
+
+- Changed service-worker handling for cached same-origin assets to refresh from the network while online and fall back to the cache offline, preventing old glossary JavaScript from persisting indefinitely.
+- The home-screen entry now explicitly checks for a service-worker update when launched online.
+- Kept previously cached assets available for offline use; cache cleanup remains limited to this app's namespace.
+
 ## 2026-12-12 — Opening word glosses and offline confirmation
 
 - Replaced the generic “name / liturgical term” fallback with the explicit “gloss not yet added” label so unreviewed words are not misidentified.
