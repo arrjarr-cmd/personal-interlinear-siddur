@@ -43,9 +43,9 @@ The Chabad monthly Tehillim portion is recited after morning prayers. The person
 
 ## Word-by-word gloss layer
 
-All six current Shacharit readers include a shared word-by-word layer. Each Hebrew word is paired with its corresponding pronunciation from the existing line transliteration and a concise English gloss. The Hebrew, transliteration and English word rows follow the reader's existing independent visibility controls. Line-level Hebrew, transliteration and natural English translation remain in place. The shared implementation and curated contextual glossary live in `word-glosses.js`.
+All seven current Shacharit readers include a shared word-by-word layer. Each Hebrew word is paired with its corresponding pronunciation from the existing line transliteration and a concise English gloss. The Hebrew, transliteration and English word rows follow the reader's existing independent visibility controls. Line-level Hebrew, transliteration and natural English translation remain in place. The shared implementation and curated contextual glossary live in `word-glosses.js`.
 
-Coverage: Shema and its blessings; weekday Amidah (including its opening, congregational responses and conclusion); Sunday Tachanun; Ashrei and Uva Letzion; Sunday Song of the Day; and Kaveh, Ein Kelokeinu, Pitum HaKetoret and Aleinu.
+Coverage: opening of weekday Shacharit; Shema and its blessings; weekday Amidah (including its opening, congregational responses and conclusion); Sunday Tachanun; Ashrei and Uva Letzion; Sunday Song of the Day; and Kaveh, Ein Kelokeinu, Pitum HaKetoret and Aleinu.
 
 
 ### Opening reader glossary follow-up — 12 December 2026
