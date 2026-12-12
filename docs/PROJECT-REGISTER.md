@@ -43,7 +43,7 @@ Create a practical personal interlinear resource for confident participation in 
 4. Compare the Song of the Day and Hoshieinu reader with the exact local Siddur Tehillat Hashem printing when convenient; confirm the Kaddish/Kaveh handover in the room.
 5. Preserve the approved Shema section, Tefillin guide, service map and Maariv archive unchanged.
 
-- **Sunday Song of the Day and Hoshieinu:** added `content/shacharit/song-of-day-sunday.html` and linked it from the home page. Covers Tefillah LeDavid (Psalm 86), Beit Yaakov and associated verses, Psalm 124, Sunday Psalm 24, Hoshieinu and the Kaddish/Kaveh handover. The ordinary Sunday sequence is working material, not formally approved.\n\n## Open questions
+- **Sunday Song of the Day and Hoshieinu:** added `content/shacharit/song-of-day-sunday.html` and linked it from the home page. Covers Tefillah LeDavid (Psalm 86), Beit Yaakov and associated verses, Psalm 124, Sunday Psalm 24, Hoshieinu and the Kaddish/Kaveh handover. The ordinary Sunday sequence is working material, not formally approved.\n\n- **Kaveh, Ein Kelokeinu and Aleinu:** added `content/shacharit/kaveh-aleinu.html` and linked it from the home page. It follows the Chabad siddur witness through Kaveh, Ein Kelokeinu, Pitum HaKetoret, Tana Devei Eliyahu, Amar Rabbi Elazar, Kaddish DeRabbanan, Aleinu, Kaddish Yatom and closing verses. It is working material, not formally approved.\n\n## Open questions
 
 - Exact Siddur Tehillat Hashem edition/printing.
 - Local Tachanun pacing, face-covering custom, and any local omissions.
