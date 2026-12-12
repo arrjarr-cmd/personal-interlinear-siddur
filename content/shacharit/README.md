@@ -35,3 +35,10 @@ These do not extend the formal Shacharit sequence and are linked from the home p
 2. **Daily Tehillim:** `content/post-prayer/daily-tehillim.html` — practical navigation for the 30-part monthly cycle, including Psalm 119's split, the 29-day-month rule, the Shabbat Mevarchim full-Tehillim custom, the personal-age Psalm and the wider Chitas regimen. The complete Book of Tehillim is not reproduced.
 
 The Chabad monthly Tehillim portion is recited after morning prayers. The personal-age Psalm is an additional custom placed before the monthly portion in Chabad guidance. Chumash with Rashi and Tanya are daily study obligations within Chitas but need not be completed in a fixed order or immediately at the minyan. Mourner/yahrzeit Mishnah study is conditional, not a universal post-prayer requirement.
+
+
+## Word-by-word gloss layer
+
+All six current Shacharit readers include a shared word-by-word layer. Each Hebrew word is paired with its corresponding pronunciation from the existing line transliteration and a concise English gloss. The Hebrew, transliteration and English word rows follow the reader's existing independent visibility controls. Line-level Hebrew, transliteration and natural English translation remain in place. The shared implementation and curated contextual glossary live in `word-glosses.js`.
+
+Coverage: Shema and its blessings; weekday Amidah (including its opening, congregational responses and conclusion); Sunday Tachanun; Ashrei and Uva Letzion; Sunday Song of the Day; and Kaveh, Ein Kelokeinu, Pitum HaKetoret and Aleinu.
