@@ -1,3 +1,9 @@
+## 2026-12-12 — Repository audit status refresh
+
+- Reviewed the current `main` commit, tracked tree, application readers, documentation, service worker, public site and latest workflow results.
+- Confirmed successful Pages build/deployment and link-check workflow for main commit `8d25ab4`; refreshed the README and project register to record current deployment evidence and the still-unverified Pages source setting.
+- Static scan resolved 56 relative HTML references across all 15 tracked HTML pages and all local Markdown links. No prayer text was changed by the interface work.
+
 ## 2026-12-12 — Opening reader display controls
 
 - Added independent Hebrew, transliteration and English visibility controls and an adjustable 24–48 px Hebrew text-size slider to the opening Shacharit reader.
