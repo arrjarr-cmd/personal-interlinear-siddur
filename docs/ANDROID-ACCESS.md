@@ -4,7 +4,7 @@
 
 Use the hosted HTTPS site, then save it from Chrome to the Android home screen. The repository is a plain HTML site with relative links and no build step. It includes a web app manifest, a book icon, and a service worker intended to cache the home page and pages after they are opened.
 
-The service worker needs HTTPS (or localhost), so opening `index.html` directly from a downloaded folder does not provide install or offline behavior.
+The service worker needs HTTPS (or localhost), so opening `index.html` directly from a downloaded folder does not provide install or offline behavior. When online, cached assets are refreshed from the site; when offline, the saved copies are used where available.
 
 ## Current deployment status
 
