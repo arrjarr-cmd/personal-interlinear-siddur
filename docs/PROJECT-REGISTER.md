@@ -36,7 +36,7 @@ Create a practical personal interlinear resource for confident participation in 
 - Live GitHub Pages currently serves repository-root branch content, confirmed because an archived README excluded from the site-only Actions artifact is visible at the hosted URL. The user confirms the **Build** source remains selected, so GitHub publishes from the branch; the separate site-only workflow is manual-only and does not control the live site.
 - The new automated local HTML link/asset workflow passed on the audit branch. It checks local `href` and `src` targets, not external URLs, rendered layout, prayer accuracy, or JavaScript behavior.
 - The Hodu transliteration in the opening reader was found to contain unrelated repeated text; that segment now directs the user to follow the printed siddur, and generated word rows are disabled there pending source recheck.
-- Readers now include skip links, keyboard focus visibility, main landmarks and in-reader navigation. An offline fallback page is available in the working branch; Android and narrow-screen device behavior remain untested.
+- Readers now include skip links, keyboard focus visibility, main landmarks and in-reader navigation. An offline fallback page is live; the user confirms the Android installation, online/offline use, and narrow-screen layout work well.
 - Use `docs/PRACTICAL-REVIEW-CHECKLIST.md` for repeatable content, navigation, accessibility and publishing checks. No new prayer content is approved by this audit.
 
 ## Active work
