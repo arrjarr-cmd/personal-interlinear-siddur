@@ -41,7 +41,11 @@ footer{font-size:.85rem;color:var(--muted);padding:1rem 0 2rem}
 </main>
 <script>
 if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-  window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(() => {}));
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(registration => registration.update())
+      .catch(() => {});
+  });
 }
 </script>
 </body></html>
