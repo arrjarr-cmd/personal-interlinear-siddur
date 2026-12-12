@@ -1,6 +1,6 @@
 # Project Register
 
-_Last updated: 2026-12-11_
+_Last updated: 2026-12-12_
 
 ## Purpose
 
@@ -18,7 +18,7 @@ Create a practical personal interlinear resource for confident participation in 
 | Sunday Chabad Tachanun | Working reader committed | Ordinary Sunday sequence, practical posture and communal cues; awaiting user review and local edition comparison. |
 | Ashrei and Uva Letzion | Working reader committed | Ashrei, Lamnatzeach, Uva Letzion/Kedushah de-Sidra, special-day notes and Kaddish Shalem handover; awaiting user review and local edition comparison. |
 | Sunday Song of the Day and Hoshieinu | Working reader committed | Tefillah LeDavid, Beit Yaakov, Psalm 124, Sunday Psalm 24, Hoshieinu and Kaddish/Kaveh handover; awaiting user review and local edition comparison. |
-| Kaveh, Ein Kelokeinu and Aleinu | Working reader committed | Kaveh, Ein Kelokeinu, Pitum HaKetoret, study passages, Kaddish stages, Aleinu and closing verses; awaiting user review and local edition comparison. |
+| Kaveh, Ein Kelokeinu and Aleinu | Working reader committed | Kaveh, Ein Kelokeinu, Pitum HaKetoret, study passages, Kaddish stages, Aleinu and closing verses; awaiting user review and local edition comparison. |\n| Six Remembrances (Shesh Zechiros) | Working supplement committed | Six-part Chabad siddur text with niqqud, practical transliteration, natural translation and phrase glosses. Year-round practice; explicitly independent of Rabbeinu Tam Tefillin. |\n| Daily Tehillim guide | Working supplement committed | Monthly 30-day division, 29-day-month rule, personal-age Psalm and Chitas orientation. Navigation guide only; does not reproduce Tehillim. |
 
 ## Local practice and edition
 
@@ -32,7 +32,7 @@ Create a practical personal interlinear resource for confident participation in 
 ## Active work
 
 - The private GitHub repository contains the approved Rashi Tefillin guide, ordinary Sunday service map and first interlinear Shacharit section, linked from the HTML app.
-- The original Maariv MVP v1.0 HTML and Markdown source files are preserved in the archive unchanged.
+- The original Maariv MVP v1.0 HTML and Markdown source files are preserved in the archive unchanged.\n- **Post-prayer practices:** added `content/post-prayer/six-remembrances.html` and `content/post-prayer/daily-tehillim.html`, both linked from the home page and the concluding service map. These remain separate from the formal Shacharit reader.
 - **Weekday Shacharit Amidah:** the ordinary weekday prayer-text pass and first phrase-interlinear reader are complete and committed as working material. It includes the opening verse, all nineteen blessings and their signatures, concluding personal prayers, congregational Kedushah and Modim DeRabbanan, and seasonal/calendar guidance. The text is Chabad-based and the pronunciation layer uses practical Sephardic-style transliteration. Glosses are phrase-level rather than token-by-token; that limitation is disclosed. Do not reopen the ordinary text pass unnecessarily.
 - **Sunday Tachanun:** added `content/shacharit/tachanun-sunday.html` and linked it from the home page. The reader covers Vidui/Ashamnu, El Erech Apayim, minyan-dependent Thirteen Attributes, Rachum VeChanun, Psalm 25, the short daily Avinu Malkeinu, Ve'anachnu Lo Neda and the Half-Kaddish handover. It explicitly excludes the longer Monday/Thursday supplications from the Sunday baseline. It is working material, not formally approved.
 - **Ashrei and Uva Letzion:** added `content/shacharit/ashrei-uva-letzion.html` and linked it from the home page. The working sequence includes the full Ashrei frame and Psalm 145, Lamnatzeach for Tachanun days, Uva Letzion and Kedushah de-Sidra (Hebrew and Aramaic), the closing verses, and the Kaddish Shalem handover. The reader explains solo recitation, the quiet Aramaic rendering, and the distinction from the Amidah's responsive Kedushah. It is working material, not formally approved.
