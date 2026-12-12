@@ -30,7 +30,7 @@ jobs:
       - name: Prepare public site files
         run: |
           mkdir -p _site/content/shacharit _site/content/post-prayer _site/icons
-          cp index.html manifest.webmanifest service-worker.js _site/
+          cp index.html offline.html manifest.webmanifest service-worker.js _site/
           cp content/tefillin-guide.html content/tefillin-guide-v1.0.html _site/content/
           cp content/shacharit/*.html content/shacharit/word-glosses.js _site/content/shacharit/
           cp content/post-prayer/*.html _site/content/post-prayer/
