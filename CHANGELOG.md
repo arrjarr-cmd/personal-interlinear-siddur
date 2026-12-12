@@ -6,7 +6,7 @@
 - Added `content/post-prayer/daily-tehillim.html`, a concise practical guide to the 30-part monthly cycle, the 29-day-month rule, Psalm 119's division, the personal-age Psalm and the wider Chitas regimen.
 - Cross-checked after-prayer placement and cycle rules against Sefer HaMinhagim/Chabad.org, and the monthly portion table against a Chabad daily Tehillim resource.
 - Updated the home page, Shacharit service map, Kaveh/Aleinu handover, README, project register, source log and Shacharit content guide. The formal Shacharit sequence remains separate from optional post-prayer practice.
-- Working material; exact local Tehillat Hashem printing and local practice concerning communal Tehillim, Six Remembrances and their precise order remain unconfirmed. Browser rendering has not been live-tested.
+- Working material; exact local Tehillat Hashem printing and local practice concerning communal Tehillim, Six Remembrances and their precise order remain unconfirmed. Static source validation confirmed all 10 home-page reader links and 25 relative HTML links resolve, with balanced list/container tags in the updated map and new supplements. Browser rendering and mobile interaction have not been live-tested.
 
 # Changelog
 
