@@ -1930,7 +1930,12 @@
   "ללמד": "to teach",
   "וללמד": "and to teach",
   "ולקים": "and to uphold",
-  "מאדך": "with all your might"
+  "מאדך": "with all your might",
+  "לסלח": "to forgive",
+  "עמהם": "with them",
+  "ותהי": "and may it be",
+  "ובקר": "and morning",
+  "כלנו": "all of us"
 };
  function meaning(w){return POINT_GLOSS[pointed(w)]||CONTEXT_GLOSS[norm(w)]||AMIDAH_GLOSS[norm(w)]||GLOSS[norm(w)]||"name / liturgical term";}
  function makeCell(x){
