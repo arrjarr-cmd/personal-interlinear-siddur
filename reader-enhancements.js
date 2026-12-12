@@ -73,11 +73,14 @@
   document.head.append(transitStyle);
 
   const banner=document.createElement("div"); banner.className="reader-connectivity"; banner.hidden=true;
-  const message=document.createElement("span"); message.setAttribute("role","status"); const retry=document.createElement("button"); retry.type="button";
-  banner.append(message,retry);
+  const statusMessage = document.createElement("span");
+  statusMessage.setAttribute("role", "status");
+  const retry = document.createElement("button");
+  retry.type = "button";
+  banner.append(statusMessage, retry);
   const header=document.querySelector("header"); if(header)header.insertAdjacentElement("afterend",banner); else document.body.prepend(banner);
-  const showOffline=()=>{banner.hidden=false;message.textContent="Connection unavailable; this page may be using its saved copy.";retry.textContent="Try again";};
-  const showOnline=()=>{banner.hidden=false;message.textContent="Connection restored.";retry.textContent="Reload latest reader";};
+  const showOffline=()=>{banner.hidden=false;statusMessage.textContent="Connection unavailable; this page may be using its saved copy.";retry.textContent="Try again";};
+  const showOnline=()=>{banner.hidden=false;statusMessage.textContent="Connection restored.";retry.textContent="Reload latest reader";};
   window.addEventListener("offline",showOffline);
   window.addEventListener("online",showOnline);
   if(!navigator.onLine)showOffline();
