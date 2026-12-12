@@ -1,3 +1,9 @@
+## 2026-12-12 — Complete the ordinary Sunday Shacharit opening
+
+- Added the full Vayevarech David and Az Yashir readings to the opening reader, in the Chabad order after the weekday Hallel psalms and before Yishtabach. Included niqqud, practical transliteration, natural English and shared word-level glosses.
+- Confirmed the ordinary Sunday route follows weekday liturgy; Hallel and Torah reading are calendar-dependent, while Sunday Psalm 24 is covered in the Song of the Day reader. Long personal Korbanot/study readings remain clearly marked for follow-along in the printed Siddur Tehillat Hashem.
+- Cross-checked text and sequence against Kvius’s Chabad siddur and Chabad.org Shacharis guidance.
+
 ## 2026-12-12 — Post-prayer practices supplements and Shacharit integration
 
 - Added `content/post-prayer/six-remembrances.html`, a separate interlinear reader for the six Chabad siddur remembrances, with full niqqud, practical Sephardic-style transliteration, natural English and phrase-level glosses.
@@ -9,6 +15,14 @@
 - Working material; exact local Tehillat Hashem printing and local practice concerning communal Tehillim, Six Remembrances and their precise order remain unconfirmed. Static source validation confirmed all 10 home-page reader links and 25 relative HTML links resolve, with balanced list/container tags in the updated map and new supplements. Browser rendering and mobile interaction have not been live-tested.
 
 # Changelog
+
+## 2026-12-12 — Weekday Shacharit opening route (working first pass)
+
+- Added `content/shacharit/opening.html`, linked from the home page and Sunday service map, with the route from waking through the existing Yotzer Or reader.
+- Added full pointed Hebrew, practical Sephardic transliteration, natural English and shared token glosses for Modeh Ani, handwashing, Asher Yatzar, Elohai Neshamah, the short Morning Blessings, Torah blessings, the opening intention, Ma Tovu, Hodu, Baruch She'amar, Psalm 100, Yehi Kevod, Psalms 146–150, closing verses and Yishtabach. Added the congregational Kaddish and Barchu response cues.
+- Linked the existing Rashi Tefillin, Psalm 145 and Shema readers. Checked source order against Sefaria/Kvius Chabad siddur witnesses and Chabad.org service guidance.
+- Kept long individual Korbanot/study readings and Vayevarech David/Az Yashir as printed-siddur follow-along material to keep the Sunday MVP focused; exact local placement of customary Kaddish remains unconfirmed. Source link coverage was statically checked; live browser rendering remains untested.
+
 
 ## 2026-12-11 — Kaveh, Ein Kelokeinu and Aleinu working reader
 
