@@ -30,7 +30,7 @@ The local communal siddur is a large blue bilingual **Siddur Tehillat Hashem**. 
 ## Repository structure
 
 - `index.html` — application entry point.
-- `docs/` — project register, sources, customs and editorial decisions.
+- `docs/` — project register, sources, customs, editorial decisions and the [practical review checklist](docs/PRACTICAL-REVIEW-CHECKLIST.md).
 - `content/` — structured prayer and guide content as it is verified and approved.
 - `archive/maariv-v1.0/` — preserved earlier Maariv milestone; not part of Chabad Shacharit.
 - `CHANGELOG.md` — meaningful project and application changes.
@@ -43,11 +43,11 @@ Do not treat a draft as approved or create a release merely because material has
 
 ## Status
 
-The Rashi Tefillin guide v1.0, ordinary Sunday service map and first interlinear section (Yotzer Or, Ahavat Olam, the three paragraphs of Shema, and Emet Veyatziv) have been approved. The HTML application links to the approved Tefillin guide v1.0, the ordinary Sunday service map, the interlinear prayer readers through Aleinu, and separate optional post-prayer guides for the Six Remembrances and daily Tehillim. The Amidah is a usable first pass with phrase-level glosses; word-by-word lexical alignment and local-edition comparison remain refinements. Open `index.html` to use the app locally; its pages use relative links and require no build step. The original Maariv v1.0 source files are preserved in the archive.
+The Rashi Tefillin guide v1.0, ordinary Sunday service map and first interlinear section (Yotzer Or, Ahavat Olam, the three paragraphs of Shema, and Emet Veyatziv) have been approved. The HTML application links to the approved Tefillin guide v1.0, the ordinary Sunday service map, the interlinear prayer readers through Aleinu, and separate optional post-prayer guides for the Six Remembrances and daily Tehillim. The Amidah is a usable first pass with phrase-level glosses; word-by-word lexical alignment and local-edition comparison remain refinements. The opening reader has a confirmed Hodu transliteration defect; the working branch disables its broken pronunciation and word rows while the text is rechecked. Open `index.html` to use the app locally; its pages use relative links and require no build step. The original Maariv v1.0 source files are preserved in the archive.
 
 
 ## Android access
 
 The application now includes an Android-installable web app manifest and best-effort offline caching for pages after they have been opened. On Android, open the hosted HTTPS site in Chrome, use the three-dot menu, and choose **Add to Home screen** or **Install app**. See [docs/ANDROID-ACCESS.md](docs/ANDROID-ACCESS.md) for setup and offline details.
 
-No deployment was configured. GitHub Pages would make the prayer pages public because this repository is private; the deployment workflow was not added pending explicit approval of that disclosure or selection of a private host.
+The repository is currently public and the GitHub Pages site is live. The latest repository state includes a site-only Actions workflow, but its latest run failed while configuring Pages before upload or deployment. The active site is publishing from the repository root on the branch: the live Pages URL serves files under `archive/`, which the site-only Actions artifact excludes. The Pages settings screen could not be read directly, but the published output confirms the branch source. A site-only Actions workflow is retained as a manual option and requires switching the Pages source in Settings → Pages before it can deploy. The live landing page and opening reader were checked in a desktop browser. The user confirms Android installation works online and the narrow-screen appearance is satisfactory; offline behavior and comparison with the exact local siddur printing remain open. The audit branch's automated local-link check passed; this does not validate external links or prayer text.

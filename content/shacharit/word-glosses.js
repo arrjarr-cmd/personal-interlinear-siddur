@@ -1531,7 +1531,108 @@
   "והמליכו": "and proclaimed as King",
   "גאלנו": "our Redeemer",
   "שמו": "is His Name",
-  "גאל": "who redeemed"
+  "גאל": "who redeemed",
+  // Reviewed corrections and high-frequency words from the opening reader.
+  "מודה": "I give thanks",
+  "לפניך": "before You",
+  "שהחזרת": "that You restored",
+  "נשמתי": "my soul",
+  "בחמלה": "with compassion",
+  "אמונתך": "Your faithfulness",
+  "רבה": "great",
+  "וברא": "and You created",
+  "בו": "within it",
+  "נקבים": "openings",
+  "חלולים": "cavities",
+  "גלוי": "known",
+  "וידוע": "and known",
+  "לפני": "before",
+  "כסא": "throne",
+  "כבודך": "Your glory",
+  "שאם": "that if",
+  "יסתם": "is blocked",
+  "אחד": "one",
+  "מהם": "of them",
+  "יפתח": "is opened",
+  "אי": "it is impossible",
+  "אפשר": "possible",
+  "להתקיים": "to survive",
+  "אפילו": "even",
+  "שעה": "an hour / a moment",
+  "אחת": "one",
+  "רופא": "who heals",
+  "מפליא": "does wonders",
+  "לעשות": "to do",
+  "ודברי": "and words of",
+  "תורתך": "Your Torah",
+  "בפינו": "in our mouths",
+  "ובפי": "and in the mouth of",
+  "עמך": "Your people",
+  "ונהיה": "and may we be",
+  "אנחנו": "we",
+  "וצאצאינו": "and our descendants",
+  "וצאצאי": "and the descendants of",
+  "כולנו": "all of us",
+  "יודעי": "those who know",
+  "שמך": "Your Name",
+  "ולומדי": "and those who study",
+  "לשמה": "for its own sake",
+  "המלמד": "who teaches",
+  "לעמו": "to His people",
+  "הודיעו": "make known",
+  "בעמים": "among the nations",
+  "עלילותיו": "His deeds",
+  "שירו": "sing",
+  "זמרו": "sing praise",
+  "שיחו": "speak",
+  "נפלאותיו": "His wonders",
+  "התהללו": "glory",
+  "בשם": "in the Name",
+  "קדשו": "His holiness",
+  "ישמח": "will rejoice",
+  "מבקשי": "those who seek",
+  "דרשו": "seek",
+  "ועזו": "and His strength",
+  "בקשו": "seek",
+  "פניו": "His face",
+  "תמיד": "continually",
+  "זכרו": "remember",
+  "מופתיו": "His wonders",
+  "ומשפטי": "and the judgments of",
+  "פיהו": "His mouth",
+  "עבדו": "His servant",
+  "בחיריו": "His chosen ones",
+  "בריתו": "His covenant",
+  "צוה": "commanded",
+  "לאלף": "a thousand",
+  "כרת": "made",
+  "ושבועתו": "and His oath",
+  "ויעמידה": "and He established it",
+  "לחק": "as a statute",
+  "לאמר": "saying",
+  "אתן": "I will give",
+  "ארץ": "land",
+  "חבל": "portion",
+  "נחלתכם": "your inheritance",
+  "בהיותכם": "when you were",
+  "מתי": "few people",
+  "מספר": "number",
+  "כמעט": "very few",
+  "וגרים": "and sojourners",
+  "ויתהלכו": "they wandered",
+  "מגוי": "from nation",
+  "ומממלכה": "and from kingdom",
+  "אחר": "another",
+  "הניח": "allowed",
+  "לאיש": "anyone",
+  "לעשקם": "to oppress them",
+  "ויוכח": "and rebuked",
+  "מלכים": "kings",
+  "תגעו": "touch",
+  "במשיחי": "My anointed ones",
+  "ובנביאי": "and My prophets",
+  "תרעו": "do harm"
+
 };
  const AMIDAH_GLOSS={
   "הגבור": "the Mighty One",
@@ -1797,8 +1898,10 @@
   const hs=hTokens(he),ps=tTokens(tr),n=hs.length,m=ps.length;if(!n)return [];
   const dp=Array.from({length:n+1},()=>Array(m+1).fill(Infinity)),back=Array.from({length:n+1},()=>Array(m+1).fill(0));dp[0][0]=0;
   for(let i=1;i<=n;i++)for(let j=1;j<=m;j++)for(let k=1;k<=Math.min(4,j);k++){const target=translit(hs[i-1]),group=ps.slice(j-k,j).join(""),cost=dist(target,group.toLowerCase())/Math.max(3,target.length)+.025*(k-1);if(dp[i-1][j-k]+cost<dp[i][j]){dp[i][j]=dp[i-1][j-k]+cost;back[i][j]=k;}}
-  if(!Number.isFinite(dp[n][m]))return hs.map((word,i)=>({word,translit:ps[i]||translit(word)}));
-  const out=Array(n);let i=n,j=m;while(i>0){const k=back[i][j];if(!k)break;out[i-1]=ps.slice(j-k,j).join("-");i--;j-=k;}
+  // Do not force an alignment when the supplied pronunciation is unrelated or corrupted.
+  // A confident no-result is safer than displaying plausible-looking wrong word pairs.
+  if(!Number.isFinite(dp[n][m])||dp[n][m]/n>0.42)return null;
+  const out=Array(n);let i=n,j=m;while(i>0){const k=back[i][j];if(!k)return null;out[i-1]=ps.slice(j-k,j).join("-");i--;j-=k;}
   return hs.map((word,i)=>({word,translit:out[i]||translit(word)}));
  }
  const CONTEXT_GLOSS={
@@ -1945,12 +2048,23 @@
   const e=document.createElement("div");e.className="word-gloss-en en";e.dataset.layer="english";e.textContent=meaning(x.word);
   c.append(h,t,e);return c;
  }
- const style=document.createElement("style");style.id="word-gloss-styles";style.textContent=".word-gloss-grid{display:flex;flex-wrap:wrap;gap:.38rem;direction:rtl;margin:.65rem 0 .85rem;align-items:stretch}\n.word-gloss-cell{display:flex;flex-direction:column;justify-content:center;gap:.08rem;min-width:4.1rem;max-width:8.5rem;flex:0 1 auto;text-align:center;border:1px solid var(--line,#dedbd1);border-radius:8px;padding:.3rem .42rem;background:var(--surface,#fffefa);overflow-wrap:anywhere}\n.word-gloss-he{font-family:\"Noto Serif Hebrew\",\"Times New Roman\",serif;font-size:1.18rem;line-height:1.48;direction:rtl;color:var(--ink,#24231f)}\n.word-gloss-tr{font-size:.74rem;line-height:1.25;font-style:italic;direction:ltr;color:var(--muted,#706d64)}\n.word-gloss-en{font-size:.76rem;line-height:1.28;direction:ltr;color:var(--muted,#706d64)}\n.word-gloss-grid [hidden]{display:none!important}\n@media(max-width:560px){.word-gloss-cell{min-width:3.6rem;max-width:7.4rem;padding:.27rem .34rem}.word-gloss-he{font-size:1.06rem}.word-gloss-tr,.word-gloss-en{font-size:.71rem}}";document.head.append(style);
+ const style=document.createElement("style");style.id="word-gloss-styles";style.textContent=".word-gloss-grid{display:flex;flex-wrap:wrap;gap:.38rem;direction:rtl;margin:.65rem 0 .85rem;align-items:stretch}\n.word-gloss-cell{display:flex;flex-direction:column;justify-content:center;gap:.08rem;min-width:4.1rem;max-width:8.5rem;flex:0 1 auto;text-align:center;border:1px solid var(--line,#dedbd1);border-radius:8px;padding:.3rem .42rem;background:var(--surface,#fffefa);overflow-wrap:anywhere}\n.word-gloss-he{font-family:\"Noto Serif Hebrew\",\"Times New Roman\",serif;font-size:1.18rem;line-height:1.48;direction:rtl;color:var(--ink,#24231f)}\n.word-gloss-tr{font-size:.74rem;line-height:1.25;font-style:italic;direction:ltr;color:var(--muted,#706d64)}\n.word-gloss-en{font-size:.76rem;line-height:1.28;direction:ltr;color:var(--muted,#706d64)}\n.word-gloss-grid [hidden]{display:none!important}\n.word-alignment-note{font-size:.85rem;color:var(--muted,#706d64);border-inline-start:3px solid var(--accent,#385c52);padding:.35rem .65rem;margin:.6rem 0}\n@media(max-width:560px){.word-gloss-cell{min-width:3.6rem;max-width:7.4rem;padding:.27rem .34rem}.word-gloss-he{font-size:1.06rem}.word-gloss-tr,.word-gloss-en{font-size:.71rem}}";document.head.append(style);
  function install(){
   document.querySelectorAll(".segment,.unit").forEach(card=>{
    card.querySelectorAll(".word-grid,ul.gloss").forEach(old=>old.remove());
+   if(card.hasAttribute("data-no-word-gloss"))return;
    const hs=[...card.querySelectorAll(".hebrew,.he")],ts=[...card.querySelectorAll(".translit,.tr")];
-   for(let i=0;i<Math.min(hs.length,ts.length);i++){if(hs[i].closest(".word-gloss-grid"))continue;const parts=align(hs[i].textContent,ts[i].textContent);const grid=document.createElement("div");grid.className="word-gloss-grid";grid.setAttribute("aria-label","Word by word: Hebrew, transliteration and English");parts.forEach(x=>grid.append(makeCell(x)));ts[i].insertAdjacentElement("afterend",grid);}
+   for(let i=0;i<Math.min(hs.length,ts.length);i++){
+    if(hs[i].closest(".word-gloss-grid"))continue;
+    const parts=align(hs[i].textContent,ts[i].textContent);
+    if(!parts){
+     if(!card.querySelector(".word-alignment-note")){
+      const note=document.createElement("p");note.className="word-alignment-note";note.textContent="Word-by-word alignment is withheld because the pronunciation text does not reliably match the Hebrew. Use the line translation and printed siddur.";ts[i].insertAdjacentElement("afterend",note);
+     }
+     continue;
+    }
+    const grid=document.createElement("div");grid.className="word-gloss-grid";grid.setAttribute("aria-label","Word by word: Hebrew, transliteration and English");parts.forEach(x=>grid.append(makeCell(x)));ts[i].insertAdjacentElement("afterend",grid);
+   }
   });
   for(const layer of ["hebrew","transliteration","english"]){const input=document.querySelector('[data-toggle="'+layer+'"]');if(input)document.querySelectorAll('[data-layer="'+layer+'"]').forEach(el=>el.hidden=!input.checked);}
   const legacy=[["he","hide-he"],["tr","hide-tr"],["en","hide-en"]];for(const [id,cl] of legacy){const input=document.getElementById(id);if(input)document.querySelectorAll("."+cl+" .word-gloss-"+({he:"he",tr:"tr",en:"en"}[id])).forEach(el=>el.hidden=!input.checked);}

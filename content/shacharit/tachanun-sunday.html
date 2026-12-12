@@ -12,8 +12,9 @@
 main{padding:1rem 0 3rem}.note,.practice{padding:.85rem 1rem;border-radius:10px;background:var(--soft);font-size:.94rem;margin:.7rem 0 1rem}.section{margin:1.3rem 0 1.8rem}.section>h2{font-size:1.25rem;margin:1.2rem 0 .5rem}.section-intro{color:var(--muted);margin:.2rem 0 .8rem}
 .segment{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem;margin:.7rem 0}.segment h3{font-size:1rem;margin:0 0 .55rem;color:var(--muted)}.hebrew{direction:rtl;text-align:right;font-family:"Noto Serif Hebrew","Times New Roman",serif;font-size:var(--hebrew-size);line-height:1.95}.translit{font-style:italic;color:#4e625b;margin-top:.35rem}.gloss{color:var(--muted);margin:.55rem 0}.translation{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.55rem}.tag{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em;text-transform:uppercase}.step{border-left:3px solid var(--accent);padding:.55rem .8rem;margin:.6rem 0;background:var(--surface)}a{color:var(--accent)}.home-link{font-size:.9rem}footer{font-size:.85rem;color:var(--muted);padding:1rem 0}
 [hidden]{display:none!important}@media(min-width:650px){header{padding:1.8rem 1rem}h1{font-size:1.85rem}}
-</style></head>
-<body>
+
+.skip-link{position:absolute;left:.75rem;top:-4rem;z-index:10;background:var(--surface,#fffefa);color:var(--ink,#24231f);padding:.65rem .85rem;border:2px solid var(--accent,#385c52);border-radius:8px}.skip-link:focus{top:.5rem}.sequence-nav{display:flex;justify-content:space-between;gap:.65rem;flex-wrap:wrap;margin:.35rem 0 1rem}.sequence-nav a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .75rem;border:1px solid var(--line,#dedbd1);border-radius:9px;background:var(--surface,#fffefa);text-decoration:none}.sequence-nav a:focus-visible,main a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent,#385c52);outline-offset:2px}\n</style></head>
+<body><a class="skip-link" href="#main-content">Skip to main content</a>
 <header><div class="wrap"><h1>Sunday Chabad Tachanun</h1><p class="sub">Ordinary Sunday Shacharit · Chabad nusach · practical Sephardic-style pronunciation</p></div></header>
 <div class="toolbar"><div class="wrap controls" aria-label="Display settings">
 <label class="toggle"><input type="checkbox" data-toggle="hebrew" checked> Hebrew</label>
@@ -21,7 +22,7 @@ main{padding:1rem 0 3rem}.note,.practice{padding:.85rem 1rem;border-radius:10px;
 <label class="toggle"><input type="checkbox" data-toggle="english" checked> English</label>
 <label class="size">Hebrew size <input id="size" type="range" min="24" max="48" value="30"></label>
 </div></div>
-<main class="wrap">
+<main id="main-content" class="wrap"><nav class="sequence-nav" aria-label="Prayer reading navigation"><a href="amidah.html">← Weekday Amidah</a><a href="ashrei-uva-letzion.html">Ashrei and Uva Letzion →</a></nav>
 <p class="home-link"><a href="../../index.html">← Back to Siddur home</a></p>
 <div class="note"><strong>Ordinary Sunday baseline.</strong> This reader follows the Chabad weekday Tachanun order. It is not the longer Monday/Thursday form. Follow the prayer leader if the congregation omits Tachanun or moves at a different pace. The exact local Siddur Tehillat Hashem printing remains unconfirmed.</div>
 <div class="practice"><strong>At a glance — what to do</strong>
