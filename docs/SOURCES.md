@@ -110,3 +110,10 @@ The local communal Siddur Tehillat Hashem remains the practical reference. Its e
 - [Chabad.org, 14 Facts About the Book of Psalms](https://www.chabad.org/library/article_cdo/aid/5567539/jewish/14-Facts-About-the-Book-of-Psalms.htm) — monthly and weekly divisions, and the Shabbat Mevarchim full-Tehillim custom.
 - [Chabad Torah, Daily Tehillim](https://chabadtorah.com/daily-tehillim) — convenient table for the 30 monthly portions, cross-checked against the established Chabad cycle.
 - The weekly seven-part division is noted as an alternate division but is not the navigation method used by this guide. The project follows the Chabad monthly cycle.
+
+
+## Word-by-word Shacharit gloss layer (12 December 2026)
+
+- Open Scriptures, MorphHB, WLC word-form list: https://github.com/openscriptures/morphhb/blob/master/WlcWordList/Words.csv — used to cross-check Hebrew lexical forms and inflected variants.
+- Open Scriptures, Hebrew Strong lexicon: https://github.com/openscriptures/HebrewLexicon/blob/master/HebrewStrong.xml — used as a secondary lexical reference for biblical forms. The displayed glosses have been shortened and contextualized for a learner-facing prayer reader; Strong root glosses are not presented as complete grammatical analyses.
+- Existing Chabad text, the project's line translations, and the Shema gloss work remain the primary contextual guides. Aramaic and Mishnaic forms, liturgical formulae and incense ingredients have been given explicit contextual glosses where biblical lexicons do not provide a suitable result.
