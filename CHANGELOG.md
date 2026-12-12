@@ -1,3 +1,9 @@
+## 2026-12-12 — Opening reader display controls
+
+- Added independent Hebrew, transliteration and English visibility controls and an adjustable 24–48 px Hebrew text-size slider to the opening Shacharit reader.
+- Matched the established reader control style, with wrapping labels, 44 px minimum touch targets, visible keyboard focus and a live size value; no prayer text or sequence was changed.
+- Checked the control wiring and layer attributes across all 44 prayer segments and confirmed the existing home, service-map and Shema navigation targets resolve in the repository tree. Desktop/mobile browser interaction was not checked on this unmerged branch.
+
 ## 2026-12-12 — Refresh online assets without losing offline access
 
 - Changed service-worker handling for cached same-origin assets to refresh from the network while online and fall back to the cache offline, preventing old glossary JavaScript from persisting indefinitely.
