@@ -48,3 +48,8 @@ The published landing page and opening reader loaded in a desktop browser. The o
 The shared word renderer now refuses high-cost Hebrew/transliteration alignments and explains when it withholds word rows. This guard improves presentation safety but does not certify the correctness of every line-level transliteration or gloss. The rest of the opening text and the other readers still need a separate lexical and transliteration audit.
 
 This is a confirmed content defect, not a local-custom uncertainty. Do not treat the opening transliteration or generated glosses as verified merely because the Hebrew is pointed. The service order and natural translations remain separate review questions.
+
+
+## Word-gloss review — 12 December 2026
+
+The user reported that many word cells showed “name / liturgical term,” including common words in the morning blessings. The shared renderer's generic fallback was therefore changed to “gloss not yet added,” and a contextual glossary was added for the opening prayers and Psalms. A repeatable scan of the current opening reader aligned 1,675 word cells across 43 Hebrew segments and found zero generic fallback labels. This checks coverage and alignment, not every gloss's grammatical nuance; natural line translations remain available as the full-sense guide. Chabad.org's morning prayer text and translations were added to the source record.
