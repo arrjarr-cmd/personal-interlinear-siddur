@@ -27,7 +27,7 @@ _Date: 11 December 2026_
 - The live opening reader's Hodu transliteration contains thousands of characters copied from unrelated preceding prayers, and its generated word rows consequently do not match the Hebrew. The working branch replaces the corrupted line with a printed-siddur follow-along note and disables generated word glosses for that segment.
 - The shared word renderer now withholds word rows when the Hebrew and pronunciation layers cannot be aligned confidently; it explains why the rows are absent.
 - The repository is public and the Pages site is live. The latest site-only Actions workflow run failed at Pages configuration before upload/deployment. The live site serves an archived repository file that the workflow artifact excludes, confirming branch-based publishing; the workflow is now manual-only until the source is switched in Settings → Pages.
-- No narrow mobile viewport or Android handset was available, so responsive behavior, installation prompts and offline use on device remain untested.
+- The user has since confirmed that the app is installed and working well online on their Android device and that the narrow-screen appearance is satisfactory. Offline use has not yet been checked.
 - The exact local Siddur Tehillat Hashem printing remains unconfirmed.
 
 Earlier checks above describe the initial build and do not certify current text accuracy or deployment behavior.
