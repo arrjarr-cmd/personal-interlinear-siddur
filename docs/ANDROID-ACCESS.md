@@ -8,9 +8,9 @@ The service worker needs HTTPS (or localhost), so opening `index.html` directly 
 
 ## Current deployment status
 
-The repository is public, and the live site is available at https://arrjarr-cmd.github.io/personal-interlinear-siddur/. The repository contains a site-only GitHub Actions workflow, but its latest recorded run failed at the Pages configuration step before preparing or deploying an artifact. The workflow log reported that no Pages site was available through the Actions deployment API. The active publishing source could not be read directly during the audit; verify it in repository Settings → Pages before changing the source.
+The repository is public, and the live site is available at https://arrjarr-cmd.github.io/personal-interlinear-siddur/. The repository contains a site-only GitHub Actions workflow, but its latest recorded run failed at the Pages configuration step before preparing or deploying an artifact. The workflow log reported that no Pages site was available through the Actions deployment API. The live site serves the repository's `archive/maariv-v1.0/README.md`, which is not included in the Actions artifact. This confirms that the active output is currently built from the repository branch rather than the site-only artifact. The Pages settings screen itself was not directly accessible. The site-only workflow is manual-only until GitHub Actions is selected in Settings → Pages.
 
-The live landing page and opening reader were opened in a desktop browser during the audit. No Android device test was performed, so the Chrome installation prompt, installed appearance, and offline cache behavior on Android remain unverified.
+The live landing page, opening reader and an archived repository file were opened in a desktop browser during the audit. No Android device test was performed, so the Chrome installation prompt, installed appearance, and offline cache behavior on Android remain unverified.
 
 ## Install when using Android
 
