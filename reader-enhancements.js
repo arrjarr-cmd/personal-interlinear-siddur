@@ -14,6 +14,7 @@
 .reader-enhancement-controls label{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:.15rem .25rem}
 .reader-enhancement-controls input[type=range]{width:7rem;max-width:28vw}
 .reader-enhancement-controls output{min-width:3em;font-variant-numeric:tabular-nums}
+.reader-enhancement-controls a{display:inline-flex;align-items:center;min-height:44px;padding:.15rem .4rem}
 .reader-high-contrast{--ink:#111;--muted:#343434;--line:#737373;--accent:#073f36;--soft:#e4e8e5}
 .reader-high-contrast .tr,.reader-high-contrast .translit{color:#263b34!important}
 .reader-high-contrast a{color:#064b40}\n.reader-controls-hint{font-size:.84rem;color:var(--muted,#706d64);margin:.2rem 0 .5rem}
@@ -65,6 +66,7 @@
     contrast.type="checkbox"; contrast.checked=!!prefs.highContrast; contrastLabel.append(contrast," Higher contrast"); extra.append(contrastLabel);
     document.documentElement.classList.toggle("reader-high-contrast",contrast.checked);
     contrast.addEventListener("change",()=>{prefs.highContrast=contrast.checked;save();document.documentElement.classList.toggle("reader-high-contrast",contrast.checked);});
+    const guide=document.createElement("a");guide.className="reader-pronunciation-help";guide.href=new URL("../../docs/PRONUNCIATION-GUIDE.md",location.href).href;guide.textContent="Pronunciation key";extra.append(guide);
     const hint=document.createElement("p");hint.className="reader-controls-hint";hint.textContent="Keyboard: use Tab to reach controls, Space to toggle checkboxes, and arrow keys to adjust sliders.";controls.insertAdjacentElement("afterend",hint);controls.insertAdjacentElement("afterend",extra);
   }
 
