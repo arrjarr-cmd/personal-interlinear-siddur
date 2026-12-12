@@ -34,4 +34,4 @@ Earlier checks above describe the initial build and do not certify current text 
 
 ## Result
 
-The static repository structure and content references passed these checks. This is an initial usable content build, not a formal public release. Physical-device review and any local custom confirmation remain outstanding.
+The static repository structure and content references passed these checks. This remains working content, not a formal public release. The user has completed initial Android, offline and narrow-screen review; exact local edition and custom confirmation remain outstanding.
