@@ -3,6 +3,7 @@
 - Withheld transliteration and generated word rows for the later Hodu passage, Vayevarech David and Az Yashir pending source review; pointed Hebrew and natural English remain available.
 - Added shared saved preferences for display layers and text sizes, an adjustable transliteration size, higher-contrast option, reading progress, end navigation, and offline/reconnect status with a reload action.
 - Added clear approved/working labels to the home-page reader cards, a keyboard-use hint and a reader-tools update date.
+- Changed reading progress to follow prayer headings, including the opening reader's long single-section layout.
 - Updated the practical review checklist, opening audit, Android access guidance, README, project register and Shacharit reader guide to describe the new behavior and its untested device rendering.
 
 ## 2026-12-12 — Repository audit status refresh

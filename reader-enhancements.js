@@ -90,14 +90,15 @@
   try { const saved=Number(sessionStorage.getItem("siddur-scroll:"+pathKey)); if(saved>0)requestAnimationFrame(()=>window.scrollTo(0,saved)); } catch (_) {}
 
   if(main){
-    const sections=[...main.querySelectorAll(".section")];
-    if(sections.length>1){
+    const markers=[...main.querySelectorAll("h2,h3")].filter(h=>!h.closest("nav,.card,.install,footer,.reader-progress"));
+    if(markers.length>2){
       const nav=document.createElement("div");nav.className="reader-progress";
-      const label=document.createElement("span");const bar=document.createElement("progress");bar.max=sections.length;bar.value=1;
-      label.textContent="Section 1 of "+sections.length+": "+(sections[0].querySelector("h2,h3")?.textContent.trim()||"Reading");
+      const label=document.createElement("span");const bar=document.createElement("progress");bar.max=markers.length;bar.value=1;
+      const title=i=>markers[i].textContent.trim().replace(/\\s+/g," ");
+      label.textContent="Section 1 of "+markers.length+": "+title(0);
       nav.append(label,bar);const firstControl=main.querySelector(".reading-controls,.controls,.reader-controls,.note");
       if(firstControl)firstControl.insertAdjacentElement("afterend",nav);else main.prepend(nav);
-      let active=0;const update=()=>{let found=0;for(let i=0;i<sections.length;i++)if(sections[i].getBoundingClientRect().top<window.innerHeight*.35)found=i;if(found!==active){active=found;label.textContent="Section "+(active+1)+" of "+sections.length+": "+(sections[active].querySelector("h2,h3")?.textContent.trim()||"Reading");bar.value=active+1;}};
+      let active=0;const update=()=>{let found=0;for(let i=0;i<markers.length;i++)if(markers[i].getBoundingClientRect().top<window.innerHeight*.35)found=i;if(found!==active){active=found;label.textContent="Section "+(active+1)+" of "+markers.length+": "+title(active);bar.value=active+1;}};
       window.addEventListener("scroll",()=>requestAnimationFrame(update),{passive:true});update();
     }
     const sequence=main.querySelector(".sequence-nav");

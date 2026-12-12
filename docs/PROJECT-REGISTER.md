@@ -64,6 +64,12 @@ Create a practical personal interlinear resource for confident participation in 
 
 - **Kaveh, Ein Kelokeinu and Aleinu:** added `content/shacharit/kaveh-aleinu.html` and linked it from the home page. It follows the Chabad siddur witness through Kaveh, Ein Kelokeinu, Pitum HaKetoret, Tana Devei Eliyahu, Amar Rabbi Elazar, Kaddish DeRabbanan, Aleinu, Kaddish Yatom and closing verses. It is working material, not formally approved.
 
+## Physical-world follow-ups — deferred
+
+- Confirm the exact local Siddur Tehillat Hashem printing and compare working readers with it.
+- Observe local posture, pacing, customary Kaddish placement and the Song of the Day handover during services.
+- When convenient, ask a knowledgeable local reviewer to compare the working readers with the congregation's practice.
+
 ## Open questions
 
 - Exact Siddur Tehillat Hashem edition/printing.
