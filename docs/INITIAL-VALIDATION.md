@@ -26,12 +26,12 @@ _Date: 11 December 2026_
 - The live landing page and `content/shacharit/opening.html` were opened successfully in a desktop browser.
 - The live opening reader's Hodu transliteration contains thousands of characters copied from unrelated preceding prayers, and its generated word rows consequently do not match the Hebrew. The working branch replaces the corrupted line with a printed-siddur follow-along note and disables generated word glosses for that segment.
 - The shared word renderer now withholds word rows when the Hebrew and pronunciation layers cannot be aligned confidently; it explains why the rows are absent.
-- The repository is public and the Pages site is live. The latest site-only Actions workflow run failed at Pages configuration before upload/deployment. The live site serves an archived repository file that the workflow artifact excludes, confirming branch-based publishing; the workflow is now manual-only until the source is switched in Settings → Pages.
-- The user has since confirmed that the app is installed and working well online on their Android device and that the narrow-screen appearance is satisfactory. Offline use has not yet been checked.
+- The repository is public and the Pages site is live. The latest site-only Actions workflow run failed at Pages configuration before upload/deployment. The live site serves an archived repository file that the workflow artifact excludes, confirming branch-based publishing; the user confirms the Build source remains selected, so branch publishing continues; the separate Actions workflow remains manual-only.
+- The user has since confirmed that the app is installed and working well online and offline on their Android device and that the narrow-screen appearance is satisfactory.
 - The exact local Siddur Tehillat Hashem printing remains unconfirmed.
 
 Earlier checks above describe the initial build and do not certify current text accuracy or deployment behavior.
 
 ## Result
 
-The static repository structure and content references passed these checks. This is an initial usable content build, not a formal public release. Physical-device review and any local custom confirmation remain outstanding.
+The static repository structure and content references passed these checks. This remains working content, not a formal public release. The user has completed initial Android, offline and narrow-screen review; exact local edition and custom confirmation remain outstanding.
