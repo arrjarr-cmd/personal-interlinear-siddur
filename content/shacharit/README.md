@@ -2,6 +2,10 @@
 
 The active baseline is ordinary Sunday Chabad weekday Shacharit.
 
+## Opening route
+
+- **Opening of weekday Shacharit** — `content/shacharit/opening.html`, added 12 December 2026 as a practical first-pass route. It interlines Modeh Ani and the opening Hodu verse, maps the Morning Blessings / Korbanot / Kaddish DeRabbanan / Hodu-to-Yishtabach sequence, and links into the existing Shema reader. It is an orientation and starter reader, not yet the full word-by-word prayer text for all of those sections; use the communal Tehillat Hashem siddur for passages not reproduced there.
+
 ## Interlinear sections
 
 1. **Shema and its blessings** — approved 27 November 2026. Includes Yotzer Or, Ahavat Olam, all three paragraphs of Shema, and Emet Veyatziv. The reader contains 70 phrase units; 55 use validated one-to-one Hebrew/gloss alignment and 15 retain ordered gloss lists where automatic pairing would be unsafe.
