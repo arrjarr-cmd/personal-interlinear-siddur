@@ -1,3 +1,13 @@
+## 2026-12-12 — Post-prayer practices supplements and Shacharit integration
+
+- Added `content/post-prayer/six-remembrances.html`, a separate interlinear reader for the six Chabad siddur remembrances, with full niqqud, practical Sephardic-style transliteration, natural English and phrase-level glosses.
+- Cross-checked the six-part Hebrew text against Sefaria's Weekday Siddur Chabad and Kvius's Nusach Ari witness; checked the year-round custom against Chabad.org's Sefer HaMinhagim excerpt and explanatory article.
+- Explicitly separated the Six Remembrances from Rabbeinu Tam Tefillin; Chabad sources record the remembrances throughout the year, including Shabbat and festivals. Exact local placement relative to Tehillim is left open rather than inferred from page layout.
+- Added `content/post-prayer/daily-tehillim.html`, a concise practical guide to the 30-part monthly cycle, the 29-day-month rule, Psalm 119's division, the personal-age Psalm and the wider Chitas regimen.
+- Cross-checked after-prayer placement and cycle rules against Sefer HaMinhagim/Chabad.org, and the monthly portion table against a Chabad daily Tehillim resource.
+- Updated the home page, Shacharit service map, Kaveh/Aleinu handover, README, project register, source log and Shacharit content guide. The formal Shacharit sequence remains separate from optional post-prayer practice.
+- Working material; exact local Tehillat Hashem printing and local practice concerning communal Tehillim, Six Remembrances and their precise order remain unconfirmed. Browser rendering has not been live-tested.
+
 # Changelog
 
 ## 2026-12-11 — Kaveh, Ein Kelokeinu and Aleinu working reader
