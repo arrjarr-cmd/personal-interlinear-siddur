@@ -21,11 +21,16 @@ _Date: 11 December 2026_
 
 55 of 70 phrase units have a validated one-to-one Hebrew-token / gloss pairing and are rendered in aligned word cells. The remaining 15 retain the approved source's ordered gloss list rather than forcing a potentially inaccurate token mapping. Transliteration remains available at phrase level.
 
-## Not yet tested
+## Current audit update — 12 December 2026
 
-- Actual browser rendering on the user's desktop and Android handset.
-- GitHub Pages or other public deployment. The repository remains private.
-- Final comparison against the exact local Siddur Tehillat Hashem printing.
+- The live landing page and `content/shacharit/opening.html` were opened successfully in a desktop browser.
+- The live opening reader's Hodu transliteration contains thousands of characters copied from unrelated preceding prayers, and the generated word rows consequently do not match the Hebrew. The affected line has been replaced in the working branch by an explicit follow-along note, and generated word glosses are disabled for that segment.
+- The shared word renderer now withholds word rows when the Hebrew and pronunciation layers cannot be aligned confidently; it explains why the rows are absent.
+- The repository is public and the Pages site is live. The latest site-only Actions workflow run failed at Pages configuration before upload/deployment; the active Pages source could not be read directly.
+- No narrow mobile viewport or Android handset was available, so responsive behavior, installation prompts and offline use on device remain untested.
+- The exact local Siddur Tehillat Hashem printing remains unconfirmed.
+
+Earlier checks above describe the initial build and do not certify current text accuracy or deployment behavior.
 
 ## Result
 
