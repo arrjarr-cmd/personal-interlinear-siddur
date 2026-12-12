@@ -16,7 +16,7 @@
 .reader-enhancement-controls output{min-width:3em;font-variant-numeric:tabular-nums}
 .reader-high-contrast{--ink:#111;--muted:#343434;--line:#737373;--accent:#073f36;--soft:#e4e8e5}
 .reader-high-contrast .tr,.reader-high-contrast .translit{color:#263b34!important}
-.reader-high-contrast a{color:#064b40}
+.reader-high-contrast a{color:#064b40}\n.reader-controls-hint{font-size:.84rem;color:var(--muted,#706d64);margin:.2rem 0 .5rem}
 .reader-connectivity{padding:.65rem 1rem;background:#fff3cd;color:#24231f;border-block:2px solid #856404}
 .reader-connectivity[hidden]{display:none}
 .reader-connectivity button{min-height:44px;padding:.45rem .8rem;margin-inline-start:.5rem}
@@ -65,7 +65,7 @@
     contrast.type="checkbox"; contrast.checked=!!prefs.highContrast; contrastLabel.append(contrast," Higher contrast"); extra.append(contrastLabel);
     document.documentElement.classList.toggle("reader-high-contrast",contrast.checked);
     contrast.addEventListener("change",()=>{prefs.highContrast=contrast.checked;save();document.documentElement.classList.toggle("reader-high-contrast",contrast.checked);});
-    controls.insertAdjacentElement("afterend",extra);
+    const hint=document.createElement("p");hint.className="reader-controls-hint";hint.textContent="Keyboard: use Tab to reach controls, Space to toggle checkboxes, and arrow keys to adjust sliders.";controls.insertAdjacentElement("afterend",hint);controls.insertAdjacentElement("afterend",extra);
   }
 
   const transitStyle=document.createElement("style");

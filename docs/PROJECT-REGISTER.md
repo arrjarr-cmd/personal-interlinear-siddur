@@ -34,7 +34,7 @@ Create a practical personal interlinear resource for confident participation in 
 ## Current audit status — 12 December 2026
 
 - Live GitHub Pages currently serves repository-root branch content, confirmed because an archived README excluded from the site-only Actions artifact is visible at the hosted URL. The latest Pages build/deployment run for main commit `8d25ab4` succeeded on 12 December 2026. The last user confirmation recorded the **Build** source, and the site-only workflow is manual-only; the current Pages source setting could not be independently verified during this audit.
-- The automated local HTML link/asset workflow passed for the current main commit. A fresh static scan resolved all 56 relative HTML references across 15 tracked pages and all local Markdown links. These checks do not validate external URLs, rendered layout, prayer accuracy, or JavaScript behavior.
+- The automated local HTML link/asset workflow passed for the current main commit. A fresh static scan resolved all 70 relative HTML references across 15 tracked pages and all local Markdown links. The tree contains 42 tracked files, including 18 Markdown documents. These checks do not validate external URLs, rendered layout, prayer accuracy, or JavaScript behavior.
 - The first Hodu (Psalm 105), later Hodu, Vayevarech David and Az Yashir passages withhold unverified transliteration and generated word rows pending source review; pointed Hebrew and natural English remain visible. These confirmed content-quality issues are recorded in `docs/SHACHARIT-OPENING-AUDIT.md`.
 - Readers now include skip links, keyboard focus visibility, main landmarks and in-reader navigation. An offline fallback page is live; the user confirms the Android installation, online/offline use, and narrow-screen layout work well. The service worker refreshes same-origin assets online and falls back to the saved copy offline.
 - Use `docs/PRACTICAL-REVIEW-CHECKLIST.md` for repeatable content, navigation, accessibility and publishing checks. No new prayer content is approved by this audit.
@@ -53,7 +53,7 @@ Create a practical personal interlinear resource for confident participation in 
 
 ## Next implementation steps
 
-1. Browser-test the pages on desktop and mobile when a suitable browser is available; static source checks are possible, but live rendering has not yet been verified.
+1. Browser-test the new shared reader controls and status displays on desktop and mobile when a suitable browser is available; static source and link checks passed, but rendered interaction remains unverified.
 2. Compare the Tachanun and Ashrei/Uva Letzion readers with the exact local Siddur Tehillat Hashem printing when convenient; page numbers and local pacing remain unknown.
 3. Observe the actual local posture and pacing during another Sunday; follow the prayer leader where local practice is unconfirmed.
 4. Compare the Song of the Day and Hoshieinu reader with the exact local Siddur Tehillat Hashem printing when convenient; confirm the Kaddish/Kaveh handover in the room.
@@ -90,4 +90,4 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 
 - **Mobile access preparation (12 December 2026):** added manifest, icon, service-worker caching, and Android Chrome home-screen instructions on the landing page. The cache covers the shell and pages after first successful visit.
 - **Deployment status (12 December 2026):** the repository is public and the Pages site is live. A site-only Actions workflow exists, but its latest run failed during Pages configuration before upload/deploy. The live site serves `archive/maariv-v1.0/README.md`, which the Actions artifact excludes, confirming that the active output is from the repository branch. The Pages settings screen itself could not be read directly. The Actions workflow is manual-only until the Pages source is switched in Settings → Pages.
-- The live landing page, opening reader and archived README loaded in a desktop browser. The user confirms Android installation works online and offline and the narrow-screen layout looks good.
+- The live landing page, opening reader and archived README loaded in a desktop browser. The user confirms Android installation works online and offline and the narrow-screen layout looks good. New shared reader controls and status displays are statically checked but have not been browser- or device-tested.
