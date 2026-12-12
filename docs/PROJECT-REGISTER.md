@@ -72,3 +72,10 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 - Each of the three word-level layers follows its independent Hebrew, transliteration or English visibility control.
 - Static source validation covers 212 prayer lines and 3,587 word cells. All 212 lines have a complete token alignment; browser rendering and mobile interaction still require a live-device check.
 - Glosses are contextual learning aids, not full grammatical or lexicographical analysis. Mishnaic, Aramaic and technical incense terms have explicit contextual entries.
+
+
+## Android access
+
+- **Mobile access preparation (12 December 2026):** added manifest, icon, service-worker caching, and Android Chrome home-screen instructions on the landing page. The cache covers the shell and pages after first successful visit.
+- **Hosting remains unresolved:** the repository had no configured deployment and is private. A GitHub Pages workflow was blocked by automatic review because it would publicly expose prayer pages without explicit approval. No deployment workflow was added. User confirmation of public access or selection of a private host is needed before deployment.
+- Browser emulation/live Android check remains outstanding because there is no hosted URL.
