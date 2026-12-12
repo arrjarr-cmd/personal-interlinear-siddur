@@ -26,3 +26,12 @@ The Sunday Tachanun reader and Ashrei/Uva Letzion reader are working drafts, not
 Kedushah de-Sidra in Uva Letzion is not the responsive Kedushah of the Amidah repetition. Its Hebrew biblical verses and Aramaic renderings form a distinct unit. The Aramaic renderings are said quietly. Individual recitation is permitted under the ordinary halachic treatment; follow the local congregation's practice for posture and communal timing.
 
 Special-day material is kept separate from the ordinary Sunday baseline. Do not treat this README as a substitute for the actual prayer text.
+
+## Separate post-prayer supplements (12 December 2026)
+
+These do not extend the formal Shacharit sequence and are linked from the home page and service map.
+
+1. **Six Remembrances:** `content/post-prayer/six-remembrances.html` — the six-part Chabad siddur text with full niqqud, practical Sephardic-style transliteration, natural English and phrase-level glosses. The Chabad practice is year-round, including Shabbat and festivals. The reader explicitly states that this is not dependent on Rabbeinu Tam Tefillin. Exact local placement relative to Tehillim remains unconfirmed.
+2. **Daily Tehillim:** `content/post-prayer/daily-tehillim.html` — practical navigation for the 30-part monthly cycle, including Psalm 119's split, the 29-day-month rule, the personal-age Psalm and the wider Chitas regimen. The complete Book of Tehillim is not reproduced.
+
+The Chabad monthly Tehillim portion is recited after morning prayers. The personal-age Psalm is an additional custom placed before the monthly portion in Chabad guidance. Chumash with Rashi and Tanya are daily study obligations within Chitas but need not be completed in a fixed order or immediately at the minyan. Mourner/yahrzeit Mishnah study is conditional, not a universal post-prayer requirement.
