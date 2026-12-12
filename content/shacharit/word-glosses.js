@@ -1905,6 +1905,13 @@
   return hs.map((word,i)=>({word,translit:out[i]||translit(word)}));
  }
   const OPENING_GLOSS={
+  "או":"or",
+  "להתקים":"to exist / survive",
+  "ויי":"and Adonai",
+  "מלפני":"from before",
+  "והשתחוו":"and bow down",
+  "באו":"come",
+  "לישראל":"for Israel",
   "קדשנו":"sanctified us",
   "במצותיו":"with His commandments",
   "וצונו":"and commanded us",
