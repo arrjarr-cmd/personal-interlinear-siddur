@@ -1,6 +1,6 @@
 # Opening of Weekday Shacharit — Sequence Audit
 
-_Date: 12 December 2026 · Status: working first-pass route integrated; full opening text remains incomplete._
+_Date: 12 December 2026 · Status: ordinary Sunday route integrated, with individual Korbanot readings retained as printed-siddur follow-along._
 
 ## Baseline and exact gap
 
@@ -11,7 +11,7 @@ The working baseline is ordinary Sunday morning at a Chabad minyan. The current 
 3. The Chabad siddur's preparatory Morning Prayer passages.
 4. Korbanot and introductory study: daily-offering passages and associated Torah/Mishnah study. Preserve the siddur's order and distinguish personal study from congregational responses.
 5. Kaddish DeRabbanan, a minyan-dependent transition at the local prayer leader's placement.
-6. Hodu and weekday Pesukei Dezimra: Hodu; Baruch She'amar; weekday praise passages; Ashrei (Psalm 145); concluding psalms and verses; Yishtabach. This leads directly to Half-Kaddish, Barchu and the existing Yotzer Or reader.
+6. Hodu and weekday Pesukei Dezimra: Hodu; Baruch She'amar; weekday praise passages; Ashrei (Psalm 145); concluding psalms and verses; Vayevarech David; Az Yashir; Yishtabach. This leads directly to Half-Kaddish, Barchu and the existing Yotzer Or reader.
 
 ## Practical scope
 
@@ -38,4 +38,4 @@ Kvius identifies its Hebrew witness as Wikisource (licence not stated) and its E
 
 The working reader is integrated at `content/shacharit/opening.html` and linked from the home page and service map. It now covers Modeh Ani, handwashing, Asher Yatzar, Elohai Neshamah, standard short Morning Blessings, Torah blessings, opening intention/Ma Tovu, Hodu, Baruch She'amar, Psalm 100, Yehi Kevod, Psalms 146–150, closing verses, Yishtabach and communal Kaddish/Barchu cues. Hebrew is pointed and each displayed prayer segment receives practical transliteration and shared token glosses alongside natural English.
 
-To keep the Sunday minimum viable reader usable, longer personal Korbanot/study passages and the extended Vayevarech David/Az Yashir readings are identified as follow-along material in the printed Siddur Tehillat Hashem rather than duplicated here. Psalm 145 links to the existing full reader. This is the deliberate scope boundary; local placement of customary Kaddishim remains unconfirmed.
+Vayevarech David (1 Chronicles 29:10–13; Nehemiah 9:6–11) and Az Yashir (Exodus 14:30–31; 15:1–19, with the Chabad closing verses) are now included in full with pointed Hebrew, transliteration, natural English and generated token glosses. Psalm 145 links to the existing full reader. The long personal Korbanot readings (including the Tamid passages, Eizehu Mekoman and Rabbi Yishmael) remain a follow-along in the communal Siddur Tehillat Hashem because they are individual preparatory study rather than the minyan’s shared prayer sequence. On an ordinary Sunday, the route uses the weekday text and Sunday Psalm 24 later in the service; Hallel and Torah reading are added only when the calendar calls for them. Local placement of customary Kaddishim remains unconfirmed.
