@@ -1,4 +1,4 @@
-const CACHE_NAME = "personal-siddur-v2";
+const CACHE_NAME = "personal-siddur-v3";
 const APP_SHELL = [
   "./",
   "./index.html",
