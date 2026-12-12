@@ -21,8 +21,9 @@ Build the minimum viable siddur that helps me participate confidently in my actu
 
 1. Practical Rashi Tefillin guide for the local Sunday gathering.
 2. Ordinary Sunday Chabad Shacharit service map.
-3. Interlinear prayer text with independently toggleable Hebrew, transliteration and English layers, including the approved Shema section and the working weekday Amidah reader.
-4. A simple responsive HTML application.
+3. Interlinear prayer text with independently toggleable Hebrew, transliteration and English layers, including the approved Shema section and working weekday Shacharit readers through Aleinu.
+4. A separate optional post-prayer supplement: Six Remembrances and a practical daily Tehillim/Chitas guide.
+5. A simple responsive HTML application.
 
 The local communal siddur is a large blue bilingual **Siddur Tehillat Hashem**. Exact edition/printing and some local customs remain to be confirmed. The local minyan uses Rashi Tefillin only; no Rabbeinu Tam sequence is part of the current practical scope.
 
@@ -42,4 +43,4 @@ Do not treat a draft as approved or create a release merely because material has
 
 ## Status
 
-The Rashi Tefillin guide v1.0, ordinary Sunday service map and first interlinear section (Yotzer Or, Ahavat Olam, the three paragraphs of Shema, and Emet Veyatziv) have been approved. The HTML application links to the approved Tefillin guide v1.0, the ordinary Sunday service map, the approved Shema-and-blessings interlinear reader, and the committed working weekday Amidah reader. The Amidah is a usable first pass with phrase-level glosses; word-by-word lexical alignment and local-edition comparison remain refinements. Open `index.html` to use the app locally; its pages use relative links and require no build step. The original Maariv v1.0 source files are preserved in the archive.
+The Rashi Tefillin guide v1.0, ordinary Sunday service map and first interlinear section (Yotzer Or, Ahavat Olam, the three paragraphs of Shema, and Emet Veyatziv) have been approved. The HTML application links to the approved Tefillin guide v1.0, the ordinary Sunday service map, the interlinear prayer readers through Aleinu, and separate optional post-prayer guides for the Six Remembrances and daily Tehillim. The Amidah is a usable first pass with phrase-level glosses; word-by-word lexical alignment and local-edition comparison remain refinements. Open `index.html` to use the app locally; its pages use relative links and require no build step. The original Maariv v1.0 source files are preserved in the archive.
