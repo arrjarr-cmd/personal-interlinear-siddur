@@ -44,3 +44,10 @@ Do not treat a draft as approved or create a release merely because material has
 ## Status
 
 The Rashi Tefillin guide v1.0, ordinary Sunday service map and first interlinear section (Yotzer Or, Ahavat Olam, the three paragraphs of Shema, and Emet Veyatziv) have been approved. The HTML application links to the approved Tefillin guide v1.0, the ordinary Sunday service map, the interlinear prayer readers through Aleinu, and separate optional post-prayer guides for the Six Remembrances and daily Tehillim. The Amidah is a usable first pass with phrase-level glosses; word-by-word lexical alignment and local-edition comparison remain refinements. Open `index.html` to use the app locally; its pages use relative links and require no build step. The original Maariv v1.0 source files are preserved in the archive.
+
+
+## Android access
+
+The application now includes an Android-installable web app manifest and best-effort offline caching for pages after they have been opened. On Android, open the hosted HTTPS site in Chrome, use the three-dot menu, and choose **Add to Home screen** or **Install app**. See [docs/ANDROID-ACCESS.md](docs/ANDROID-ACCESS.md) for setup and offline details.
+
+No deployment was configured. GitHub Pages would make the prayer pages public because this repository is private; the deployment workflow was not added pending explicit approval of that disclosure or selection of a private host.
