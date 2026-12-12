@@ -89,3 +89,23 @@ The local communal Siddur Tehillat Hashem remains the practical reference. Its e
 - [Chabad.org, The Conclusion of Shacharis](https://www.chabad.org/library/article_cdo/aid/4153543/jewish/The-Conclusion-of-Shacharis.htm) — Chabad-specific explanation of Hoshieinu, the Kaddish stages, Aleinu wording and post-prayer practice.
 - [Chabad.org, What You Need to Know About Mourner’s Kaddish](https://www.chabad.org/library/article_cdo/aid/6282087/jewish/What-You-Need-to-Know-About-Mourners-Kaddish.htm) — Chabad listing of Kaddish stages in Shacharit and the role of a minyan.
 - [Chabad.org, The Recitation of Kaddish](https://www.chabad.org/library/article_cdo/aid/371098/jewish/The-Recitation-of-Kaddish.htm) — minyan requirement, standing, responses and practical recitation guidance.
+
+
+### Post-prayer practices working baseline (12 December 2026)
+
+#### Six Remembrances (Shesh Zechiros)
+
+- [Sefaria, Weekday Siddur Chabad, Shacharit, Six Remembrances](https://www.sefaria.org/Weekday_Siddur_Chabad,_Shacharit,_Six_Remembrances) — Chabad siddur text witness for the six passages.
+- [Kvius, Nusach Ari (Chabad), Six Remembrances](https://kvius.com/siddur/chabad/12/) — pointed Hebrew witness. Kvius identifies its Hebrew text as Wikisource and English translation as Sefaria Community Translation; used as a corroborating siddur transcription.
+- [Chabad.org, What Are the Six Remembrances?](https://www.chabad.org/library/article_cdo/aid/2263399/jewish/What-Are-the-Six-Remembrances.htm) — explains the six subjects, the Alter Rebbe's formulation, verbal recitation and variant enumerations.
+- [Chabad.org, The Six Remembrances](https://www.chabad.org/library/article_cdo/aid/4158197/jewish/The-Six-Remembrances.htm) — Sefer HaMinhagim excerpt: year-round recitation, including Shabbat and festivals; confirms that the Thirteen Principles are not part of Chabad custom.
+- Placement relative to personal-age Psalm and monthly Tehillim is not asserted as universal. The supplement is deliberately independent of Rabbeinu Tam Tefillin and directs the user to local practice for exact sequencing.
+
+#### Daily Tehillim and Chitas
+
+- [Chabad.org, The Chitas Study Cycles Instituted by the Rebbe Rayatz](https://www.chabad.org/library/article_cdo/aid/4158201/jewish/The-Chitas-Study-Cycles-Instituted-by-the-Rebbe-Rayatz-Chumash-Tehillim-Tanya.htm) — Sefer HaMinhagim text for monthly Tehillim after morning prayers, Kaddish when a minyan is present, the 29-day-month rule, and daily Chumash/Rashi and Tanya study.
+- [Chabad.org, The Conclusion of Shacharis](https://www.chabad.org/library/article_cdo/aid/4153543/jewish/The-Conclusion-of-Shacharis.htm) — personal-age Psalm before monthly Tehillim; conditional Mishnah study for mourners and those observing yahrzeit.
+- [Chabad.org, Saying Psalms According to Your Age](https://www.chabad.org/library/article_cdo/aid/4779124/jewish/Why-Do-You-Recite-Psalm-119-Every-Day.htm) — age Psalm custom, children’s Psalms and the Rebbe’s Psalm.
+- [Chabad.org, What Is Chitas?](https://www.chabad.org/library/article_cdo/aid/6031317/jewish/What-Is-Chitas-The-Daily-Study-Program.htm) — contemporary explanation of Chumash, Tehillim and Tanya and their practical timing.
+- [Chabad Torah, Daily Tehillim](https://chabadtorah.com/daily-tehillim) — convenient table for the 30 monthly portions, cross-checked against the established Chabad cycle.
+- The weekly seven-part division is noted as an alternate division but is not the navigation method used by this guide. The project follows the Chabad monthly cycle.
