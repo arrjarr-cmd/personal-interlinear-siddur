@@ -1,3 +1,9 @@
+## 2026-12-12 — Merge and deployment verification
+
+- Merged the opening reader controls and shared usability updates to `main` as `92c87da`.
+- GitHub Pages deployment run #5 and local-link validation run #68 both succeeded for that merge commit.
+- The Pages settings screen remains independently unreadable; the last user-confirmed source is Build/branch publishing.
+
 ## 2026-12-12 — Reader safety and usability improvements
 
 - Withheld transliteration and generated word rows for the later Hodu passage, Vayevarech David and Az Yashir pending source review; pointed Hebrew and natural English remain available.
