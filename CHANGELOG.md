@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-11 — Kaveh, Ein Kelokeinu and Aleinu working reader
+
+- Added `content/shacharit/kaveh-aleinu.html`, a standalone responsive interlinear reader for the concluding weekday Chabad prayers.
+- Included Kaveh, Ein Kelokeinu, Pitum HaKetoret, Tana Devei Eliyahu, Amar Rabbi Elazar, Aleinu and the closing verses Al Tira/Ach Tzadikim.
+- Marked the Kaddish DeRabbanan and Kaddish Yatom stages, explaining that Kaddish requires a minyan and is recited aloud by the designated person with congregational responses. The full Kaddish text is not duplicated; the reader directs the user to the communal siddur.
+- Added Hebrew, practical Sephardic-style transliteration, natural English, independent display controls, adjustable Hebrew size and communal cues.
+- Cross-checked sequence and pointed Hebrew against Kvius’s Chabad siddur transcription and Chabad.org’s concluding-service and Kaddish guidance.
+- Linked the reader from the home page and updated the Shacharit README, project register and sources log.
+- Committed as working material, not formally approved; exact local Tehillat Hashem printing and local Kaddish pacing remain unverified. Browser rendering was not available for live testing.
+
+
 ## 2026-12-11 — Sunday Song of the Day and Hoshieinu working reader
 
 - Added `content/shacharit/song-of-day-sunday.html`, a standalone responsive interlinear reader for the ordinary Sunday Chabad sequence after Uva Letzion.
