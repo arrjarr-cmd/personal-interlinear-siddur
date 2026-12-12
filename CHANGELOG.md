@@ -1,3 +1,23 @@
+## 2026-12-12 — Reader safety and usability improvements
+
+- Withheld transliteration and generated word rows for the later Hodu passage, Vayevarech David and Az Yashir pending source review; pointed Hebrew and natural English remain available.
+- Added shared saved preferences for display layers and text sizes, an adjustable transliteration size, higher-contrast option, reading progress, end navigation, and offline/reconnect status with a reload action.
+- Added clear approved/working labels to the home-page reader cards, a keyboard-use hint and a reader-tools update date.
+- Changed reading progress to follow prayer headings, including the opening reader's long single-section layout.
+- Updated the practical review checklist, opening audit, Android access guidance, README, project register and Shacharit reader guide to describe the new behavior and its untested device rendering.
+
+## 2026-12-12 — Repository audit status refresh
+
+- Reviewed the current `main` commit, tracked tree, application readers, documentation, service worker, public site and latest workflow results.
+- Confirmed successful Pages build/deployment and link-check workflow for main commit `8d25ab4`; refreshed the README and project register to record current deployment evidence and the still-unverified Pages source setting.
+- Static scan resolved 56 relative HTML references across all 15 tracked HTML pages and all local Markdown links. No prayer text was changed by the interface work.
+
+## 2026-12-12 — Opening reader display controls
+
+- Added independent Hebrew, transliteration and English visibility controls and an adjustable 24–48 px Hebrew text-size slider to the opening Shacharit reader.
+- Matched the established reader control style, with wrapping labels, 44 px minimum touch targets, visible keyboard focus and a live size value; no prayer text or sequence was changed.
+- Checked the control wiring and layer attributes across all 44 prayer segments and confirmed the existing home, service-map and Shema navigation targets resolve in the repository tree. Desktop/mobile browser interaction was not checked on this unmerged branch.
+
 ## 2026-12-12 — Refresh online assets without losing offline access
 
 - Changed service-worker handling for cached same-origin assets to refresh from the network while online and fall back to the cache offline, preventing old glossary JavaScript from persisting indefinitely.

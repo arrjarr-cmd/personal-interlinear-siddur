@@ -53,3 +53,15 @@ This is a confirmed content defect, not a local-custom uncertainty. Do not treat
 ## Word-gloss review — 12 December 2026
 
 The user reported that many word cells showed “name / liturgical term,” including common words in the morning blessings. The shared renderer's generic fallback was therefore changed to “gloss not yet added,” and a contextual glossary was added for the opening prayers and Psalms. A repeatable scan of the current opening reader aligned 1,675 word cells across 43 Hebrew segments and found zero generic fallback labels. This checks coverage and alignment, not every gloss's grammatical nuance; natural line translations remain available as the full-sense guide. Chabad.org's morning prayer text and translations were added to the source record.
+
+
+## Reading controls and live text check — 12 December 2026
+
+The opening reader now has independently labelled Hebrew, transliteration and English checkboxes and a keyboard-operable Hebrew-size slider (24–48 px). Source checks confirmed layer attributes on the prayer text and all three controls; the prayer content and sequence were left unchanged. The existing first Hodu segment correctly withholds its unchecked transliteration and generated word grid. A separate later segment, “Hodu — the nations praise the Creator,” still exposes visibly mismatched transliteration and generated word pairings; Vayevarech David and Az Yashir also contain conspicuously unreliable transliteration/alignment. These are confirmed reader-quality defects and remain outside this UI change. Recheck them against a Chabad siddur witness before treating the transliteration or word glosses as usable. The exact local Tehillat Hashem printing remains unconfirmed.
+
+
+## Follow-up safety and reader usability — 12 December 2026
+
+The later Hodu passage, Vayevarech David and Az Yashir were found to expose unreliable line transliteration and generated pairings. Their transliteration display now explains that it is withheld pending a Chabad siddur review, and generated word rows are disabled for those units. The pointed Hebrew and natural English remain available. This is a temporary accuracy safeguard, not a text correction or approval.
+
+Shared reader enhancements now remember display-layer, Hebrew-size, transliteration-size and contrast choices on the device; add a higher-contrast switch, section progress, end-of-reader navigation, and an offline/reconnect message with a reload action. Browser/device rendering and Android behavior of these new additions have not been tested.

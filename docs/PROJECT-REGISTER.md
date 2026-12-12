@@ -33,15 +33,15 @@ Create a practical personal interlinear resource for confident participation in 
 
 ## Current audit status — 12 December 2026
 
-- Live GitHub Pages currently serves repository-root branch content, confirmed because an archived README excluded from the site-only Actions artifact is visible at the hosted URL. The user confirms the **Build** source remains selected, so GitHub publishes from the branch; the separate site-only workflow is manual-only and does not control the live site.
-- The new automated local HTML link/asset workflow passed on the audit branch. It checks local `href` and `src` targets, not external URLs, rendered layout, prayer accuracy, or JavaScript behavior.
-- The Hodu transliteration in the opening reader was found to contain unrelated repeated text; that segment now directs the user to follow the printed siddur, and generated word rows are disabled there pending source recheck.
+- Live GitHub Pages currently serves repository-root branch content, confirmed because an archived README excluded from the site-only Actions artifact is visible at the hosted URL. The latest Pages build/deployment run for main commit `8d25ab4` succeeded on 12 December 2026. The last user confirmation recorded the **Build** source, and the site-only workflow is manual-only; the current Pages source setting could not be independently verified during this audit.
+- The automated local HTML link/asset workflow passed for the current main commit. A fresh static scan resolved all 70 relative HTML references across 15 tracked pages and all local Markdown links. The tree contains 42 tracked files, including 18 Markdown documents. These checks do not validate external URLs, rendered layout, prayer accuracy, or JavaScript behavior.
+- The first Hodu (Psalm 105), later Hodu, Vayevarech David and Az Yashir passages withhold unverified transliteration and generated word rows pending source review; pointed Hebrew and natural English remain visible. These confirmed content-quality issues are recorded in `docs/SHACHARIT-OPENING-AUDIT.md`.
 - Readers now include skip links, keyboard focus visibility, main landmarks and in-reader navigation. An offline fallback page is live; the user confirms the Android installation, online/offline use, and narrow-screen layout work well. The service worker refreshes same-origin assets online and falls back to the saved copy offline.
 - Use `docs/PRACTICAL-REVIEW-CHECKLIST.md` for repeatable content, navigation, accessibility and publishing checks. No new prayer content is approved by this audit.
 
 ## Active work
 
-- **Opening of weekday Shacharit:** working practical reader added and linked from the home page/service map on 12 December. Covers Modeh Ani; handwashing, Asher Yatzar and Elohai Neshamah; the standard short Morning Blessings and Torah blessings; opening intention/Ma Tovu; Hodu and its concluding verses; Psalm 67; Baruch She'amar; Psalm 100; Yehi Kevod; Psalms 146–150; closing verses; Vayevarech David; Az Yashir; Yishtabach; and minyan response cues. Token glosses use the shared glossary. Long individual Korbanot/study readings remain follow-along material in the communal siddur; exact local Kaddish placement remains unconfirmed.
+- **Opening of weekday Shacharit:** working practical reader added and linked from the home page/service map on 12 December. Covers Modeh Ani; handwashing, Asher Yatzar and Elohai Neshamah; the standard short Morning Blessings and Torah blessings; opening intention/Ma Tovu; Hodu and its concluding verses; Psalm 67; Baruch She'amar; Psalm 100; Yehi Kevod; Psalms 146–150; closing verses; Vayevarech David; Az Yashir; Yishtabach; and minyan response cues. Token glosses use the shared glossary. Independent Hebrew, transliteration and English controls, saved display preferences, adjustable Hebrew and transliteration sizes, a higher-contrast option, section progress, end navigation and offline/reconnect refresh guidance are now available; no prayer text or sequence was changed. Long individual Korbanot/study readings remain follow-along material in the communal siddur; exact local Kaddish placement remains unconfirmed.
 
 - The GitHub repository contains the approved Rashi Tefillin guide, ordinary Sunday service map and first interlinear Shacharit section, linked from the HTML app.
 - The original Maariv MVP v1.0 HTML and Markdown source files are preserved in the archive unchanged.
@@ -53,7 +53,7 @@ Create a practical personal interlinear resource for confident participation in 
 
 ## Next implementation steps
 
-1. Browser-test the pages on desktop and mobile when a suitable browser is available; static source checks are possible, but live rendering has not yet been verified.
+1. Browser-test the new shared reader controls and status displays on desktop and mobile when a suitable browser is available; static source and link checks passed, but rendered interaction remains unverified.
 2. Compare the Tachanun and Ashrei/Uva Letzion readers with the exact local Siddur Tehillat Hashem printing when convenient; page numbers and local pacing remain unknown.
 3. Observe the actual local posture and pacing during another Sunday; follow the prayer leader where local practice is unconfirmed.
 4. Compare the Song of the Day and Hoshieinu reader with the exact local Siddur Tehillat Hashem printing when convenient; confirm the Kaddish/Kaveh handover in the room.
@@ -63,6 +63,12 @@ Create a practical personal interlinear resource for confident participation in 
 - **Sunday Song of the Day and Hoshieinu:** added `content/shacharit/song-of-day-sunday.html` and linked it from the home page. Covers Tefillah LeDavid (Psalm 86), Beit Yaakov and associated verses, Psalm 124, Sunday Psalm 24, Hoshieinu and the Kaddish/Kaveh handover. The ordinary Sunday sequence is working material, not formally approved.
 
 - **Kaveh, Ein Kelokeinu and Aleinu:** added `content/shacharit/kaveh-aleinu.html` and linked it from the home page. It follows the Chabad siddur witness through Kaveh, Ein Kelokeinu, Pitum HaKetoret, Tana Devei Eliyahu, Amar Rabbi Elazar, Kaddish DeRabbanan, Aleinu, Kaddish Yatom and closing verses. It is working material, not formally approved.
+
+## Physical-world follow-ups — deferred
+
+- Confirm the exact local Siddur Tehillat Hashem printing and compare working readers with it.
+- Observe local posture, pacing, customary Kaddish placement and the Song of the Day handover during services.
+- When convenient, ask a knowledgeable local reviewer to compare the working readers with the congregation's practice.
 
 ## Open questions
 
@@ -90,4 +96,4 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 
 - **Mobile access preparation (12 December 2026):** added manifest, icon, service-worker caching, and Android Chrome home-screen instructions on the landing page. The cache covers the shell and pages after first successful visit.
 - **Deployment status (12 December 2026):** the repository is public and the Pages site is live. A site-only Actions workflow exists, but its latest run failed during Pages configuration before upload/deploy. The live site serves `archive/maariv-v1.0/README.md`, which the Actions artifact excludes, confirming that the active output is from the repository branch. The Pages settings screen itself could not be read directly. The Actions workflow is manual-only until the Pages source is switched in Settings → Pages.
-- The live landing page, opening reader and archived README loaded in a desktop browser. The user confirms Android installation works online and offline and the narrow-screen layout looks good.
+- The live landing page, opening reader and archived README loaded in a desktop browser. The user confirms Android installation works online and offline and the narrow-screen layout looks good. New shared reader controls and status displays are statically checked but have not been browser- or device-tested.
