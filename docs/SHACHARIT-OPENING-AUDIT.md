@@ -30,6 +30,7 @@ Each prayer unit needs line-level Hebrew with niqqud, practical Sephardic transl
 - [Kvius — Upon Arising / Morning Blessings](https://kvius.com/siddur/chabad/1/), Chabad text witness.
 - [Kvius — Morning Prayer](https://kvius.com/siddur/chabad/3/), Chabad text witness for introductory passages.
 - [Chabad.org — Order of Prayers](https://www.chabad.org/library/article_cdo/aid/114925/jewish/Order-of-Prayers.htm), high-level purpose and order.
+- [Chabad.org — The Morning Service: Shacharis](https://www.chabad.org/library/article_cdo/aid/4153510/jewish/The-Morning-Service-Shacharis.htm), Chabad guidance on Ahavat Yisrael before prayer, Rabbi Yishmael, Kaddish DeRabbanan, and the service’s order.
 - [Chabad.org — What You Need to Know About the Times for Each Prayer](https://www.chabad.org/library/article_cdo/aid/7092405/jewish/What-You-Need-to-Know-About-the-Times-for-Each-Prayer.htm), timing context for the morning blessings, Korbanot, Pesukei Dezimra and Shema blessings.
 
 Kvius identifies its Hebrew witness as Wikisource (licence not stated) and its English layer as Sefaria Community Translation (CC0). Use the Chabad siddur as Hebrew reference; write fresh English and transliteration.
