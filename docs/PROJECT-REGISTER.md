@@ -33,7 +33,7 @@ Create a practical personal interlinear resource for confident participation in 
 
 ## Current audit status — 12 December 2026
 
-- Live GitHub Pages currently serves repository-root branch content, confirmed because an archived README excluded from the site-only Actions artifact is visible at the hosted URL. The Pages settings screen itself was not accessible; the site-only workflow is manual-only pending a settings change.
+- Live GitHub Pages currently serves repository-root branch content, confirmed because an archived README excluded from the site-only Actions artifact is visible at the hosted URL. The user confirms the **Build** source remains selected, so GitHub publishes from the branch; the separate site-only workflow is manual-only and does not control the live site.
 - The new automated local HTML link/asset workflow passed on the audit branch. It checks local `href` and `src` targets, not external URLs, rendered layout, prayer accuracy, or JavaScript behavior.
 - The Hodu transliteration in the opening reader was found to contain unrelated repeated text; that segment now directs the user to follow the printed siddur, and generated word rows are disabled there pending source recheck.
 - Readers now include skip links, keyboard focus visibility, main landmarks and in-reader navigation. An offline fallback page is available in the working branch; Android and narrow-screen device behavior remain untested.
@@ -90,4 +90,4 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 
 - **Mobile access preparation (12 December 2026):** added manifest, icon, service-worker caching, and Android Chrome home-screen instructions on the landing page. The cache covers the shell and pages after first successful visit.
 - **Deployment status (12 December 2026):** the repository is public and the Pages site is live. A site-only Actions workflow exists, but its latest run failed during Pages configuration before upload/deploy. The live site serves `archive/maariv-v1.0/README.md`, which the Actions artifact excludes, confirming that the active output is from the repository branch. The Pages settings screen itself could not be read directly. The Actions workflow is manual-only until the Pages source is switched in Settings → Pages.
-- The live landing page, opening reader and archived README loaded in a desktop browser. The user confirms Android installation works online and the narrow-screen layout looks good; offline behavior remains untested.
+- The live landing page, opening reader and archived README loaded in a desktop browser. The user confirms Android installation works online and offline and the narrow-screen layout looks good.
