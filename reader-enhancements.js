@@ -72,7 +72,7 @@
   transitStyle.textContent=".tr,.translit{font-size:var(--transliteration-size,1em)}";
   document.head.append(transitStyle);
 
-  const banner=document.createElement("div"); banner.className="reader-connectivity"; banner.hidden=true; banner.setAttribute("role","status");
+  const banner=document.createElement("div"); banner.className="reader-connectivity"; banner.hidden=true; message.setAttribute("role","status");
   const message=document.createElement("span"); const retry=document.createElement("button"); retry.type="button";
   banner.append(message,retry);
   const header=document.querySelector("header"); if(header)header.insertAdjacentElement("afterend",banner); else document.body.prepend(banner);
