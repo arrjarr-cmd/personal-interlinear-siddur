@@ -167,7 +167,7 @@
   "כי": "for / because",
   "הושיע": "be open",
   "משיחו": "anointed",
-  "יענהו": "eye",
+  "יענהו": "answer him",
   "משמי": "sky",
   "בגברות": "force",
   "ישע": "liberty",
