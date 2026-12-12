@@ -11,7 +11,7 @@ The working baseline is ordinary Sunday morning at a Chabad minyan. The current 
 3. The Chabad siddur's preparatory Morning Prayer passages.
 4. Korbanot and introductory study: daily-offering passages and associated Torah/Mishnah study. Preserve the siddur's order and distinguish personal study from congregational responses.
 5. Kaddish DeRabbanan, a minyan-dependent transition at the local prayer leader's placement.
-6. Hodu and weekday Pesukei Dezimra: Hodu; Baruch She'amar; weekday praise passages; Ashrei (Psalm 145); concluding psalms and verses; Vayevarech David; Az Yashir; Yishtabach. This leads directly to Half-Kaddish, Barchu and the existing Yotzer Or reader.
+6. Hodu and weekday Pesukei Dezimra: Hodu and its concluding verses; Psalm 67; Baruch She'amar; weekday praise passages; Ashrei (Psalm 145); concluding psalms and verses; Vayevarech David; Az Yashir; Yishtabach. This leads directly to Half-Kaddish, Barchu and the existing Yotzer Or reader.
 
 ## Practical scope
 
