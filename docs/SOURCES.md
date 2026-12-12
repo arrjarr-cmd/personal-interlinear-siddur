@@ -81,3 +81,11 @@ The local communal Siddur Tehillat Hashem remains the practical reference. Its e
 - [Chabad.org, The Conclusion of Shacharis](https://www.chabad.org/library/article_cdo/aid/4153543/jewish/The-Conclusion-of-Shacharis.htm) — Chabad-specific guidance that Hoshieinu follows Shir Shel Yom throughout the year; discusses Kaddish after Shir Shel Yom, Kaveh and Aleinu, and special additions after the daily psalm.
 - [Shulchan Aruch HaRav.com, Chapter 33: Ashrei-Aleinu](https://shulchanaruchharav.com/halacha/summary-of-laws/chapter-33-ashrei-aleinu) — secondary practical summary of the post-Uva Letzion order and Kaddish stages; used as a cross-check, not as a substitute for the Alter Rebbe’s siddur.
 - [Sefaria, Weekday Siddur Chabad](https://www.sefaria.org/Weekday_Siddur_Chabad) — table of contents confirms Song of the Day, Mourner’s Kaddish, Kaveh and Aleinu as distinct concluding sections.
+
+
+### Kaveh, Ein Kelokeinu and Aleinu working baseline (11 December 2026)
+
+- [Kvius, Nusach Ari (Chabad), Mourner’s Kaddish – Aleinu](https://kvius.com/siddur/chabad/11/) — pointed Hebrew witness for Kaddish Yatom, Kaveh, Ein Kelokeinu, Pitum HaKetoret, Tana Devei Eliyahu, Amar Rabbi Elazar, Kaddish DeRabbanan, Aleinu, and the closing verses. Kvius identifies its Hebrew text as Wikisource and its English translation as Sefaria Community Translation; treated as a corroborating siddur transcription, not an institutional ruling.
+- [Chabad.org, The Conclusion of Shacharis](https://www.chabad.org/library/article_cdo/aid/4153543/jewish/The-Conclusion-of-Shacharis.htm) — Chabad-specific explanation of Hoshieinu, the Kaddish stages, Aleinu wording and post-prayer practice.
+- [Chabad.org, What You Need to Know About Mourner’s Kaddish](https://www.chabad.org/library/article_cdo/aid/6282087/jewish/What-You-Need-to-Know-About-Mourners-Kaddish.htm) — Chabad listing of Kaddish stages in Shacharit and the role of a minyan.
+- [Chabad.org, The Recitation of Kaddish](https://www.chabad.org/library/article_cdo/aid/371098/jewish/The-Recitation-of-Kaddish.htm) — minyan requirement, standing, responses and practical recitation guidance.
