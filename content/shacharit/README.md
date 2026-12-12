@@ -11,6 +11,8 @@ The active baseline is ordinary Sunday Chabad weekday Shacharit.
 
 5. **Sunday Song of the Day and Hoshieinu** — working reader added 11 December 2026. Covers Tefillah LeDavid (Psalm 86), Beit Yaakov and its accompanying verses, Shir HaMa’alot (Psalm 124), the Sunday Song of the Day (Psalm 24), and Hoshieinu. The ordinary Sunday sequence is distinguished from days when Tachanun is omitted, when Tefillah LeDavid is omitted. Includes Hebrew, practical Sephardic-style transliteration, natural English and the Kaddish/Kaveh handover.
 
+6. **Kaveh, Ein Kelokeinu and Aleinu** — working reader added 11 December 2026. Includes Kaveh, Ein Kelokeinu, Pitum HaKetoret, Tana Devei Eliyahu, Amar Rabbi Elazar, the Kaddish DeRabbanan stage, Aleinu, Kaddish Yatom and the closing verses Al Tira/Ach Tzadikim. Kaddish text is signposted for use from the communal siddur; communal cues and minyan requirements are explained.
+
 ## Editorial conventions
 
 Transfer Chabad source text faithfully, including full niqqud and Chabad word order. Use practical Sephardic transliteration without changing the Hebrew nusach. Provide English glosses and natural translations. Distinguish individual recitation, congregational responses, prayer-leader material and minyan-dependent passages.
