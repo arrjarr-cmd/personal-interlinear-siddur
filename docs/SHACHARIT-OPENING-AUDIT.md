@@ -65,3 +65,12 @@ The opening reader now has independently labelled Hebrew, transliteration and En
 The later Hodu passage, Vayevarech David and Az Yashir were found to expose unreliable line transliteration and generated pairings. Their transliteration display now explains that it is withheld pending a Chabad siddur review, and generated word rows are disabled for those units. The pointed Hebrew and natural English remain available. This is a temporary accuracy safeguard, not a text correction or approval.
 
 Shared reader enhancements now remember display-layer, Hebrew-size, transliteration-size and contrast choices on the device; add a higher-contrast switch, section progress, end-of-reader navigation, and an offline/reconnect message with a reload action. Browser/device rendering and Android behavior of these new additions have not been tested.
+
+
+## Live reader and glossary recheck — 12 December 2026
+
+The deployed opening reader was rechecked after the shared helper fix and asset-version update. In a desktop browser at a 360 CSS-pixel viewport, Hebrew, transliteration and English could each be hidden and restored independently across the page; keyboard input adjusted Hebrew size and exposed the current value accessibly. Progress, reader navigation, pronunciation-key link and online/offline status loaded without a console error or horizontal overflow.
+
+A targeted glossary pass corrected clear English mismatches in common and biblical forms. It does not certify every contextual gloss. The current app tree, source decisions, publication evidence and remaining uncertainties are summarized in [the repository audit](REPOSITORY-AUDIT.md). Android behavior is user-confirmed but was not retested here.
+
+The following physical-world checks remain open: identify and compare with the exact local Siddur Tehillat Hashem printing, observe local pacing/posture/Kaddish placement, and seek local review where needed. The known transliteration/alignment gaps remain intentionally withheld pending source-based text review.
