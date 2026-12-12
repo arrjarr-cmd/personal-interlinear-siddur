@@ -117,3 +117,10 @@ The local communal Siddur Tehillat Hashem remains the practical reference. Its e
 - Open Scriptures, MorphHB, WLC word-form list: https://github.com/openscriptures/morphhb/blob/master/WlcWordList/Words.csv — used to cross-check Hebrew lexical forms and inflected variants.
 - Open Scriptures, Hebrew Strong lexicon: https://github.com/openscriptures/HebrewLexicon/blob/master/HebrewStrong.xml — used as a secondary lexical reference for biblical forms. The displayed glosses have been shortened and contextualized for a learner-facing prayer reader; Strong root glosses are not presented as complete grammatical analyses.
 - Existing Chabad text, the project's line translations, and the Shema gloss work remain the primary contextual guides. Aramaic and Mishnaic forms, liturgical formulae and incense ingredients have been given explicit contextual glosses where biblical lexicons do not provide a suitable result.
+
+
+## Opening Shacharit and morning blessing glosses (12 December 2026)
+
+- [Chabad.org, Jewish Morning Prayers — To Be Said Upon Awakening](https://www.chabad.org/library/article_cdo/aid/283764/jewish/Jewish-Morning-Prayers.htm) — primary Chabad wording and natural translation for Modeh Ani, Al Netilat Yadayim, Asher Yatzar and the morning preparation prayers.
+- [Chabad.org, Shulchan Aruch: Chapter 6 — Asher Yatzar and Elokai Neshamah](https://www.chabad.org/library/article_cdo/aid/3268368/jewish/Shulchan-Aruch-Chapter-6-Laws-Relating-to-Blessings-Asher-Yatzar-Elokai-Neshamah-their-Meanings.htm) — practice and meaning context for those blessings.
+- The shared word glosses are concise learner aids contextualized against the Hebrew prayer lines and their natural translations; the natural line translation remains the full-sense reading.
