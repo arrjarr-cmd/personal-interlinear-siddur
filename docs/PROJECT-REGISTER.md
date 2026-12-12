@@ -16,7 +16,9 @@ Create a practical personal interlinear resource for confident participation in 
 | First interlinear Shacharit section | Approved | Yotzer Or, Ahavat Olam, all three paragraphs of Shema, and Emet Veyatziv. Approved 2026-11-27. |
 | Weekday Shacharit Amidah | Working reader complete | Ordinary weekday prayer-text pass and phrase-level reader committed; not formally approved or locally edition-checked. |
 | Sunday Chabad Tachanun | Working reader committed | Ordinary Sunday sequence, practical posture and communal cues; awaiting user review and local edition comparison. |
-| Ashrei and Uva Letzion | Working reader committed | Ashrei, Lamnatzeach, Uva Letzion/Kedushah de-Sidra, special-day notes and Kaddish Shalem handover; awaiting user review and local edition comparison. |\n| Sunday Song of the Day and Hoshieinu | Working reader committed | Tefillah LeDavid, Beit Yaakov, Psalm 124, Sunday Psalm 24, Hoshieinu and Kaddish/Kaveh handover; awaiting user review and local edition comparison. |
+| Ashrei and Uva Letzion | Working reader committed | Ashrei, Lamnatzeach, Uva Letzion/Kedushah de-Sidra, special-day notes and Kaddish Shalem handover; awaiting user review and local edition comparison. |
+| Sunday Song of the Day and Hoshieinu | Working reader committed | Tefillah LeDavid, Beit Yaakov, Psalm 124, Sunday Psalm 24, Hoshieinu and Kaddish/Kaveh handover; awaiting user review and local edition comparison. |
+| Kaveh, Ein Kelokeinu and Aleinu | Working reader committed | Kaveh, Ein Kelokeinu, Pitum HaKetoret, study passages, Kaddish stages, Aleinu and closing verses; awaiting user review and local edition comparison. |
 
 ## Local practice and edition
 
