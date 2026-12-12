@@ -1531,7 +1531,7 @@
   "והמליכו": "and proclaimed as King",
   "גאלנו": "our Redeemer",
   "שמו": "is His Name",
-  "גאל": "who redeemed"
+  "גאל": "who redeemed",
   // Reviewed corrections and high-frequency words from the opening reader.
   "מודה": "I give thanks",
   "לפניך": "before You",
