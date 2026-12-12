@@ -1,8 +1,8 @@
 name: Deploy static siddur to GitHub Pages
 
+# Optional site-only deployment. First select GitHub Actions in Settings → Pages.
+# The live site currently serves repository-root content from the branch source.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
