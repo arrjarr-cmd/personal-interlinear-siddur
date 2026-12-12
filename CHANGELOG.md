@@ -1,3 +1,11 @@
+## 2026-12-12 — Reader controls and cache refresh
+
+- Added independent Hebrew, transliteration and English visibility controls to the opening Shacharit reader, with an adjustable Hebrew size slider.
+- Added saved reading settings, adjustable transliteration size, a higher-contrast option, keyboard guidance, section progress, bottom navigation and online/offline status to the shared reader helper.
+- Preserved all prayer text, transliteration, glosses and sequence during the UI work.
+- A desktop live-page check found a runtime failure in the helper after the main controls loaded. Renamed the status-message variable, versioned the helper URLs in the seven Shacharit readers and advanced the service-worker cache to v3 to prompt refreshed assets.
+- The repository link-validation workflow passed in [run #79](https://github.com/arrjarr-cmd/personal-interlinear-siddur/actions/runs/49035701960). Live recheck of progress, bottom navigation, connectivity status and narrow-screen layout is pending.
+
 ## 2026-12-12 — Post-deployment browser check
 
 - Checked the deployed opening reader in a desktop browser and found a script initialization error that prevented section progress and offline/reconnect status from appearing.
