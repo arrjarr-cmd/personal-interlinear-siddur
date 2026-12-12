@@ -107,5 +107,6 @@ The local communal Siddur Tehillat Hashem remains the practical reference. Its e
 - [Chabad.org, The Conclusion of Shacharis](https://www.chabad.org/library/article_cdo/aid/4153543/jewish/The-Conclusion-of-Shacharis.htm) — personal-age Psalm before monthly Tehillim; conditional Mishnah study for mourners and those observing yahrzeit.
 - [Chabad.org, Saying Psalms According to Your Age](https://www.chabad.org/library/article_cdo/aid/4779124/jewish/Why-Do-You-Recite-Psalm-119-Every-Day.htm) — age Psalm custom, children’s Psalms and the Rebbe’s Psalm.
 - [Chabad.org, What Is Chitas?](https://www.chabad.org/library/article_cdo/aid/6031317/jewish/What-Is-Chitas-The-Daily-Study-Program.htm) — contemporary explanation of Chumash, Tehillim and Tanya and their practical timing.
+- [Chabad.org, 14 Facts About the Book of Psalms](https://www.chabad.org/library/article_cdo/aid/5567539/jewish/14-Facts-About-the-Book-of-Psalms.htm) — monthly and weekly divisions, and the Shabbat Mevarchim full-Tehillim custom.
 - [Chabad Torah, Daily Tehillim](https://chabadtorah.com/daily-tehillim) — convenient table for the 30 monthly portions, cross-checked against the established Chabad cycle.
 - The weekly seven-part division is noted as an alternate division but is not the navigation method used by this guide. The project follows the Chabad monthly cycle.
