@@ -24,9 +24,9 @@ _Date: 11 December 2026_
 ## Current audit update — 12 December 2026
 
 - The live landing page and `content/shacharit/opening.html` were opened successfully in a desktop browser.
-- The live opening reader's Hodu transliteration contains thousands of characters copied from unrelated preceding prayers, and the generated word rows consequently do not match the Hebrew. The affected line has been replaced in the working branch by an explicit follow-along note, and generated word glosses are disabled for that segment.
+- The live opening reader's Hodu transliteration contains thousands of characters copied from unrelated preceding prayers, and its generated word rows consequently do not match the Hebrew. The working branch replaces the corrupted line with a printed-siddur follow-along note and disables generated word glosses for that segment.
 - The shared word renderer now withholds word rows when the Hebrew and pronunciation layers cannot be aligned confidently; it explains why the rows are absent.
-- The repository is public and the Pages site is live. The latest site-only Actions workflow run failed at Pages configuration before upload/deployment; the active Pages source could not be read directly.
+- The repository is public and the Pages site is live. The latest site-only Actions workflow run failed at Pages configuration before upload/deployment. The live site serves an archived repository file that the workflow artifact excludes, confirming branch-based publishing; the workflow is now manual-only until the source is switched in Settings → Pages.
 - No narrow mobile viewport or Android handset was available, so responsive behavior, installation prompts and offline use on device remain untested.
 - The exact local Siddur Tehillat Hashem printing remains unconfirmed.
 
