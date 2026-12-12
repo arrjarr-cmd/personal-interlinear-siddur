@@ -1,3 +1,8 @@
+## 2026-12-12 — User device review
+
+- The user confirmed that the installed app works well online on their Android device and that the narrow-screen appearance is satisfactory.
+- Offline behavior has not yet been checked; comparison with the exact local Siddur Tehillat Hashem printing also remains open.
+
 ## 2026-12-12 — Repository audit and usability fixes
 
 - Audited the public repository, current working branch, recent history, application files, project records, published site output and available deployment logs before implementation.
