@@ -1905,7 +1905,7 @@
     if(marks.includes("ּ")&&"בגדכפצת".includes(x))c={"ב":"b","ג":"g","ד":"d","כ":"k","פ":"p","ת":"t"}[x]||c;
     if(x==="ש")c=marks.includes("ׂ")?"s":"sh";
     let v="";for(const z of [...marks])if(V[z]!==undefined)v=V[z];
-    if(x==="ו"&&marks.includes("ּ")){c="";v="u";}
+    if(x==="ו"&&marks.includes("ּ")&&![...marks].some(mark=>V[mark]!==undefined)){c="";v="u";}
     if(x==="י"&&marks.includes("ִ")){c="";v="i";}
     o.push(c+v);i=j-1;
    }else if(V[x]!==undefined)o.push(V[x]);
