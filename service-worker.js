@@ -1,10 +1,22 @@
-const CACHE_NAME = "personal-siddur-v3";
+const CACHE_NAME = "personal-siddur-v4";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./offline.html",
   "./manifest.webmanifest",
-  "./icons/siddur-mark.svg"
+  "./icons/siddur-mark.svg",
+  "./content/shacharit/learning-sunday-shacharit.html",
+  "./content/shacharit/opening.html",
+  "./content/shacharit/interlinear.html",
+  "./content/shacharit/amidah.html",
+  "./content/shacharit/tachanun-sunday.html",
+  "./content/shacharit/ashrei-uva-letzion.html",
+  "./content/shacharit/song-of-day-sunday.html",
+  "./content/shacharit/kaveh-aleinu.html",
+  "./content/shacharit/word-glosses.js",
+  "./content/shacharit/word-glosses.js?v=20261212d",
+  "./reader-enhancements.js",
+  "./reader-enhancements.js?v=20261212d"
 ];
 
 self.addEventListener("install", event => {

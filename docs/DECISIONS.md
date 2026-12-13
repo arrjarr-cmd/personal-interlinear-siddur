@@ -33,3 +33,15 @@
 - Ask for a decision only when a material choice depends on an unconfirmed personal or local minhag, the intended printed siddur cannot be established from evidence, or competing source witnesses create a consequential ambiguity. Otherwise make the best evidence-based choice, label any remaining uncertainty, and continue.
 - Keep three layers distinct: the Hebrew source text, phrase-level pronunciation aid, and word-level gloss. Generated word rows must be derived from phrase transliteration only after alignment checks; uncertain alignment is withheld rather than guessed.
 - A direct commit is a working implementation milestone, not automatic approval. Preserve the distinction between usable working material and content formally reviewed against the user's local siddur.
+
+
+## Solo Shacharit integrated reader — 13 December 2026
+
+- Add a separate “Learning Sunday Shacharit” reading page; do not replace or rewrite the individual source readers.
+- Use the ordinary Sunday Chabad weekday sequence as the baseline. A solo reader omits minyan-dependent Kaddish stages, Barchu and its response, the public Amidah repetition and its responsive Kedushah/Modim DeRabbanan additions.
+- Retain personal Tachanun passages. Keep the El Erech Apayim preamble, but omit the Thirteen Attributes of Mercy and their response when praying alone, following the recorded Chabad custom even where other authorities permit reciting them with Torah cantillation. Retain Vidui, Psalm 25 and the short daily concluding supplications.
+- Retain Uva Letzion/Kedushah de-Sidra; do not confuse it with the responsive Kedushah of the Amidah repetition.
+- When discussing Nefilat Apayim at home, do not assume face-covering over the arm in the absence of a Torah ark. State the Chabad guidance and its same-time-as-the-congregation nuance rather than imposing a posture.
+- The integrated page reuses the actual text and generated word glosses from the existing same-origin readers. Its six display layers are phrase Hebrew/transliteration/English and word Hebrew/transliteration/English; each has global and independent section-level control. Accordion headings are always visible and all sections start collapsed.
+- Preserve the distinction between Sunday and all-weekday use: Sunday Psalm 24 is explicitly a Sunday example; other weekdays substitute their Song of the Day. Tefillah LeDavid and Lamnatzeach are retained for Tachanun days and omitted on Tachanun-omission days.
+- Do not imply full Korbanot coverage: until the Tamid, Eizehu Mekoman and Rabbi Yishmael passages have been separately sourced and transcribed, the page must identify these as an outstanding printed-siddur follow-along.
