@@ -259,16 +259,16 @@ function notesFor(group){
   if(group.source==="amidah" && group.key==="silent-amidah")
     return "Say the nineteen blessings silently while standing. There is no repetition when praying alone, so the responsive Kedushah and Modim DeRabbanan are omitted.";
   if(group.source==="tachanun" && /Vidui/i.test(t))
-    return "This is the ordinary Sunday Tachanun form. Monday/Thursday additions and special-day omissions are not included in this reader.";
+    return "Stand for Vidui and the preamble that follows. During each Ashamnu item, gently tap your chest with a closed fist; do not strike hard. This is the ordinary Sunday form; Monday/Thursday additions and special-day omissions are not included here.";
   if(group.source==="tachanun" && /El Erech Apayim/i.test(t))
-    return "Keep this personal preamble. The Thirteen Attributes and their response, which normally follow it in a minyan, are omitted when praying alone in accordance with Chabad custom; do not recite them privately, even with Torah cantillation.";
+    return "Remain standing for this personal preamble. The Thirteen Attributes and their response, which normally follow it in a minyan, are omitted when praying alone in accordance with Chabad custom; do not recite them privately, even with Torah cantillation.";
   if(group.source==="tachanun" && /Concluding supplications/i.test(t))
-    return "After these personal supplications, continue directly to Ashrei; the intervening Half-Kaddish is omitted when praying alone.";
+    return "These are personal supplications. Rise after completing them and continue directly to Ashrei; the intervening Half-Kaddish is omitted when praying alone.";
   if(group.source==="ashrei" && /Uva Letzion/i.test(t))
-    return "Kedushah de-Sidra is a distinct part of Uva Letzion, not the responsive Kedushah of the Amidah repetition. Its verses and Aramaic renderings remain in this solo reader.";
+    return "Kedushah de-Sidra is a distinct part of Uva Letzion, not the responsive Kedushah of the Amidah repetition. Its verses and Aramaic renderings remain in this solo reader and may be recited without a minyan.";
   if(group.source==="NOMATCH" && /never/i.test(t)) return "";
   if(group.source==="tachanun" && /Nefilat Apayim/i.test(t))
-    return "Keep Psalm 25 and its supplication. In a place without a Torah ark, Chabad guidance says many recite the text without covering the face; a person praying alone at home at the same time as the congregation may follow the customary nefilat apayim practice.";
+    return "Sit for Psalm 25. In Shacharit, Chabad practice rests the head on the right forearm (the left arm bears the Tefillin). At home without a Torah ark, do not assume the face-covering posture; Chabad guidance notes that someone praying alone at home at the same time as the congregation may follow the usual nefilat apayim practice.";
   if(group.source==="ashrei" && /Lamnatzeach/i.test(t))
     return "Psalm 20 is said on days when Tachanun is said; omit it on days when Tachanun is omitted.";
   if(group.source==="song" && /Song of the Day|Psalm 24/i.test(t))
