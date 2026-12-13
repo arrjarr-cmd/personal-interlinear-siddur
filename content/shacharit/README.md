@@ -62,3 +62,8 @@ The opening reader now has contextual glosses for common morning blessing and pr
 - The displayed Song of the Day is Sunday Psalm 24. Replace it with the appropriate weekday psalm on other days. Tefillah LeDavid (Psalm 86) and Lamnatzeach (Psalm 20) are for days when Tachanun is said. Monday/Thursday Tachanun additions and special-day changes are not fully included.
 - **Known omission:** the existing Opening reader does not reproduce the longer individual Korbanot/study sequence (including the Tamid, Eizehu Mekoman and Rabbi Yishmael readings). The integrated reader states this plainly and directs the user to the printed Chabad siddur; no substitute text has been fabricated.
 - Status: useful working composite, not formally approved against the exact local Siddur Tehillat Hashem printing. The page loads and clones the existing same-origin prayer readers into one visible reading surface, so their text and generated word glosses are reused rather than retyped. The service worker precaches the composite and its source readers for offline use.
+
+
+### Reliability fix — integrated solo reader (13 December 2026)
+
+The integrated reader now retrieves each same-origin source page with `fetch()` and parses it with `DOMParser`; it no longer harvests content through hidden iframes. Shema and Amidah are explicitly rebuilt from the source readers' embedded prayer data, then the shared word-gloss renderer is loaded to populate individual word rows. This also allows the service worker's precached source pages to be used offline. Per-source fetch or parse errors are now reported individually while other successfully loaded sections remain available.
