@@ -168,7 +168,7 @@ function parseEmbeddedData(entry){
   const end=entry.html.indexOf(";\nconst root",equals);
   if(equals<0 || end<0) throw new Error("Could not isolate prayer data in "+entry.source.file);
   const literal=entry.html.slice(equals+1,end).trim();
-  const jsonCompatible=literal.replace(/([{,]\\s*)([A-Za-z_$][\\w$]*)(\\s*:)/g,'$1"$2"$3');
+  const jsonCompatible=literal.replace(/([{,]\s*)([A-Za-z_$][\w$]*)(\s*:)/g,'$1"$2"$3');
   return JSON.parse(jsonCompatible);
 }
 function phraseNode(doc,tag,className,text){
