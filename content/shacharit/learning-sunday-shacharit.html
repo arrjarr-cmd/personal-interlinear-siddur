@@ -253,7 +253,7 @@ function addContextNote(panel,content){
 function notesFor(group){
   const t=group.title;
   if(group.source==="opening" && /Preparatory prayer and Korbanot/i.test(t))
-    return "The longer daily-offering and study passages are not yet transcribed in this project. Use the printed Chabad siddur for the Tamid, Eizehu Mekoman and Rabbi Yishmael readings.";
+    return "The longer daily-offering and study passages are not yet transcribed in this project. Use the printed Chabad siddur for the Tamid, Eizehu Mekoman and Rabbi Yishmael readings. The Kaddish DeRabbanan after the study passages is omitted when praying alone; continue directly to Hodu.";
   if(group.source==="opening" && /Closing Pesukei Dezimra/i.test(t))
     return "After Yishtabach, continue directly to Yotzer Or. The minyan's Kaddish and Barchu stage is omitted when praying alone.";
   if(group.source==="amidah" && group.key==="silent-amidah")
@@ -265,7 +265,7 @@ function notesFor(group){
   if(group.source==="tachanun" && /Concluding supplications/i.test(t))
     return "These are personal supplications. Rise after completing them and continue directly to Ashrei; the intervening Half-Kaddish is omitted when praying alone.";
   if(group.source==="ashrei" && /Uva Letzion/i.test(t))
-    return "Kedushah de-Sidra is a distinct part of Uva Letzion, not the responsive Kedushah of the Amidah repetition. Its verses and Aramaic renderings remain in this solo reader and may be recited without a minyan.";
+    return "Kedushah de-Sidra is a distinct part of Uva Letzion, not the responsive Kedushah of the Amidah repetition. Its verses and Aramaic renderings remain in this solo reader and may be recited without a minyan. Omit the Kaddish Shalem that follows it in the communal service and continue to the daily prayers.";
   if(group.source==="NOMATCH" && /never/i.test(t)) return "";
   if(group.source==="tachanun" && /Nefilat Apayim/i.test(t))
     return "Sit for Psalm 25. In Shacharit, Chabad practice rests the head on the right forearm (the left arm bears the Tefillin). At home without a Torah ark, do not assume the face-covering posture; Chabad guidance notes that someone praying alone at home at the same time as the congregation may follow the usual nefilat apayim practice.";
@@ -275,6 +275,10 @@ function notesFor(group){
     return "Sunday uses Psalm 24. Substitute the Song of the Day for the actual weekday; this page does not automatically change the psalm.";
   if(group.source==="song" && /Tefillah LeDavid/i.test(t))
     return "Tefillah LeDavid (Psalm 86) belongs here on days when Tachanun is said; omit it when Tachanun is omitted.";
+  if(group.source==="conclusion" && /Amar Rabbi Elazar/i.test(t))
+    return "The Kaddish DeRabbanan normally follows these study passages in the communal sequence. Omit it when praying alone and continue directly to Aleinu.";
+  if(group.source==="conclusion" && /Aleinu/i.test(t))
+    return "After Aleinu, omit the Kaddish Yatom said in the communal service and continue directly to the closing verses, Al Tira and Ach Tzadikim.";
   if(group.source==="conclusion" && /Kaveh/i.test(t))
     return "After Hoshieinu, proceed directly to Kaveh. The Kaddish Yatom usually placed here is omitted when praying alone.";
   return "";
