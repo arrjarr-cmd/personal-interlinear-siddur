@@ -1,6 +1,6 @@
 # Project Register
 
-_Last updated: 2026-12-12_
+_Last updated: 2026-12-13_
 
 ## Purpose
 
@@ -31,13 +31,21 @@ Create a practical personal interlinear resource for confident participation in 
 - Sunday Tachanun: the approved service map records head resting on the right arm; Chabad.org independently confirms this as Shacharit practice.
 - Further local service customs: continue observing over additional Sundays; record only when confirmed.
 
-## Current audit status — 12 December 2026
+## Current audit status — 13 December 2026
+
+- The active branch is `main`; the 13 December transliteration, glossary, alignment and documentation improvements were committed directly to it. The GitHub commit history is the authoritative record of the current head; no local working-tree cleanliness claim is made.
+- The Opening to Shacharit reader now has 44 phrase-level transliteration blocks, 44/44 static word-alignment passes, 1,956 generated word cells across 44 segments, and gloss coverage for all 1,003 distinct unpointed Hebrew forms scanned. No segment disables word glosses, no placeholder transliterations remain, and no “gloss not yet added” fallback remains in the opening text.
+- The transliteration convention is now consistently `kh` for ח and fricative כ; the shared alignment helper recognises prefixed forms of the Divine Name. Contextual glossary corrections and the missing vocabulary for Psalms 148–149 are recorded in the shared glossary.
+- Vayevarech David and Az Yashir now receive phrase-level and word-level transliteration/glosses. The Chabad siddur witness confirms their inclusion before Yishtabach; exact local siddur printing and local minyan details remain unconfirmed.
+- The Opening to Shacharit remains a **working reader**, not formally approved. The 13 December checks were static source/alignment checks; a rendered browser/device test and a full comparison against the exact communal Tehillat Hashem edition remain future verification tasks.
+
+## Previous audit snapshot — 12 December 2026 (historical notes)
 
 - The default branch is `main`; the audited pre-change head was `61d2295b6d1bd6fe6ce9e3a2e15b8a271c19cf13`. Current audit work is on `codex/audit-gloss-practical-improvements`. GitHub’s repository view does not expose an uncommitted local working tree, so no local cleanliness claim is made.
 - The Pages site has previously served repository-root branch content. Prior deployment evidence is recorded in [run #5](https://github.com/arrjarr-cmd/personal-interlinear-siddur/actions/runs/49034521251); the audit branch link workflow passed in [run #101](https://github.com/arrjarr-cmd/personal-interlinear-siddur/actions/runs/49037439129), and the merged main commit passed in [run #103](https://github.com/arrjarr-cmd/personal-interlinear-siddur/actions/runs/49038085836), followed by a successful link check after the final live-status note in [run #116](https://github.com/arrjarr-cmd/personal-interlinear-siddur/actions/runs/49038981285). The first post-merge live Ashrei check showed a pre-audit gloss; a later cache-busted check displayed the correction, confirming Pages caught up with `main`. The last user-confirmed setting is **Build**/branch. Current Pages settings could not be independently read; the site-only Actions workflow remains manual-only.
 - The main tree had 43 tracked files (15 HTML, 19 Markdown) before this audit. The audit adds one Markdown report. Automated link validation does not check prayer accuracy, all external URLs or device rendering.
 - The opening reader’s three display layers, Hebrew size control, progress, navigation, pronunciation link and status features were checked in a desktop browser at 360 CSS pixels; no horizontal overflow or console error was observed. Android operation is user-confirmed; this audit did not repeat that device test.
-- A focused glossary pass corrected plainly unrelated or grammatically mismatched English entries. Remaining glossary nuance is an open review task; this did not constitute a full lexical audit. Four opening prayer units continue to withhold transliteration and generated rows pending Chabad-source comparison.
+- At this earlier snapshot, four opening prayer units still withheld transliteration and generated rows. This was superseded by the 13 December follow-up: all 44 segments now have phrase transliteration and generated word rows, with no withheld units or unresolved gloss lookups. Gloss nuance remains an ongoing learning-aid review task.
 - No prayer text or sequence was changed and this audit does not newly approve working material.
 
 ## Active work
@@ -91,6 +99,7 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 - Each of the three word-level layers follows its independent Hebrew, transliteration or English visibility control.
 - Static source validation covers 212 lines and 3,587 word cells across the six readers after the opening; the opening reader separately has 1,675 aligned word cells across 43 Hebrew segments and no generic fallback labels. The user confirms mobile and offline use works on their device.
 - Glosses are contextual learning aids, not full grammatical or lexicographical analysis. Mishnaic, Aramaic and technical incense terms have explicit contextual entries.
+- **Follow-up (13 December):** the Opening to Shacharit expanded from 1,675 cells across 43 segments to 1,956 cells across 44 segments; all distinct word forms have a gloss, all alignments pass the stricter per-word guard, and no segment is excluded. See `docs/SHACHARIT-OPENING-AUDIT.md` for the detailed audit and remaining caveats.
 
 
 ## Android access
