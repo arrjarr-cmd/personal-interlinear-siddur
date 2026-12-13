@@ -139,78 +139,103 @@ const LAYERS=[
   {key:"word-transliteration",label:"Word transliteration",group:"Word-level"},
   {key:"word-english",label:"Word English",group:"Word-level"}
 ];
-const loader=document.getElementById("source-loader");
 const target=document.getElementById("prayer-sections");
 const status=document.getElementById("load-status");
 const records=[];
 const globalDesired=Object.fromEntries(LAYERS.map(layer=>[layer.key,true]));
 let sectionCounter=0;
 
-function loadSource(source){
-  return new Promise(function(resolve,reject){
-    const frame=document.createElement("iframe");
-    frame.title="Local source text: "+source.file;
-    frame.tabIndex=-1;
-    frame.setAttribute("aria-hidden","true");
-    frame.onload=function(){
-      try{
-        const doc=frame.contentDocument;
-        if(!doc || !doc.querySelector("main")) throw new Error("Source page has no main content");
-        resolve({source:source,frame:frame,doc:doc});
-      }catch(error){reject(error);}
-    };
-    frame.onerror=function(){reject(new Error("Could not load "+source.file));};
-    loader.appendChild(frame);
-    frame.src=source.file;
-  });
+async function loadSource(source){
+  const response=await fetch(source.file,{credentials:"same-origin",cache:"no-cache"});
+  if(!response.ok) throw new Error(source.file+" returned HTTP "+response.status);
+  const html=await response.text();
+  const doc=new DOMParser().parseFromString(html,"text/html");
+  const main=doc.querySelector("main");
+  if(!main) throw new Error(source.file+" has no main content");
+  return {source:source,doc:doc,main:main,html:html};
 }
 function textOf(node){return (node && node.textContent ? node.textContent : "").replace(/\s+/g," ").trim();}
-function cloneRange(doc,main,startNode,endNode){
-  const range=doc.createRange();
-  if(startNode) range.setStartBefore(startNode); else range.setStart(main,0);
-  if(endNode) range.setEndBefore(endNode); else range.setEnd(main,main.childNodes.length);
-  return range.cloneContents();
-}
 function cloneAfterHeading(doc,main,heading,nextHeading){
   const range=doc.createRange();
   range.setStartAfter(heading);
   if(nextHeading) range.setEndBefore(nextHeading); else range.setEnd(main,main.childNodes.length);
   return range.cloneContents();
 }
-function groupsFromSource(entry){
-  const doc=entry.doc;
-  const main=doc.querySelector("main");
+function parseEmbeddedData(entry){
+  const marker=entry.html.indexOf("const DATA");
+  if(marker<0) throw new Error(entry.source.file+" has no embedded prayer data");
+  const equals=entry.html.indexOf("=",marker);
+  const end=entry.html.indexOf(";\nconst root",equals);
+  if(equals<0 || end<0) throw new Error("Could not isolate prayer data in "+entry.source.file);
+  return JSON.parse(entry.html.slice(equals+1,end).trim());
+}
+function phraseNode(doc,tag,className,text){
+  const node=doc.createElement(tag);
+  if(className) node.className=className;
+  node.textContent=text||"";
+  return node;
+}
+function buildShemaGroups(entry){
+  const data=parseEmbeddedData(entry);
+  return data.sections.map(function(section,index){
+    const fragment=entry.doc.createDocumentFragment();
+    section.segments.forEach(function(item){
+      const card=entry.doc.createElement("article");
+      card.className="segment";
+      card.appendChild(phraseNode(entry.doc,"h3","",item.heading));
+      const he=phraseNode(entry.doc,"div","hebrew",item.hebrew);
+      he.lang="he";he.dir="rtl";
+      const tr=phraseNode(entry.doc,"div","translit",item.transliteration);
+      const en=phraseNode(entry.doc,"div","en translation",item.translation);
+      card.append(he,tr,en);
+      fragment.appendChild(card);
+    });
+    return {title:section.title,fragment:fragment,source:"shema",key:"shema-"+index};
+  });
+}
+function buildAmidahGroups(entry){
   const groups=[];
-  if(entry.source.id==="amidah"){
-    const opening=[...main.querySelectorAll("h3")].find(h=>textOf(h).toLowerCase().includes("opening verse before the amidah"));
-    const after=[...main.querySelectorAll("h2")].find(h=>textOf(h).toLowerCase()==="after the amidah");
-    if(opening && after) groups.push({title:"The silent weekday Amidah",fragment:cloneRange(doc,main,opening,after),source:"amidah",key:"silent-amidah"});
-    if(after){
-      const following=[...main.querySelectorAll("h2")].find(h=>h!==after && (after.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING));
-      groups.push({title:"Personal prayers after the Amidah",fragment:null,source:"amidah",key:"after-amidah",heading:after});
-      const r=doc.createRange();
-      r.setStartAfter(after);
-      if(following) r.setEndBefore(following); else r.setEnd(main,main.childNodes.length);
-      groups[groups.length-1].fragment=r.cloneContents();
-    }
-    return groups;
+  const first=entry.main.querySelector(".segment");
+  if(first){
+    const fragment=entry.doc.createDocumentFragment();
+    fragment.appendChild(first.cloneNode(true));
+    const data=parseEmbeddedData(entry);
+    data.forEach(function(blessing){
+      fragment.appendChild(phraseNode(entry.doc,"h3","blessing-heading",blessing.n+". "+blessing.title+" — "+blessing.meaning));
+      blessing.items.forEach(function(item,index){
+        const unit=entry.doc.createElement("article");
+        unit.className="unit";
+        unit.append(phraseNode(entry.doc,"div","he",item[0]),phraseNode(entry.doc,"div","tr",item[1]),phraseNode(entry.doc,"div","en",item[2]));
+        fragment.appendChild(unit);
+      });
+    });
+    groups.push({title:"The silent weekday Amidah",fragment:fragment,source:"amidah",key:"silent-amidah"});
   }
-  const headings=[...main.querySelectorAll("h2")];
+  const after=[...entry.main.querySelectorAll("h2")].find(h=>textOf(h).toLowerCase()==="after the amidah");
+  if(after){
+    const following=[...entry.main.querySelectorAll("h2")].find(h=>h!==after && (after.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING));
+    groups.push({title:"Personal prayers after the Amidah",fragment:cloneAfterHeading(entry.doc,entry.main,after,following),source:"amidah",key:"after-amidah"});
+  }
+  return groups;
+}
+function groupsFromSource(entry){
+  if(entry.source.id==="shema") return buildShemaGroups(entry);
+  if(entry.source.id==="amidah") return buildAmidahGroups(entry);
+  const groups=[];
+  const headings=[...entry.main.querySelectorAll("h2")];
   for(let i=0;i<headings.length;i++){
     const heading=headings[i];
     const title=textOf(heading);
     if(entry.source.id==="tachanun" && /Yud-Gimmel Middot|Transition|Sunday versus|Omissions and special|Textual and practical|Sources consulted/i.test(title)) continue;
     if(entry.source.id==="ashrei" && /Kaddish Shalem|Practical questions|Sources and textual/i.test(title)) continue;
-    const next=headings[i+1]||null;
-    groups.push({title:title,fragment:cloneAfterHeading(doc,main,heading,next),source:entry.source.id,key:entry.source.id+"-"+i});
+    groups.push({title:title,fragment:cloneAfterHeading(entry.doc,entry.main,heading,headings[i+1]||null),source:entry.source.id,key:entry.source.id+"-"+i});
   }
   return groups;
 }
 function removeSourceChrome(fragment){
-  fragment.querySelectorAll("nav,.home-link,.toolbar,.controls,.reading-controls,.reader-progress,.reader-bottom-nav,.reader-connectivity,.note,.practice,.section-intro,.foot,.tag,footer").forEach(function(node){node.remove();});
+  fragment.querySelectorAll("nav,.home-link,.toolbar,.controls,.reading-controls,.reader-progress,.reader-bottom-nav,.reader-connectivity,.note,.practice,.section-intro,.foot,.tag,footer").forEach(node=>node.remove());
   fragment.querySelectorAll(".segment,.unit").forEach(function(card){
-    const heading=card.querySelector("h3");
-    const label=textOf(heading);
+    const label=textOf(card.querySelector("h3"));
     if(/Kaddish|Barchu|Congregational response/i.test(label)) card.remove();
   });
   fragment.querySelectorAll("h3").forEach(function(heading){
@@ -231,17 +256,44 @@ function removeSourceChrome(fragment){
 function markLayers(root){
   root.querySelectorAll(".he,.hebrew").forEach(el=>el.classList.add("layer-phrase-hebrew"));
   root.querySelectorAll(".tr,.translit").forEach(el=>el.classList.add("layer-phrase-transliteration"));
-  root.querySelectorAll(".en").forEach(el=>{
+  root.querySelectorAll(".en,.translation,p.gloss").forEach(el=>{
     if(!el.querySelector(".word-gloss-grid,.word-grid,.word-cell,ol.gloss,ul.gloss")) el.classList.add("layer-phrase-english");
   });
-  root.querySelectorAll(".translation,p.gloss").forEach(el=>{
-    if(!el.closest(".word-gloss-grid,.word-grid")) el.classList.add("layer-phrase-english");
-  });
-  root.querySelectorAll("ol.gloss,ul.gloss,.word-en").forEach(el=>el.classList.add("layer-word-english"));
   root.querySelectorAll(".word-gloss-he,.word-he").forEach(el=>el.classList.add("layer-word-hebrew"));
   root.querySelectorAll(".word-gloss-tr,.word-tr").forEach(el=>el.classList.add("layer-word-transliteration"));
-  root.querySelectorAll(".word-gloss-en,.word-en").forEach(el=>el.classList.add("layer-word-english"));
-  root.querySelectorAll(".layer-phrase-hebrew,.layer-phrase-transliteration,.layer-phrase-english,.layer-word-hebrew,.layer-word-transliteration,.layer-word-english").forEach(el=>el.hidden=false);
+  root.querySelectorAll(".word-gloss-en,.word-en,ol.gloss,ul.gloss").forEach(el=>el.classList.add("layer-word-english"));
+}
+function notesFor(group){
+  const t=group.title;
+  if(group.source==="opening" && /Preparatory prayer and Korbanot/i.test(t))
+    return "The longer daily-offering and study passages are not yet transcribed in this project. Use the printed Chabad siddur for the Tamid, Eizehu Mekoman and Rabbi Yishmael readings. The Kaddish DeRabbanan after the study passages is omitted when praying alone; continue directly to Hodu.";
+  if(group.source==="opening" && /Closing Pesukei Dezimra/i.test(t))
+    return "After Yishtabach continue directly to Yotzer Or. The minyan's Kaddish and Barchu stage is omitted when praying alone.";
+  if(group.source==="amidah" && group.key==="silent-amidah")
+    return "Say the nineteen blessings silently while standing. There is no repetition when praying alone, so the responsive Kedushah and Modim DeRabbanan are omitted.";
+  if(group.source==="tachanun" && /Vidui/i.test(t))
+    return "Stand for Vidui and the preamble that follows. During each Ashamnu item, gently tap your chest with a closed fist; do not strike hard. This is the ordinary Sunday form; Monday/Thursday additions and special-day omissions are not included here.";
+  if(group.source==="tachanun" && /El Erech Apayim/i.test(t))
+    return "Remain standing for this personal preamble. The Thirteen Attributes and their response, which normally follow it in a minyan, are omitted when praying alone in accordance with Chabad custom; do not recite them privately, even with Torah cantillation.";
+  if(group.source==="tachanun" && /Nefilat Apayim/i.test(t))
+    return "Sit for Psalm 25. In Shacharit, Chabad practice rests the head on the right forearm (the left arm bears the Tefillin). At home without a Torah ark, do not assume the face-covering posture; Chabad guidance notes that someone praying alone at home at the same time as the congregation may follow the usual nefilat apayim practice.";
+  if(group.source==="tachanun" && /Concluding supplications/i.test(t))
+    return "These are personal supplications. Rise after completing them and continue directly to Ashrei; the intervening Half-Kaddish is omitted when praying alone.";
+  if(group.source==="ashrei" && /Lamnatzeach/i.test(t))
+    return "Psalm 20 is said on days when Tachanun is said; omit it on days when Tachanun is omitted.";
+  if(group.source==="ashrei" && /Uva Letzion/i.test(t))
+    return "Kedushah de-Sidra is a distinct part of Uva Letzion, not the responsive Kedushah of the Amidah repetition. Its verses and Aramaic renderings remain in this solo reader and may be recited without a minyan. Omit the Kaddish Shalem that follows it in the communal service and continue to the daily prayers.";
+  if(group.source==="song" && /Tefillah LeDavid/i.test(t))
+    return "Tefillah LeDavid (Psalm 86) belongs here on days when Tachanun is said; omit it when Tachanun is omitted.";
+  if(group.source==="song" && /Song of the Day|Psalm 24/i.test(t))
+    return "Sunday uses Psalm 24. Substitute the Song of the Day for the actual weekday; this page does not automatically change the psalm.";
+  if(group.source==="conclusion" && /Kaveh/i.test(t))
+    return "After Hoshieinu, proceed directly to Kaveh. The Kaddish Yatom usually placed here is omitted when praying alone.";
+  if(group.source==="conclusion" && /Amar Rabbi Elazar/i.test(t))
+    return "The Kaddish DeRabbanan normally follows these study passages in the communal sequence. Omit it when praying alone and continue directly to Aleinu.";
+  if(group.source==="conclusion" && /Aleinu/i.test(t))
+    return "After Aleinu, omit the Kaddish Yatom said in the communal service and continue directly to the closing verses, Al Tira and Ach Tzadikim.";
+  return "";
 }
 function addContextNote(panel,content){
   if(!content) return;
@@ -249,39 +301,6 @@ function addContextNote(panel,content){
   note.className="context-note";
   note.textContent=content;
   panel.appendChild(note);
-}
-function notesFor(group){
-  const t=group.title;
-  if(group.source==="opening" && /Preparatory prayer and Korbanot/i.test(t))
-    return "The longer daily-offering and study passages are not yet transcribed in this project. Use the printed Chabad siddur for the Tamid, Eizehu Mekoman and Rabbi Yishmael readings. The Kaddish DeRabbanan after the study passages is omitted when praying alone; continue directly to Hodu.";
-  if(group.source==="opening" && /Closing Pesukei Dezimra/i.test(t))
-    return "After Yishtabach, continue directly to Yotzer Or. The minyan's Kaddish and Barchu stage is omitted when praying alone.";
-  if(group.source==="amidah" && group.key==="silent-amidah")
-    return "Say the nineteen blessings silently while standing. There is no repetition when praying alone, so the responsive Kedushah and Modim DeRabbanan are omitted.";
-  if(group.source==="tachanun" && /Vidui/i.test(t))
-    return "Stand for Vidui and the preamble that follows. During each Ashamnu item, gently tap your chest with a closed fist; do not strike hard. This is the ordinary Sunday form; Monday/Thursday additions and special-day omissions are not included here.";
-  if(group.source==="tachanun" && /El Erech Apayim/i.test(t))
-    return "Remain standing for this personal preamble. The Thirteen Attributes and their response, which normally follow it in a minyan, are omitted when praying alone in accordance with Chabad custom; do not recite them privately, even with Torah cantillation.";
-  if(group.source==="tachanun" && /Concluding supplications/i.test(t))
-    return "These are personal supplications. Rise after completing them and continue directly to Ashrei; the intervening Half-Kaddish is omitted when praying alone.";
-  if(group.source==="ashrei" && /Uva Letzion/i.test(t))
-    return "Kedushah de-Sidra is a distinct part of Uva Letzion, not the responsive Kedushah of the Amidah repetition. Its verses and Aramaic renderings remain in this solo reader and may be recited without a minyan. Omit the Kaddish Shalem that follows it in the communal service and continue to the daily prayers.";
-  if(group.source==="NOMATCH" && /never/i.test(t)) return "";
-  if(group.source==="tachanun" && /Nefilat Apayim/i.test(t))
-    return "Sit for Psalm 25. In Shacharit, Chabad practice rests the head on the right forearm (the left arm bears the Tefillin). At home without a Torah ark, do not assume the face-covering posture; Chabad guidance notes that someone praying alone at home at the same time as the congregation may follow the usual nefilat apayim practice.";
-  if(group.source==="ashrei" && /Lamnatzeach/i.test(t))
-    return "Psalm 20 is said on days when Tachanun is said; omit it on days when Tachanun is omitted.";
-  if(group.source==="song" && /Song of the Day|Psalm 24/i.test(t))
-    return "Sunday uses Psalm 24. Substitute the Song of the Day for the actual weekday; this page does not automatically change the psalm.";
-  if(group.source==="song" && /Tefillah LeDavid/i.test(t))
-    return "Tefillah LeDavid (Psalm 86) belongs here on days when Tachanun is said; omit it when Tachanun is omitted.";
-  if(group.source==="conclusion" && /Amar Rabbi Elazar/i.test(t))
-    return "The Kaddish DeRabbanan normally follows these study passages in the communal sequence. Omit it when praying alone and continue directly to Aleinu.";
-  if(group.source==="conclusion" && /Aleinu/i.test(t))
-    return "After Aleinu, omit the Kaddish Yatom said in the communal service and continue directly to the closing verses, Al Tira and Ach Tzadikim.";
-  if(group.source==="conclusion" && /Kaveh/i.test(t))
-    return "After Hoshieinu, proceed directly to Kaveh. The Kaddish Yatom usually placed here is omitted when praying alone.";
-  return "";
 }
 function buildLayerControls(section,settings){
   const fieldset=document.createElement("fieldset");
@@ -336,16 +355,10 @@ function refreshGlobalControls(){
   LAYERS.forEach(function(layer){
     const control=document.querySelector('[data-global="'+layer.key+'"]');
     const state=document.querySelector('[data-global-state="'+layer.key+'"]');
-    if(!control || !state) return;
+    if(!control||!state)return;
     const values=records.map(record=>record.settings[layer.key]);
-    if(!values.length){
-      control.checked=globalDesired[layer.key];
-      control.indeterminate=false;
-      state.textContent=globalDesired[layer.key]?"All shown":"All hidden";
-      return;
-    }
     const shown=values.filter(Boolean).length;
-    const mixed=shown>0 && shown<values.length;
+    const mixed=shown>0&&shown<values.length;
     control.checked=shown===values.length;
     control.indeterminate=mixed;
     state.textContent=mixed?"Mixed":(shown===values.length?"All shown":"All hidden");
@@ -364,12 +377,11 @@ function addGroup(group){
   button.className="section-trigger";
   button.type="button";
   button.setAttribute("aria-expanded","false");
-  const id="prayer-section-"+(++sectionCounter);
   const panel=document.createElement("div");
   panel.className="section-body";
-  panel.id=id;
+  panel.id="prayer-section-"+(++sectionCounter);
   panel.hidden=true;
-  button.setAttribute("aria-controls",id);
+  button.setAttribute("aria-controls",panel.id);
   const title=document.createElement("span");
   title.className="section-title";
   title.textContent=group.title;
@@ -378,23 +390,17 @@ function addGroup(group){
   chevron.setAttribute("aria-hidden","true");
   chevron.textContent="+";
   button.append(title,chevron);
-  button.addEventListener("click",function(){
-    setExpanded(record,panel.hidden);
-  });
   const content=document.createElement("div");
   content.className="prayer-content";
-  const fragment=removeSourceChrome(group.fragment);
-  content.appendChild(fragment);
-  markLayers(content);
-  addContextNote(panel,notesFor(group));
-  const settings=Object.fromEntries(LAYERS.map(layer=>[layer.key,globalDesired[layer.key]]));
+  content.appendChild(removeSourceChrome(group.fragment));
+  const settings=Object.fromEntries(LAYERS.map(layer=>[layer.key,true]));
   const record={settings:settings,content:content,panel:panel,button:button,chevron:chevron};
+  button.addEventListener("click",()=>setExpanded(record,panel.hidden));
   panel.appendChild(buildLayerControls(record,settings));
   panel.appendChild(content);
   wrapper.append(button,panel);
   target.appendChild(wrapper);
   records.push(record);
-  LAYERS.forEach(layer=>applyOneLayer(record,layer.key,settings[layer.key]));
   setExpanded(record,false);
 }
 function setupGlobalControls(){
@@ -405,10 +411,8 @@ function setupGlobalControls(){
       records.forEach(function(record){
         record.settings[layer.key]=control.checked;
         applyOneLayer(record,layer.key,control.checked);
-        const local=[...record.panel.querySelectorAll(".section-controls input")];
-        local.forEach(function(input,index){
-          const localLayer=LAYERS[index];
-          if(localLayer && localLayer.key===layer.key) input.checked=control.checked;
+        [...record.panel.querySelectorAll(".section-controls input")].forEach(function(input,index){
+          if(LAYERS[index]&&LAYERS[index].key===layer.key)input.checked=control.checked;
         });
       });
       refreshGlobalControls();
@@ -417,37 +421,63 @@ function setupGlobalControls(){
   document.getElementById("expand-all").addEventListener("click",()=>records.forEach(record=>setExpanded(record,true)));
   document.getElementById("collapse-all").addEventListener("click",()=>records.forEach(record=>setExpanded(record,false)));
 }
-function mainGroups(entry){
-  return groupsFromSource(entry);
+function loadWordGlosses(){
+  return new Promise(function(resolve,reject){
+    const script=document.createElement("script");
+    script.src="word-glosses.js?v=20261212d";
+    script.onload=resolve;
+    script.onerror=()=>reject(new Error("The shared word-gloss script could not be loaded"));
+    document.head.appendChild(script);
+  });
 }
 async function initialise(){
   setupGlobalControls();
-  try{
-    const outcomes=await Promise.all(SOURCES.map(function(source){
-      return loadSource(source).then(value=>({value:value}),error=>({source:source,error:error}));
-    }));
-    const loaded=outcomes.filter(item=>item.value).map(item=>item.value);
-    const failed=outcomes.filter(item=>item.error);
-    target.innerHTML="";
-    loaded.forEach(function(entry){
-      mainGroups(entry).forEach(function(group){
-        if(!group.fragment || !group.fragment.childNodes.length) return;
-        addGroup(group);
+  const outcomes=await Promise.all(SOURCES.map(source=>loadSource(source).then(value=>({value:value}),error=>({source:source,error:error}))));
+  target.innerHTML="";
+  const failures=[];
+  outcomes.forEach(function(outcome){
+    if(outcome.error){failures.push(outcome.source.file+": "+outcome.error.message);return;}
+    try{
+      groupsFromSource(outcome.value).forEach(function(group){
+        if(group.fragment&&group.fragment.childNodes.length)addGroup(group);
       });
-      entry.frame.remove();
-    });
-    refreshGlobalControls();
-    status.textContent=records.length+" sections ready · all collapsed"+(failed.length?" · "+failed.length+" source(s) unavailable":"");
-    if(!records.length) throw new Error("No prayer sections could be assembled");
-  }catch(error){
-    status.textContent="Some source text could not be loaded.";
+    }catch(error){failures.push(outcome.source.file+": "+error.message);}
+  });
+  if(!records.length){
+    status.textContent="Prayer text could not be assembled.";
     const message=document.createElement("p");
     message.className="caution";
-    message.textContent="The integrated reader could not assemble all of its source pages. Connect to the site and reload, or use the individual Shacharit readers from the Siddur home page. Technical detail: "+(error && error.message ? error.message : "source loading failed");
+    message.textContent="No prayer sections were returned by the source readers. "+(failures.join(" · ")||"Check your connection and reload.");
+    target.appendChild(message);
+    return;
+  }
+  let glossStatus="word glosses ready";
+  try{
+    await loadWordGlosses();
+  }catch(error){
+    glossStatus="phrase text ready; word gloss renderer unavailable";
+    failures.push(error.message);
+  }
+  records.forEach(function(record){
+    markLayers(record.content);
+    LAYERS.forEach(layer=>applyOneLayer(record,layer.key,record.settings[layer.key]));
+  });
+  refreshGlobalControls();
+  status.textContent=records.length+" sections ready · all collapsed · "+glossStatus+(failures.length?" · "+failures.length+" source issue(s)":"");
+  if(failures.length){
+    const message=document.createElement("p");
+    message.className="context-note";
+    message.textContent="Some optional source material could not be loaded: "+failures.join(" · ");
     target.appendChild(message);
   }
 }
-initialise();
+initialise().catch(function(error){
+  status.textContent="Reader setup failed: "+error.message;
+  const message=document.createElement("p");
+  message.className="caution";
+  message.textContent="The integrated reader could not finish setting up. Check the connection and reload, or use the individual Shacharit readers from the Siddur home page. Technical detail: "+error.message;
+  target.appendChild(message);
+});
 })();
 </script>
 <script src="../../reader-enhancements.js?v=20261212d"></script>
