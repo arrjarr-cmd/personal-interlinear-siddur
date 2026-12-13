@@ -2,6 +2,20 @@
 
 _Date: 12 December 2026 · Status: ordinary Sunday route integrated, with individual Korbanot readings retained as printed-siddur follow-along._
 
+## Current transliteration and word-gloss audit — 13 December 2026
+
+This follow-up supersedes the interim transliteration and gloss defects recorded in the dated notes below. Those earlier notes are retained as a change history, not as a description of the current reader.
+
+- All **44 prayer segments** now contain a readable phrase-level transliteration alongside the pointed Hebrew and natural English. The previous machine-like spellings and “follow the printed siddur” placeholders have been replaced.
+- All **44 of 44 segments** pass the current static Hebrew/transliteration alignment check. The shared renderer now rejects a line if its overall mismatch is too high or if any individual word is badly displaced; this is deliberately safer than showing plausible-looking but incorrect word pairs.
+- The page generates **1,956 word-level cells** across those 44 segments. The audit covered 1,003 distinct unpointed Hebrew forms and found **zero missing glosses**, **zero disabled word-gloss segments**, and **zero placeholder transliterations**.
+- Gloss corrections include contextual meanings for the vocabulary of Psalms 148–149 and fixes to misleading fallbacks such as *berit* (“covenant”), *Torah* (“Torah / teaching”), *tefilati* (“my prayer”), *mishtachavim* (“bow down / prostrate themselves”), and *berakh* (“He blessed”).
+- The phrase and word transliteration now use **kh** consistently for ח and fricative כ. The shared helper also recognises the Divine Name when Hebrew prefixes are attached, so forms such as לַייָ can align to “la-Adonai”.
+- Vayevarech David and Az Yashir are no longer excluded from word-gloss generation. The Chabad siddur witness includes these passages in the sequence leading to Yishtabach; see [Kvius — Nusach Ari (Chabad), Pesukei Dezimra](https://kvius.com/siddur/chabad/4/). The earlier concern that their presence might be an unverified insertion is therefore resolved.
+- The updated transliterations and glosses remain **working material**, not formally approved text. They have been checked for consistency and generated alignment, but this pass did not compare every transliteration choice with the exact local Siddur Tehillat Hashem printing, which remains unidentified. No Hebrew prayer text was changed in this pass.
+
+These are static source and alignment checks. They do not replace a rendered browser check or review against the physical siddur; the natural English translations remain a separate layer and were not comprehensively re-edited here.
+
 ## Baseline and exact gap
 
 The working baseline is ordinary Sunday morning at a Chabad minyan. The current interlinear reader begins at Yotzer Or, the first blessing before Shema. The service map describes but does not provide the intervening prayers. Missing run:
