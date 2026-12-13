@@ -2662,6 +2662,7 @@
   "ונכבדיהם": "and their nobles",
   "בכבלי": "in the chains of",
   "ברזל": "iron",
+  "ברך": "He blessed",
   "תורה": "Torah / teaching",
   "ברית": "covenant",
   "ליעקב": "to Jacob",
