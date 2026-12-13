@@ -39,7 +39,6 @@
   "מעשיך": "Your works",
   "וגבורתיך": "force",
   "יגידו": "front",
-  "הדר": "Hadar",
   "כבוד": "glory",
   "הודך": "grandeur",
   "ודברי": "word",
@@ -1881,7 +1880,9 @@
   "עֵד": "witness",
   "אֵין": "there is no",
   "עִם": "with",
-  "עַם": "people"
+  "עַם": "people",
+  "וַיִּירְאוּ": "and they feared",
+  "וְיִירְאוּ": "and they will revere"
 };
  const pointed=s=>s.normalize("NFC").replace(/[\u0591-\u05AF]/g,"").replace(/[־,.:;!?׃״׳׀|]/g,"").replace(/\s/g,"");
  const norm=s=>pointed(s).normalize("NFD").replace(/[\u05B0-\u05C7]/g,"").normalize("NFC").toLowerCase();
@@ -2029,7 +2030,6 @@
   "בגוים":"among the nations",
   "נפלאתיו":"His wonders",
   "אלילים":"idols",
-  "הוד":"majesty",
   "והדר":"and splendour",
   "לפניו":"before Him",
   "וחדוה":"and joy",
@@ -2081,7 +2081,6 @@
   "תנחם":"You will guide them",
   "נתנה":"give",
   "יברכנו":"will bless us",
-  "וייראו":"and they will revere",
   "אותו":"Him",
   "שאמר":"who said",
   "גוזר":"decrees",
@@ -2468,7 +2467,6 @@
   "יהללוך": "they will praise You",
   "מאד": "greatly / exceedingly",
   "לדור": "to generation",
-  "הדר": "splendour",
   "יודוך": "they will thank You",
   "צדיק": "a righteous person",
   "אדם": "a person / human being",
