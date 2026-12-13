@@ -4,7 +4,7 @@ This is a reading aid for the current practical Sephardic-style transliteration.
 
 - Read **a** roughly as in *father*, **e** as in *bed*, **i** as in *machine*, **o** as in *more*, and **u** as in *flute*.
 - Read **sh** as in *ship*, **tz** as the two sounds at the end of *cats*, and **y** as in *yes*.
-- The current readers use both **ch** and **kh** for the same rough, unvoiced throat sound, like the end of *Bach* or *loch*. Those spellings are not two different Hebrew letters here.
+- Use **kh** for the rough, unvoiced throat sound of **ח** and fricative **כ**, approximately like the end of *Bach* or *loch*. Use **k** for **ק** and for **כּ** with dagesh. The current Shacharit opening uses **kh** consistently; avoid mixing in **ch** for the same sound.
 - In forms such as **la'asot**, the apostrophe separates adjacent vowel sounds; it does not mark a pause.
 - **Adonai** is printed in transliteration where the Hebrew uses the Divine Name.
 
