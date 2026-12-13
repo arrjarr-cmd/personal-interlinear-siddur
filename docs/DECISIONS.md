@@ -28,3 +28,8 @@
 - Only reviewed and approved prayer content is labelled approved or treated as a finished release.
 - Maintain a concise register of status, open questions, sources and meaningful decisions.
 - Avoid unnecessary features and perfection loops; prioritise practical participation.
+- Where the project owner has expressly authorised independent implementation, routine and reversible improvements may be committed directly to `main`; do not interrupt progress with repeated permission checks for ordinary editorial or technical decisions.
+- Work in coherent, reviewable increments with descriptive commit messages. Run the relevant source, alignment, link and build checks after each meaningful change, and record the result in the project audit.
+- Ask for a decision only when a material choice depends on an unconfirmed personal or local minhag, the intended printed siddur cannot be established from evidence, or competing source witnesses create a consequential ambiguity. Otherwise make the best evidence-based choice, label any remaining uncertainty, and continue.
+- Keep three layers distinct: the Hebrew source text, phrase-level pronunciation aid, and word-level gloss. Generated word rows must be derived from phrase transliteration only after alignment checks; uncertain alignment is withheld rather than guessed.
+- A direct commit is a working implementation milestone, not automatic approval. Preserve the distinction between usable working material and content formally reviewed against the user's local siddur.
