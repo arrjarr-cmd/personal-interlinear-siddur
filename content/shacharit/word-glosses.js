@@ -1879,16 +1879,36 @@
   "שָׁם": "there",
   "עַד": "until / forever",
   "עֵד": "witness",
-  "אֵין": "there is no"
+  "אֵין": "there is no",
+  "עִם": "with",
+  "עַם": "people"
 };
  const pointed=s=>s.normalize("NFC").replace(/[\u0591-\u05AF]/g,"").replace(/[־,.:;!?׃״׳׀|]/g,"").replace(/\s/g,"");
  const norm=s=>pointed(s).normalize("NFD").replace(/[\u05B0-\u05C7]/g,"").normalize("NFC").toLowerCase();
  const strip=s=>String(s).replace(/[,:;.!?׃״׳׀|]/g,"").trim();
  const translit=s=>{
-  if(s==="יְיָ"||s==="אֲדֹנָי")return "Adonai";
-  const C={"א":"","ב":"v","ג":"g","ד":"d","ה":"h","ו":"v","ז":"z","ח":"ch","ט":"t","י":"y","כ":"kh","ך":"kh","ל":"l","מ":"m","ם":"m","נ":"n","ן":"n","ס":"s","ע":"","פ":"f","ף":"f","צ":"tz","ץ":"tz","ק":"k","ר":"r","ש":"sh","ת":"t"};
-  const V={"ְ":"","ֱ":"e","ֲ":"a","ֳ":"o","ִ":"i","ֵ":"e","ֶ":"e","ַ":"a","ָ":"a","ֹ":"o","ֻ":"u","ׇ":"a"},a=[...s],o=[];
-  for(let i=0;i<a.length;i++){const x=a[i];if(C[x]!==undefined){let marks="",j=i+1;while(j<a.length&&/[\u0591-\u05C7]/u.test(a[j]))marks+=a[j++];let c=C[x];if(marks.includes("ּ")&&"בגדכפצת".includes(x))c={"ב":"b","ג":"g","ד":"d","כ":"k","פ":"p","ת":"t"}[x]||c;if(x==="ש")c=marks.includes("ׂ")?"s":"sh";let v="";for(const z of [...marks])if(V[z]!==undefined)v=V[z];if(x==="ו"&&marks.includes("ּ")){c="";v="u";}if(x==="י"&&marks.includes("ִ")){c="";v="i";}o.push(c+v);i=j-1;}else if(V[x]!==undefined)o.push(V[x]);}
+  const chars=[...s],letters=chars.filter(ch=>/[א-ת]/u.test(ch)),plain=letters.join("");
+  if(plain==="יי"||plain==="אדני")return "Adonai";
+  if(plain.endsWith("יי")){
+   let count=0,cut=0;
+   for(let i=chars.length-1;i>=0;i--)if(/[א-ת]/u.test(chars[i])){count++;if(count===2){cut=i;break;}}
+   return (cut?translit(chars.slice(0,cut).join("")):"")+"Adonai";
+  }
+  const C={"א":"","ב":"v","ג":"g","ד":"d","ה":"h","ו":"v","ז":"z","ח":"kh","ט":"t","י":"y","כ":"kh","ך":"kh","ל":"l","מ":"m","ם":"m","נ":"n","ן":"n","ס":"s","ע":"","פ":"f","ף":"f","צ":"tz","ץ":"tz","ק":"k","ר":"r","ש":"sh","ת":"t"};
+  const V={"ְ":"","ֱ":"e","ֲ":"a","ֳ":"o","ִ":"i","ֵ":"e","ֶ":"e","ַ":"a","ָ":"a","ֹ":"o","ֻ":"u","ׇ":"a"},o=[];
+  for(let i=0;i<chars.length;i++){
+   const x=chars[i];
+   if(C[x]!==undefined){
+    let marks="",j=i+1;while(j<chars.length&&/[\u0591-\u05C7]/u.test(chars[j]))marks+=chars[j++];
+    let c=C[x];
+    if(marks.includes("ּ")&&"בגדכפצת".includes(x))c={"ב":"b","ג":"g","ד":"d","כ":"k","פ":"p","ת":"t"}[x]||c;
+    if(x==="ש")c=marks.includes("ׂ")?"s":"sh";
+    let v="";for(const z of [...marks])if(V[z]!==undefined)v=V[z];
+    if(x==="ו"&&marks.includes("ּ")){c="";v="u";}
+    if(x==="י"&&marks.includes("ִ")){c="";v="i";}
+    o.push(c+v);i=j-1;
+   }else if(V[x]!==undefined)o.push(V[x]);
+  }
   return o.join("").toLowerCase();
  };
  const dist=(a,b)=>{let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(q[j-1]+1,p[j]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=q;}return p[b.length];};
@@ -1900,8 +1920,18 @@
   for(let i=1;i<=n;i++)for(let j=1;j<=m;j++)for(let k=1;k<=Math.min(4,j);k++){const target=translit(hs[i-1]),group=ps.slice(j-k,j).join(""),cost=dist(target,group.toLowerCase())/Math.max(3,target.length)+.025*(k-1);if(dp[i-1][j-k]+cost<dp[i][j]){dp[i][j]=dp[i-1][j-k]+cost;back[i][j]=k;}}
   // Do not force an alignment when the supplied pronunciation is unrelated or corrupted.
   // A confident no-result is safer than displaying plausible-looking wrong word pairs.
-  if(!Number.isFinite(dp[n][m])||dp[n][m]/n>0.42)return null;
-  const out=Array(n);let i=n,j=m;while(i>0){const k=back[i][j];if(!k)return null;out[i-1]=ps.slice(j-k,j).join("-");i--;j-=k;}
+  if(!Number.isFinite(dp[n][m]))return null;
+  const out=Array(n),pairCosts=Array(n);let i=n,j=m;
+  while(i>0){
+   const k=back[i][j];if(!k)return null;
+   const group=ps.slice(j-k,j).join("");
+   out[i-1]=ps.slice(j-k,j).join("-");
+   pairCosts[i-1]=dist(translit(hs[i-1]),group.toLowerCase())/Math.max(3,translit(hs[i-1]).length);
+   i--;j-=k;
+  }
+  // A line may contain small spelling differences, but a single badly displaced
+  // word is enough to make its interlinear row misleading.
+  if(dp[n][m]/n>0.34||pairCosts.some(cost=>cost>0.85))return null;
   return hs.map((word,i)=>({word,translit:out[i]||translit(word)}));
  }
   const OPENING_GLOSS={
@@ -2560,7 +2590,97 @@
   "עמהם": "with them",
   "ותהי": "and may it be",
   "ובקר": "and morning",
-  "כלנו": "all of us"
+  "כלנו": "all of us",
+  // Opening-to-Shacharit corrections and additions: contextual senses take priority
+  // over broad dictionary defaults so that familiar words read naturally in prayer.
+  "קראו": "call / proclaim",
+  "בשמו": "in His Name",
+  "עלילתיו": "His mighty deeds",
+  "מפתיו": "His signs / wonders",
+  "משפטיו": "His judgements",
+  "ליצחק": "to Isaac",
+  "במרומים": "in the heights",
+  "מלאכיו": "His angels",
+  "וירח": "and the moon",
+  "כוכבי": "stars of",
+  "והמים": "and the waters",
+  "יהללו": "they will praise",
+  "ונבראו": "and they were created",
+  "ויעמידם": "He established them",
+  "חק": "decree / statute",
+  "תנינים": "sea monsters",
+  "תהמות": "depths",
+  "אש": "fire",
+  "וברד": "and hail",
+  "וקיטור": "and vapour / smoke",
+  "סערה": "storm",
+  "ההרים": "the mountains",
+  "גבעות": "hills",
+  "עץ": "tree",
+  "פרי": "fruit",
+  "ארזים": "cedars",
+  "החיה": "the wild animal",
+  "בהמה": "animal / livestock",
+  "רמש": "creeping creature",
+  "וצפור": "and bird",
+  "כנף": "wing",
+  "שרים": "princes / rulers",
+  "שפטי": "judges of",
+  "בחורים": "young men",
+  "וגם": "and also",
+  "בתולות": "young women",
+  "זקנים": "elders",
+  "נערים": "youths",
+  "נשגב": "exalted",
+  "ושמים": "and the heavens",
+  "וירם": "and He raised",
+  "קרבו": "His close ones",
+  "חדש": "new",
+  "תהלתו": "His praise",
+  "בקהל": "in the assembly of",
+  "חסידים": "devout ones",
+  "בעשיו": "in their Maker",
+  "יגילו": "they will rejoice",
+  "במלכם": "in their King",
+  "במחול": "in the dance",
+  "יזמרו": "they will sing praise",
+  "יפאר": "He will glorify",
+  "בישועה": "with salvation",
+  "יעלזו": "they will exult",
+  "משכבותם": "their beds",
+  "רוממות": "exaltations / praises",
+  "בגרונם": "in their throats",
+  "וחרב": "and a sword",
+  "פיפיות": "double-edged",
+  "בידם": "in their hand",
+  "נקמה": "vengeance",
+  "תוכחות": "rebukes",
+  "בלאמים": "among the nations",
+  "לאסר": "to bind",
+  "מלכיהם": "their kings",
+  "בזקים": "in fetters",
+  "ונכבדיהם": "and their nobles",
+  "בכבלי": "in the chains of",
+  "ברזל": "iron",
+  "תורה": "Torah / teaching",
+  "ברית": "covenant",
+  "ליעקב": "to Jacob",
+  "מלפניך": "from before You",
+  "תפלתי": "my prayer",
+  "אף": "even / indeed",
+  "ירננו": "they will sing joyfully",
+  "השמים": "the heavens",
+  "דברו": "His word",
+  "משתחוים": "bow down / prostrate themselves",
+  "עני": "affliction / suffering",
+  "אבותינו": "our ancestors",
+  "עליהם": "against them / upon them",
+  "הניח": "allowed / left",
+  "ויוכח": "and rebuked",
+  "תגעו": "touch",
+  "תרעו": "do harm",
+  "הוד": "majesty",
+  "הדר": "splendour"
 };
  function meaning(w){return POINT_GLOSS[pointed(w)]||OPENING_GLOSS[norm(w)]||CONTEXT_GLOSS[norm(w)]||AMIDAH_GLOSS[norm(w)]||GLOSS[norm(w)]||"gloss not yet added";}
  function makeCell(x){
