@@ -1974,7 +1974,7 @@
    }
    let consonant;
    if(c.base===HE)consonant="h";
-   else if(c.base===ALEF||c.base===AYIN)consonant="'";
+   else if(c.base===AYIN)consonant="'";
    else if(c.base===SHIN)consonant=c.marks.includes(SIN_DOT)?"s":"sh";
    else if(c.base===BET&&isWordInitial&&c.marks.includes(SHEVA))consonant="b";
    else if(hasDagesh&&DAGESH_HARD[c.base])consonant=DAGESH_HARD[c.base];
@@ -2008,7 +2008,7 @@
   "רִבִּי":"rabbi",
   "רַבִּי":"rabbi",
   "יִשְׁמָעֵאל":"yishmael",
-  "שָׁאוּל":"shaul",
+  "שָׁאוּל":"Shaul",
   "וַיֹּאמֶר":"vayomer",
   "וַיֹּאמְרוּ":"vayomru",
   "וַיֹּאמַר":"vayomar",
@@ -2062,7 +2062,20 @@
   "הַיַּרְדֵּן":"ha-Yarden",
   "עֵשָׂו":"Esav",
   "פְּלֶשֶׁת":"Peleshet",
-  "שֶׁתְּהֵא":"shetehe"
+  "שֶׁתְּהֵא":"shetehe",
+  "לְעֵת":"le\u0027et",
+  "רֵאשִׁית":"reishit",
+  "מֵאֶרֶץ":"me\u0027eretz",
+  "מֵאֵרֶץ":"me\u0027eretz",
+  "מֵאֵל":"me-El",
+  "וַאֲנִי":"va\u0027ani",
+  "וְיִשְׂרָאֵל":"ve-Yisrael",
+  "וִירוּשָׁלַיִם":"vi-Yerushalayim",
+  "הַמֹּרִיָּה":"ha-Moriya",
+  "וְהַמֹּרִיָּה":"ve-ha-Moriya",
+  "דְאַבָּא":"de-Abba",
+  "אַבָּא":"Abba",
+  "וַיְדַבֵּר":"Vayedaber"
  }).map(([key,value])=>[key.normalize("NFC"),value]));
  const translit=s=>{
   const input=String(s||"").normalize("NFC");
