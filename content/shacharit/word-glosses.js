@@ -2050,7 +2050,19 @@
   "אֱלֹהִים":"Elohim",
   "אֱלֹהֵינוּ":"Eloheinu",
   "אֱלֹהֵי":"Elohei",
-  "אֵל":"El"
+  "אֵל":"El",
+  "וְהָאֱלֹהִים":"ve-ha-Elohim",
+  "הָאֱלֹהִים":"ha-Elohim",
+  "נָתָן":"Natan",
+  "בַר":"Bar",
+  "קַפָּרָא":"Kappara",
+  "הַבַּבְלִי":"ha-Bavli",
+  "שָׁבַע":"Sheva",
+  "יַרְדֵּן":"Yarden",
+  "הַיַּרְדֵּן":"ha-Yarden",
+  "עֵשָׂו":"Esav",
+  "פְּלֶשֶׁת":"Peleshet",
+  "שֶׁתְּהֵא":"shetehe"
  }).map(([key,value])=>[key.normalize("NFC"),value]));
  const translit=s=>{
   const input=String(s||"").normalize("NFC");
