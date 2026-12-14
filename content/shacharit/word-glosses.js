@@ -1887,30 +1887,141 @@
  const pointed=s=>s.normalize("NFC").replace(/[\u0591-\u05AF]/g,"").replace(/[־,.:;!?׃״׳׀|]/g,"").replace(/\s/g,"");
  const norm=s=>pointed(s).normalize("NFD").replace(/[\u05B0-\u05C7]/g,"").normalize("NFC").toLowerCase();
  const strip=s=>String(s).replace(/[,:;.!?׃״׳׀|]/g,"").trim();
+ /*
+  * Transliteration core adapted from hebrew-transliterate
+  * (https://github.com/SheppCrafd/hebrew-transliterate), Copyright (c) 2026
+  * SheppCrafd, MIT licensed. See docs/THIRD-PARTY-NOTICES.md.
+  *
+  * Local siddur adaptations: ח and fricative כ use "kh"; יהוה / יי are read
+  * as Adonai; common qamatz-qatan forms are corrected lexically; vav-holam
+  * is treated as consonantal when it follows a sheva; connected וְ / וּ and
+  * the definite article are separated for readability.
+  *
+  * This is a rule-based reading aid, not a substitute for checking difficult
+  * sheva and qamatz cases against a reliable vocalised siddur.
+  */
+ const HEBREW_BASE_RE=/[א-ת]/u;
+ const DAGESH=0x05bc, SHIN_DOT=0x05c1, SIN_DOT=0x05c2, SHEVA=0x05b0;
+ const VOWEL_MAP={
+  0x05b0:"",0x05b1:"e",0x05b2:"a",0x05b3:"o",0x05b4:"i",
+  0x05b5:"e",0x05b6:"e",0x05b7:"a",0x05b8:"a",0x05b9:"o",
+  0x05ba:"o",0x05bb:"u",0x05c7:"o"
+ };
+ const ALEF=0x05d0, BET=0x05d1, HE=0x05d4, VAV=0x05d5,
+       YOD=0x05d9, AYIN=0x05e2, SHIN=0x05e9;
+ const CONSONANT_MAP={
+  [ALEF]:"",[BET]:"v",0x05d2:"g",0x05d3:"d",[HE]:"h",[VAV]:"v",
+  0x05d6:"z",0x05d7:"kh",0x05d8:"t",[YOD]:"y",0x05da:"kh",0x05db:"kh",
+  0x05dc:"l",0x05dd:"m",0x05de:"m",0x05df:"n",0x05e0:"n",0x05e1:"s",
+  [AYIN]:"",0x05e3:"f",0x05e4:"f",0x05e5:"tz",0x05e6:"tz",
+  0x05e7:"k",0x05e8:"r",[SHIN]:"sh",0x05ea:"t"
+ };
+ const DAGESH_HARD={
+  [BET]:"b",0x05db:"k",0x05da:"k",0x05e4:"p",0x05e3:"p"
+ };
+ const MAQAF_CHAR="־";
+ function clusterHebrewRun(run){
+  const clusters=[];let i=0;
+  while(i<run.length){
+   const cp=run.codePointAt(i);
+   if(cp===0x05c3){clusters.push({punct:"."});i++;continue;}
+   if(cp===0x05c0||cp===0x05bd||cp===0x05bf||(cp>=0x0591&&cp<=0x05af)){i++;continue;}
+   if(!HEBREW_BASE_RE.test(run[i])){i++;continue;}
+   const base=cp;i++;const marks=[];
+   while(i<run.length){
+    const mcp=run.codePointAt(i);
+    if(HEBREW_BASE_RE.test(run[i])||mcp===0x05c3)break;
+    if(mcp===0x05c0||mcp===0x05bd||mcp===0x05bf||(mcp>=0x0591&&mcp<=0x05af)){i++;continue;}
+    marks.push(mcp);i++;
+   }
+   clusters.push({base,marks});
+  }
+  return clusters;
+ }
+ const vowelOf=marks=>{
+  for(const mark of marks)if(VOWEL_MAP[mark]!==undefined)return VOWEL_MAP[mark];
+  return null;
+ };
+ const transliterateClusters=(clusters,wordInitial=true)=>{
+  if(!clusters.length)return "";
+  const first=clusters[0],firstVowel=vowelOf(first.marks||[]);
+  // Conjunction vav: the root remains one word, but a hyphen makes the
+  // spoken "ve-" / "u-" prefix easier to recognise.
+  if(clusters.length>1&&first.base===VAV&&(first.marks||[]).includes(SHEVA)){
+   return "ve-"+transliterateClusters(clusters.slice(1),false);
+  }
+  if(clusters.length>1&&first.base===VAV&&(first.marks||[]).includes(DAGESH)&&firstVowel===null){
+   return "u-"+transliterateClusters(clusters.slice(1),false);
+  }
+  // Definite article. A yod after heh marks a lexical form such as היה, not
+  // the article, so it is left joined.
+  if(clusters.length>1&&first.base===HE&&firstVowel==="a"&&clusters[1].base!==YOD){
+   return "ha-"+transliterateClusters(clusters.slice(1),false);
+  }
+  let out="";
+  for(let i=0;i<clusters.length;i++){
+   const c=clusters[i];
+   if(c.punct){out+=c.punct;continue;}
+   const hasDagesh=c.marks.includes(DAGESH);
+   const isWordInitial=wordInitial&&i===0;
+   const isWordFinal=i===clusters.length-1;
+   let vowel=vowelOf(c.marks)||"";
+   // Shuruk and holam male are vowels carried by vav. When holam follows a
+   // sheva, however, vav is the consonant v (e.g. mitzvot).
+   if(c.base===VAV){
+    if(hasDagesh&&vowelOf(c.marks)===null){out+="u";continue;}
+    if(vowel==="o"&&!hasDagesh&&!((clusters[i-1]?.marks||[]).includes(SHEVA))){out+="o";continue;}
+   }
+   let consonant;
+   if(c.base===HE)consonant="h";
+   else if(c.base===ALEF||c.base===AYIN)consonant="'";
+   else if(c.base===SHIN)consonant=c.marks.includes(SIN_DOT)?"s":"sh";
+   else if(hasDagesh&&DAGESH_HARD[c.base])consonant=DAGESH_HARD[c.base];
+   else consonant=CONSONANT_MAP[c.base]||"";
+   if((c.base===ALEF||c.base===AYIN)&&(isWordInitial||isWordFinal))consonant="";
+   if(isWordInitial&&c.marks.includes(SHEVA))vowel="e";
+   const next=clusters[i+1];
+   if(next&&next.base===YOD&&!next.marks.some(mark=>VOWEL_MAP[mark]!==undefined)&&!next.marks.includes(DAGESH)){
+    if(vowel==="i"){i++;}
+    else if(vowel==="e"){vowel="ei";i++;}
+   }
+   out+=consonant+vowel;
+  }
+  return out;
+ };
+ const TRANSLIT_OVERRIDES={
+  "כָּל":"kol",
+  "כָל":"khol",
+  "לְכָל":"le-khol",
+  "מִכָּל":"mi-kol",
+  "בְּכָל":"be-khol"
+ };
  const translit=s=>{
-  const chars=[...s],letters=chars.filter(ch=>/[א-ת]/u.test(ch)),plain=letters.join("");
-  if(plain==="יי"||plain==="אדני")return "Adonai";
-  if(plain.endsWith("יי")){
-   let count=0,cut=0;
-   for(let i=chars.length-1;i>=0;i--)if(/[א-ת]/u.test(chars[i])){count++;if(count===2){cut=i;break;}}
-   return (cut?translit(chars.slice(0,cut).join("")):"")+"Adonai";
+  const input=String(s||"").normalize("NFC");
+  const lookup=input.replace(/[\u0591-\u05af]/g,"").replace(/[,:;.!?׃״׳׀|]/g,"").trim();
+  if(TRANSLIT_OVERRIDES[lookup])return TRANSLIT_OVERRIDES[lookup];
+  const clusters=clusterHebrewRun(input);
+  const letters=clusters.filter(c=>!c.punct).map(c=>String.fromCodePoint(c.base)).join("");
+  if(letters==="יי"||letters==="יהוה"||letters==="אדני")return "adonai";
+  if(letters.endsWith("יי")&&letters.length>2){
+   return transliterateClusters(clusters.slice(0,-2))+"-adonai";
   }
-  const C={"א":"","ב":"v","ג":"g","ד":"d","ה":"h","ו":"v","ז":"z","ח":"kh","ט":"t","י":"y","כ":"kh","ך":"kh","ל":"l","מ":"m","ם":"m","נ":"n","ן":"n","ס":"s","ע":"","פ":"f","ף":"f","צ":"tz","ץ":"tz","ק":"k","ר":"r","ש":"sh","ת":"t"};
-  const V={"ְ":"","ֱ":"e","ֲ":"a","ֳ":"o","ִ":"i","ֵ":"e","ֶ":"e","ַ":"a","ָ":"a","ֹ":"o","ֻ":"u","ׇ":"a"},o=[];
-  for(let i=0;i<chars.length;i++){
-   const x=chars[i];
-   if(C[x]!==undefined){
-    let marks="",j=i+1;while(j<chars.length&&/[\u0591-\u05C7]/u.test(chars[j]))marks+=chars[j++];
-    let c=C[x];
-    if(marks.includes("ּ")&&"בגדכפצת".includes(x))c={"ב":"b","ג":"g","ד":"d","כ":"k","פ":"p","ת":"t"}[x]||c;
-    if(x==="ש")c=marks.includes("ׂ")?"s":"sh";
-    let v="";for(const z of [...marks])if(V[z]!==undefined)v=V[z];
-    if(x==="ו"&&marks.includes("ּ")&&![...marks].some(mark=>V[mark]!==undefined)){c="";v="u";}
-    if(x==="י"&&marks.includes("ִ")){c="";v="i";}
-    o.push(c+v);i=j-1;
-   }else if(V[x]!==undefined)o.push(V[x]);
-  }
-  return o.join("").toLowerCase();
+  if(input.includes(MAQAF_CHAR))return input.split(MAQAF_CHAR).map(part=>translit(part)).join("-");
+  return transliterateClusters(clusters).toLowerCase();
+ };
+ const transliteratePhrase=source=>{
+  let sentenceStart=true;
+  return String(source||"").normalize("NFC").trim().split(/\s+/).filter(Boolean).map(token=>{
+   const match=token.match(/([,;:.!?׃]+)$/u);
+   const punctuation=match?match[1]:"";
+   const body=match?token.slice(0,-punctuation.length):token;
+   let result=translit(body);
+   if(sentenceStart&&result)result=result[0].toUpperCase()+result.slice(1);
+   const renderedPunctuation=punctuation.replace(/׃/g,".");
+   if(/[.:!?׃]/u.test(punctuation))sentenceStart=true;
+   else sentenceStart=false;
+   return result+renderedPunctuation;
+  }).join(" ");
  };
  const dist=(a,b)=>{let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(q[j-1]+1,p[j]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=q;}return p[b.length];};
  const hTokens=s=>strip(s).split(/\s+/).flatMap(x=>x.split("־")).filter(Boolean);
@@ -2902,7 +3013,7 @@
  }
  const style=document.createElement("style");style.id="word-gloss-styles";style.textContent=".word-gloss-grid{display:flex;flex-wrap:wrap;gap:.38rem;direction:rtl;margin:.65rem 0 .85rem;align-items:stretch}\n.word-gloss-cell{display:flex;flex-direction:column;justify-content:center;gap:.08rem;min-width:4.1rem;max-width:8.5rem;flex:0 1 auto;text-align:center;border:1px solid var(--line,#dedbd1);border-radius:8px;padding:.3rem .42rem;background:var(--surface,#fffefa);overflow-wrap:anywhere}\n.word-gloss-he{font-family:\"Noto Serif Hebrew\",\"Times New Roman\",serif;font-size:1.18rem;line-height:1.48;direction:rtl;color:var(--ink,#24231f)}\n.word-gloss-tr{font-size:.74rem;line-height:1.25;font-style:italic;direction:ltr;color:var(--muted,#706d64)}\n.word-gloss-en{font-size:.76rem;line-height:1.28;direction:ltr;color:var(--muted,#706d64)}\n.word-gloss-grid [hidden]{display:none!important}\n.word-alignment-note{font-size:.85rem;color:var(--muted,#706d64);border-inline-start:3px solid var(--accent,#385c52);padding:.35rem .65rem;margin:.6rem 0}\n@media(max-width:560px){.word-gloss-cell{min-width:3.6rem;max-width:7.4rem;padding:.27rem .34rem}.word-gloss-he{font-size:1.06rem}.word-gloss-tr,.word-gloss-en{font-size:.71rem}}";document.head.append(style);
  function install(){
-  document.querySelectorAll(".translit[data-auto-from-hebrew]").forEach(el=>{const card=el.closest(".segment,.unit");const hebrew=card&&card.querySelector(".hebrew,.he");if(hebrew)el.textContent=hTokens(hebrew.textContent).map(word=>translit(word)).join(" ");});
+  document.querySelectorAll(".translit[data-auto-from-hebrew]").forEach(el=>{const card=el.closest(".segment,.unit");const hebrew=card&&card.querySelector(".hebrew,.he");if(hebrew)el.textContent=transliteratePhrase(hebrew.textContent);});
   document.querySelectorAll(".segment,.unit").forEach(card=>{
    card.querySelectorAll(".word-grid,ul.gloss").forEach(old=>old.remove());
    if(card.hasAttribute("data-no-word-gloss"))return;
