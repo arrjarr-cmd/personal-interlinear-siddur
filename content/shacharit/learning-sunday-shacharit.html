@@ -289,7 +289,7 @@ function markLayers(root){
 function notesFor(group){
   const t=group.title;
   if(group.source==="opening" && /Preparatory prayer and Korbanot/i.test(t))
-    return "The longer daily-offering and study passages are not yet transcribed in this project. Use the printed Chabad siddur for the Tamid, Eizehu Mekoman and Rabbi Yishmael readings. The Kaddish DeRabbanan after the study passages is omitted when praying alone; continue directly to Hodu.";
+    return "This section includes the Chabad personal study sequence: Akeidah, Terumat HaDeshen, the daily Tamid, Ketoret, Abaye’s order of service, Eizehu Mekoman and Rabbi Yishmael’s Beraita. These are personal readings, not minyan responses. Some accompanying prayers are omitted on days without Tachanun; follow the printed siddur’s day instructions. Skip Kaddish DeRabbanan when praying alone and continue to Hodu.";
   if(group.source==="opening" && /Closing Pesukei Dezimra/i.test(t))
     return "After Yishtabach continue directly to Yotzer Or. The minyan's Kaddish and Barchu stage is omitted when praying alone.";
   if(group.source==="amidah" && group.key==="silent-amidah")
@@ -447,7 +447,7 @@ function setupGlobalControls(){
 function loadWordGlosses(){
   return new Promise(function(resolve,reject){
     const script=document.createElement("script");
-    script.src="word-glosses.js?v=20261212d";
+    script.src="word-glosses.js?v=20261214a";
     script.onload=resolve;
     script.onerror=()=>reject(new Error("The shared word-gloss script could not be loaded"));
     document.head.appendChild(script);
