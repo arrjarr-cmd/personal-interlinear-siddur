@@ -22,6 +22,7 @@ Build the minimum viable siddur that helps me participate confidently in my actu
 1. Practical Rashi Tefillin guide for the local Sunday gathering.
 2. Ordinary Sunday Chabad Shacharit service map.
 3. Interlinear prayer text with independently toggleable Hebrew, transliteration and English layers, including the approved Shema section and working weekday Shacharit readers through Aleinu.
+4. A separate incremental davening builder that helps the user learn, track familiarity with, and cumulatively review meaningful passages from the complete solo reader.
 4. A separate optional post-prayer supplement: Six Remembrances and a practical daily Tehillim/Chitas guide.
 5. A simple responsive HTML application.
 
@@ -30,7 +31,7 @@ The local communal siddur is a large blue bilingual **Siddur Tehillat Hashem**. 
 ## Repository structure
 
 - `index.html` — application entry point.
-- `docs/` — project register, sources, customs, editorial decisions, the [practical review checklist](docs/PRACTICAL-REVIEW-CHECKLIST.md), [pronunciation key](docs/PRONUNCIATION-GUIDE.md) and [repository audit](docs/REPOSITORY-AUDIT.md).
+- `docs/` — project register, sources, customs, editorial decisions, the [davening builder design](docs/DAVENING-BUILDER-DESIGN.md), [practical review checklist](docs/PRACTICAL-REVIEW-CHECKLIST.md), [pronunciation key](docs/PRONUNCIATION-GUIDE.md) and [repository audit](docs/REPOSITORY-AUDIT.md).
 - `content/` — structured prayer and guide content as it is verified and approved.
 - `archive/maariv-v1.0/` — preserved earlier Maariv milestone; not part of Chabad Shacharit.
 - `CHANGELOG.md` — meaningful project and application changes.
@@ -51,3 +52,8 @@ The Rashi Tefillin guide v1.0, ordinary Sunday service map and first interlinear
 The application now includes an Android-installable web app manifest and best-effort offline caching for pages after they have been opened. On Android, open the hosted HTTPS site in Chrome, use the three-dot menu, and choose **Add to Home screen** or **Install app**. See [docs/ANDROID-ACCESS.md](docs/ANDROID-ACCESS.md) for setup and offline details.
 
 The repository is public and the GitHub Pages site is live. The prior Pages build/deployment for merge commit `92c87da` succeeded in [run #5](https://github.com/arrjarr-cmd/personal-interlinear-siddur/actions/runs/49034521251); local-link validation passed on the audit merge in [run #103](https://github.com/arrjarr-cmd/personal-interlinear-siddur/actions/runs/49038085836) and and after the final live-status documentation update in [run #116](https://github.com/arrjarr-cmd/personal-interlinear-siddur/actions/runs/49038981285). The site-only Actions workflow (`.github/workflows/pages.yml`) is manual-only. The live site has previously served repository-root branch content, including archived files excluded from that workflow's artifact. The last user-confirmed Pages source is **Build**/branch; its current setting could not be independently read. The first post-merge live check briefly showed the prior Ashrei gloss; a later cache-busted live check displayed the corrected gloss, confirming that Pages caught up with `main`. The opening reader's controls were checked in a desktop browser at 360 CSS pixels; independent layer toggles, keyboard size adjustment, navigation and status worked without horizontal overflow or console errors. The user confirms Android installation works online and offline and the narrow-screen appearance is satisfactory; this audit did not test Android. Comparison with the exact local siddur printing remains open. The current tree has 44 tracked files, including 15 HTML pages and 20 Markdown documents. The link workflow checks local links and assets, not external URLs, rendered layout or prayer accuracy.
+
+
+## Incremental davening
+
+Open content/shacharit/davening-builder.html to learn Shacharit gradually. The builder reuses the complete solo reader's prayer text, offers a next suggested passage and cumulative review, and saves familiarity states locally in the current browser. See the design note at docs/DAVENING-BUILDER-DESIGN.md for its learning model and limitations.

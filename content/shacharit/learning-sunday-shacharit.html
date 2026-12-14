@@ -142,6 +142,12 @@ const records=[];
 const globalDesired=Object.fromEntries(LAYERS.map(layer=>[layer.key,true]));
 let sectionCounter=0;
 
+function signalReader(type,details){
+  const message=Object.assign({type:type},details||{});
+  if(window.parent!==window) window.parent.postMessage(message,location.origin);
+  window.dispatchEvent(new CustomEvent(type,{detail:message}));
+}
+
 async function loadSource(source){
   const response=await fetch(source.file,{credentials:"same-origin",cache:"no-cache"});
   if(!response.ok) throw new Error(source.file+" returned HTTP "+response.status);
@@ -465,6 +471,7 @@ async function initialise(){
   });
   if(!records.length){
     status.textContent="Prayer text could not be assembled.";
+    signalReader("siddur:reader-error",{message:status.textContent});
     const message=document.createElement("p");
     message.className="caution";
     message.textContent="No prayer sections were returned by the source readers. "+(failures.join(" · ")||"Check your connection and reload.");
@@ -484,6 +491,7 @@ async function initialise(){
   });
   refreshGlobalControls();
   status.textContent=records.length+" sections ready · all collapsed · "+glossStatus+(failures.length?" · "+failures.length+" source issue(s)":"");
+  signalReader("siddur:reader-ready",{sectionCount:records.length,warningCount:failures.length,glossStatus:glossStatus});
   if(failures.length){
     const message=document.createElement("p");
     message.className="context-note";
@@ -493,6 +501,7 @@ async function initialise(){
 }
 initialise().catch(function(error){
   status.textContent="Reader setup failed: "+error.message;
+  signalReader("siddur:reader-error",{message:error.message});
   const message=document.createElement("p");
   message.className="caution";
   message.textContent="The integrated reader could not finish setting up. Check the connection and reload, or use the individual Shacharit readers from the Siddur home page. Technical detail: "+error.message;

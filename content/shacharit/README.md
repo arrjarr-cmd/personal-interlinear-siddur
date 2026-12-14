@@ -79,3 +79,16 @@ The routine is generated rather than fully human-proofread. Some sheva and qamat
 ### Second transliteration refinement — 14 December 2026
 
 A further targeted pass corrected furtive patach, consonantal ו after a pronounced vowel, and selected lexical / mobile-sheva forms across the Opening and Korbanot. The 33 generated long-passage blocks all passed the current Hebrew/transliteration alignment check. This remains a rules-based reading aid rather than a complete human pronunciation proofread; see the dated audit and sources for examples and limitations.
+
+
+## Incremental Davening Builder — 14 December 2026
+
+- **Build Your Shacharit:** davening-builder.html — a separate learning experience alongside the complete solo reader.
+- The builder loads learning-sunday-shacharit.html as its content source and extracts its existing section and passage blocks after the shared word-gloss renderer has run. It does not maintain a second copy of prayer text.
+- The service map is presented as the same 28 section landmarks as the integrated reader. Existing .segment and .unit blocks become individual learning passages; if a section has no such blocks, the section itself is retained as one fallback passage.
+- Each passage can be marked **Not started**, **Practising** or **Comfortable for davening**. Comfortable means the user can follow and say it with the supports they need; it does not mean rote memorisation.
+- The page offers a next suggested passage, a browsable service map and a cumulative review of all passages marked comfortable. The sequence is optional and users may start anywhere.
+- Progress and the six display-layer preferences are stored in browser-local storage. They do not synchronise between devices or accounts and may be erased when browser site data is cleared.
+- The existing solo reader remains the complete reference version. The builder is a companion and does not replace or edit its prayer content.
+- Offline cache: service-worker shell version personal-siddur-v10 includes the builder page, stylesheet and script; its integrated reader and all seven underlying source pages are also precached.
+- Status: first working learning-system implementation. The unit boundaries inherit the source reader's existing segment divisions and should be refined only where actual use reveals a passage that is too long or too fragmented.

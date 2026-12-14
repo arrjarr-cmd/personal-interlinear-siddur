@@ -73,3 +73,15 @@
 - Added explicit readings for selected mobile-sheva and conventional lexical forms, including vayevaka, sheterakhem, sheyekhaper, sheyehe, shav'ateinu, kor'einu, ne'ekhal, ha-kosht, nerd, khofnav, kodshei, and selected names / place names.
 - The same shared transliteration routine continues to drive phrase-level text and word-level pairing. No Hebrew prayer text, English translation, prayer order or reader layout was changed.
 - Static alignment check: all 33 automatically transliterated long-passage blocks still align to their Hebrew word sequences. This verifies the alignment mechanism, not the correctness of every word's pronunciation; human review of every token and comparison with the exact local Tehillat Hashem printing remain open.
+
+
+## Incremental davening pedagogy and architecture — 14 December 2026
+
+- Build a separate learning experience alongside the complete solo Shacharit reader. The complete reader remains the reference and fallback; the builder must not replace it or duplicate its prayer text.
+- Use the integrated solo reader as the source of truth. It already assembles the seven underlying Shacharit readers in liturgical order, removes minyan-dependent material, and runs the shared word-gloss renderer. The builder waits for that reader to finish and extracts its rendered sections and existing .segment / .unit blocks.
+- Preserve the reader's 28 higher-level service sections as navigation landmarks. Treat existing segment/unit boundaries as the initial passage sizes rather than imposing a fixed word count or splitting text arbitrarily. A source section without explicit segment blocks remains one fallback passage.
+- Use three editable states: Not started, Practising, and Comfortable for davening. Comfortable means the user can follow and say the passage with whatever supports remain helpful; it is not a claim of perfect memorisation.
+- Suggest a next passage while allowing browsing and skipping freely. Familiar material may be marked comfortable immediately; no schedule, streak, points, compulsory sequence or completion deadline is introduced.
+- The cumulative review contains all passages marked comfortable in their liturgical order, grouped under the existing service sections. This is a practical growing davening sequence, not a test.
+- Persist statuses, current focus and the six phrase/word display preferences in localStorage. State is browser-local, not account-synchronised; clearing site data may remove it. If storage is unavailable, keep the session usable and disclose that changes may not persist.
+- The builder's hidden same-origin iframe is a reuse mechanism, not a second text store. The integrated reader signals readiness only after its source assembly and word-gloss script have completed. The iframe loads the same cached local reader and source pages for offline use.

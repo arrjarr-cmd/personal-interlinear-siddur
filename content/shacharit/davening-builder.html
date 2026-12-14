@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f5ef">
+<meta name="description" content="A gentle, incremental way to learn and build up a personal Shacharit practice.">
+<link rel="icon" href="../../icons/siddur-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="davening-builder.css?v=1">
+<title>Build Your Shacharit · Personal Interlinear Siddur</title>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker">Personal Interlinear Siddur · Learning companion</div>
+    <h1>Build Your Shacharit</h1>
+    <p class="subtitle">Small, connected passages · the complete solo service · your own pace</p>
+    <nav class="header-links" aria-label="Siddur navigation">
+      <a href="../../index.html">← Siddur home</a>
+      <a href="learning-sunday-shacharit.html">Open the complete solo Shacharit reader</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro" aria-label="How this works">
+    <p><strong>Build a little at a time.</strong> Work on one meaningful passage, then bring it into the growing sequence you can comfortably daven. You can start anywhere and return whenever it suits you.</p>
+    <p><strong>Comfortable is not the same as memorised.</strong> Mark a passage comfortable when you can follow and say it with the supports you need. Keep the transliteration or word glosses available for as long as they help.</p>
+  </section>
+
+  <div id="loading-state" class="panel">
+    <strong>Preparing your Shacharit learning map…</strong>
+    <p class="subtitle">The builder is reusing the complete solo reader and its existing prayer text.</p>
+  </div>
+
+  <div id="builder-app" hidden>
+    <section class="overview" aria-labelledby="progress-heading">
+      <div class="progress-heading">
+        <strong id="progress-heading">Your growing davening</strong>
+        <span id="progress-count">0 of 0</span>
+      </div>
+      <progress id="comfortable-progress" max="1" value="0" aria-label="Passages marked comfortable"></progress>
+      <p id="progress-summary">0 comfortable for davening · 0 being practised</p>
+      <div class="suggestion">
+        <div class="suggestion-copy">
+          <small>Suggested next step</small>
+          <strong id="suggested-title">Finding the next passage…</strong>
+          <p id="suggested-caption" class="suggested-caption">A suggestion, not a required sequence.</p>
+        </div>
+        <button type="button" class="action-button primary" id="open-suggestion" disabled>Open next passage</button>
+      </div>
+    </section>
+
+    <nav class="mode-nav" aria-label="Learning views">
+      <button type="button" class="mode-button active" data-mode="study" aria-pressed="true">Learn a passage</button>
+      <button type="button" class="mode-button" data-mode="browse" aria-pressed="false">Browse Shacharit</button>
+      <button type="button" class="mode-button" data-mode="review" aria-pressed="false">Review comfortable material</button>
+    </nav>
+
+    <section class="display-controls" aria-labelledby="display-heading">
+      <p id="display-heading">Reading supports</p>
+      <div class="control-layout">
+        <fieldset class="layer-group">
+          <legend>Phrase-level</legend>
+          <div class="layer-options">
+            <label><input type="checkbox" data-layer-control="phrase-hebrew" checked> Hebrew</label>
+            <label><input type="checkbox" data-layer-control="phrase-transliteration" checked> Transliteration</label>
+            <label><input type="checkbox" data-layer-control="phrase-english" checked> English</label>
+          </div>
+        </fieldset>
+        <fieldset class="layer-group">
+          <legend>Word-level</legend>
+          <div class="layer-options">
+            <label><input type="checkbox" data-layer-control="word-hebrew" checked> Hebrew</label>
+            <label><input type="checkbox" data-layer-control="word-transliteration" checked> Transliteration</label>
+            <label><input type="checkbox" data-layer-control="word-english" checked> Gloss</label>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
+    <p id="builder-status" role="status" aria-live="polite">Loading source material…</p>
+
+    <section id="study-view" class="panel" aria-labelledby="lesson-title">
+      <div class="lesson-meta">
+        <span id="lesson-section"></span>
+        <span id="lesson-position"></span>
+      </div>
+      <h2 id="lesson-title">Your next passage</h2>
+      <div id="lesson-context"></div>
+      <span id="lesson-state" class="lesson-current-state">Not started</span>
+      <div id="lesson-content" class="prayer-content"></div>
+
+      <h3>Where is this passage for me?</h3>
+      <p class="subtitle">Choose the description that best reflects your current familiarity. You can change it at any time.</p>
+      <div class="status-actions" role="group" aria-label="Passage familiarity">
+        <button type="button" class="status-button" data-set-status="not-started" aria-pressed="false">Not started</button>
+        <button type="button" class="status-button" data-set-status="practising" aria-pressed="false">Practising</button>
+        <button type="button" class="status-button" data-set-status="comfortable" aria-pressed="false">Comfortable for davening</button>
+      </div>
+      <p id="status-confirmation" role="status" aria-live="polite"></p>
+      <div class="lesson-navigation">
+        <button type="button" class="action-button" id="previous-passage" disabled>Previous passage</button>
+        <button type="button" class="action-button primary" id="next-passage">Next not-yet-comfortable</button>
+      </div>
+    </section>
+
+    <section id="browse-view" class="panel" aria-labelledby="browse-heading" hidden>
+      <h2 id="browse-heading">Browse the service</h2>
+      <p class="subtitle">The sections and passages follow the existing solo Shacharit reader. Open any part of the service and choose where you would like to work.</p>
+      <div id="browse-sections"></div>
+    </section>
+
+    <section id="review-view" class="panel" aria-labelledby="review-heading" hidden>
+      <h2 id="review-heading">Your comfortable davening</h2>
+      <p class="subtitle">This brings together every passage you have marked comfortable, in the order it appears in Shacharit. It is your growing practice sequence, not a memorisation test.</p>
+      <p id="review-count" class="lesson-current-state">0 comfortable passages</p>
+      <div id="review-content"></div>
+    </section>
+  </div>
+
+  <p id="storage-note" class="footer-note">Progress is saved in this browser on this device.</p>
+  <p id="source-summary" class="footer-note"></p>
+  <p class="footer-note">Progress is stored locally in this browser only. It does not synchronise across devices or accounts; clearing this browser's site data may erase it. The complete solo reader remains available as a reference and fallback at all times.</p>
+  <div class="footer-note"><a href="learning-sunday-shacharit.html">Open the complete solo Shacharit reader</a> · <a href="../../index.html">Siddur home</a></div>
+</main>
+
+<button id="retry-builder" type="button" class="action-button wrap" hidden>Reload the learning map</button>
+<iframe id="source-reader" title="Existing complete solo Shacharit reader used as the content source" aria-hidden="true" tabindex="-1"></iframe>
+
+<script src="davening-builder.js?v=1"></script>
+</body>
+</html>

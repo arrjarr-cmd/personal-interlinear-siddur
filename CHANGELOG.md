@@ -1,3 +1,12 @@
+## 2026-12-14 — Incremental Davening Builder
+
+- Added a separate mobile-first **Build Your Shacharit** learning page. It reuses the complete solo reader's rendered content and existing passage boundaries rather than duplicating prayer text.
+- Added a gentle three-state familiarity tracker, suggested next passage, full service browser and cumulative review of passages marked comfortable.
+- Added independent phrase-level and word-level display controls for Hebrew, transliteration and English/glosses. Progress and display preferences persist locally in the browser.
+- Kept the complete solo reader as the full reference and fallback. Added a reader-ready signal for the builder without changing the reader's visible behaviour or prayer content.
+- Added the builder assets to the offline app shell and advanced the cache to personal-siddur-v10.
+- Documented the pedagogy, source-reuse architecture, progress semantics and browser-local storage limitation.
+
 ## 2026-12-12 — Focused gloss review and repository audit
 
 - Corrected a targeted set of clear English word-gloss errors, including unrelated senses and wrong parts of speech. This was not an exhaustive lexical review.

@@ -155,3 +155,14 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 - Verified JavaScript syntax and word-pairing alignment for all 33 automatically transliterated long-passage blocks.
 - Updated both reader references and the offline service-worker cache (`personal-siddur-v9`).
 - This improves the reading aid substantially but does not claim a full human pronunciation proofread. Local Tehillat Hashem edition remains unidentified; context-sensitive sheva / qamatz cases remain possible.
+
+
+## Incremental Davening Builder — 14 December 2026
+
+- A separate **Build Your Shacharit** page has been added alongside the complete solo Shacharit reader.
+- The builder reuses the integrated reader as its live source of truth, extracting the reader's 28 service sections and their existing segment/unit boundaries after phrase and word-level content has been assembled. Prayer text is not duplicated.
+- Initial learning states are Not started, Practising, and Comfortable for davening. The latter is explicitly a practical familiarity judgement, not a memorisation requirement.
+- The page includes a suggested next passage, full service browsing, cumulative review of comfortable passages, six independent text-layer controls and browser-local progress persistence.
+- Progress is local to the browser/device profile and is not synchronised. Clearing browser site data can erase it.
+- The full solo reader remains unchanged as the canonical reading experience and fallback. The builder is a working first version; passage sizing and day-to-day usability should be refined from actual use rather than speculative feature expansion.
+- Offline shell cache advanced to personal-siddur-v10; new builder assets and all existing source reader dependencies are precached.
