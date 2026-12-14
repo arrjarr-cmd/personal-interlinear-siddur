@@ -1948,14 +1948,14 @@
   // Conjunction vav: the root remains one word, but a hyphen makes the
   // spoken "ve-" / "u-" prefix easier to recognise.
   if(clusters.length>1&&first.base===VAV&&(first.marks||[]).includes(SHEVA)){
-   return "ve-"+transliterateClusters(clusters.slice(1),false);
+   return "ve-"+transliterateClusters(clusters.slice(1),true);
   }
   if(clusters.length>1&&first.base===VAV&&(first.marks||[]).includes(DAGESH)&&firstVowel===null){
-   return "u-"+transliterateClusters(clusters.slice(1),false);
+   return "u-"+transliterateClusters(clusters.slice(1),true);
   }
   // Definite article. A yod after heh marks a lexical form such as היה, not
   // the article, so it is left joined.
-  if(clusters.length>1&&first.base===HE&&firstVowel==="a"&&clusters[1].base!==YOD){
+  if(clusters.length>1&&first.base===HE&&(first.marks||[]).some(mark=>mark===0x05b7||mark===0x05b8)&&((clusters[1].marks||[]).includes(DAGESH)||[ALEF,HE,0x05d7,AYIN].includes(clusters[1].base))){
    return "ha-"+transliterateClusters(clusters.slice(1),false);
   }
   let out="";
@@ -1976,10 +1976,12 @@
    if(c.base===HE)consonant="h";
    else if(c.base===ALEF||c.base===AYIN)consonant="'";
    else if(c.base===SHIN)consonant=c.marks.includes(SIN_DOT)?"s":"sh";
+   else if(c.base===BET&&isWordInitial&&c.marks.includes(SHEVA))consonant="b";
    else if(hasDagesh&&DAGESH_HARD[c.base])consonant=DAGESH_HARD[c.base];
    else consonant=CONSONANT_MAP[c.base]||"";
-   if((c.base===ALEF||c.base===AYIN)&&(isWordInitial||isWordFinal))consonant="";
+   if((c.base===ALEF||c.base===AYIN)&&(i===0||isWordFinal))consonant="";
    if(isWordInitial&&c.marks.includes(SHEVA))vowel="e";
+   if(c.marks.includes(SHEVA)&&i>0&&(clusters[i-1].marks||[]).includes(SHEVA))vowel="e";
    const next=clusters[i+1];
    if(next&&next.base===YOD&&!next.marks.some(mark=>VOWEL_MAP[mark]!==undefined)&&!next.marks.includes(DAGESH)){
     if(vowel==="i"){i++;}
@@ -1994,7 +1996,13 @@
   "כָל":"khol",
   "לְכָל":"le-khol",
   "מִכָּל":"mi-kol",
-  "בְּכָל":"be-khol"
+  "בְּכָל":"be-khol",
+  "וְכָל":"ve-khol",
+  "הֲוָה":"havah",
+  "אַבַּיֵּי":"abaye",
+  "בְּנֵי":"bnei",
+  "וּבְנֵי":"u-vnei",
+  "הָיְתָה":"hayetah"
  };
  const translit=s=>{
   const input=String(s||"").normalize("NFC");
@@ -2002,8 +2010,10 @@
   if(TRANSLIT_OVERRIDES[lookup])return TRANSLIT_OVERRIDES[lookup];
   const clusters=clusterHebrewRun(input);
   const letters=clusters.filter(c=>!c.punct).map(c=>String.fromCodePoint(c.base)).join("");
-  if(letters==="יי"||letters==="יהוה"||letters==="אדני")return "adonai";
-  if(letters.endsWith("יי")&&letters.length>2){
+  const lastTwo=clusters.slice(-2);
+  const isVowelledName=letters.endsWith("יי")&&lastTwo.length===2&&(lastTwo[0].marks||[]).includes(SHEVA)&&(lastTwo[1].marks||[]).includes(0x05b8);
+  if(letters==="יהוה"||letters==="אדני"||(letters==="יי"&&isVowelledName))return "adonai";
+  if(isVowelledName&&letters.length>2){
    return transliterateClusters(clusters.slice(0,-2))+"-adonai";
   }
   if(input.includes(MAQAF_CHAR))return input.split(MAQAF_CHAR).map(part=>translit(part)).join("-");
