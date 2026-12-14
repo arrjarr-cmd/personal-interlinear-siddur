@@ -2026,7 +2026,31 @@
   "י":"yod",
   "יא":"yod-alef",
   "יב":"yod-bet",
-  "יג":"yod-gimel"
+  "יג":"yod-gimel",
+  "אַבְרָהָם":"Avraham",
+  "יִצְחָק":"Yitzchak",
+  "יַעֲקֹב":"Ya\u0027akov",
+  "מֹשֶׁה":"Moshe",
+  "אַהֲרֹן":"Aharon",
+  "יִשְׂרָאֵל":"Yisrael",
+  "מִצְרַיִם":"Mitzrayim",
+  "יְהוּדָה":"Yehudah",
+  "יְרוּשָׁלַיִם":"Yerushalayim",
+  "פַּרְעֹה":"Par\u0027oh",
+  "כְּנַעַן":"Kena\u0027an",
+  "אֱדוֹם":"Edom",
+  "מוֹאָב":"Moav",
+  "צִיּוֹן":"Tziyon",
+  "מֹרִיָּה":"Moriya",
+  "בְּאֵר":"Be\u0027er",
+  "רַבָּן":"Rabban",
+  "שִׁמְעוֹן":"Shimon",
+  "גַּמְלִיאֵל":"Gamliel",
+  "תּוֹרָה":"Torah",
+  "אֱלֹהִים":"Elohim",
+  "אֱלֹהֵינוּ":"Eloheinu",
+  "אֱלֹהֵי":"Elohei",
+  "אֵל":"El"
  }).map(([key,value])=>[key.normalize("NFC"),value]));
  const translit=s=>{
   const input=String(s||"").normalize("NFC");
