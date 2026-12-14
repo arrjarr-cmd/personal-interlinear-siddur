@@ -2008,7 +2008,25 @@
   "רִבִּי":"rabbi",
   "רַבִּי":"rabbi",
   "יִשְׁמָעֵאל":"yishmael",
-  "שָׁאוּל":"shaul"
+  "שָׁאוּל":"shaul",
+  "וַיֹּאמֶר":"vayomer",
+  "וַיֹּאמְרוּ":"vayomru",
+  "וַיֹּאמַר":"vayomar",
+  "וֵאלֹהֵי":"ve-Elohei",
+  "הַבְּכוֹר":"ha-bekhor",
+  "א":"alef",
+  "ב":"bet",
+  "ג":"gimel",
+  "ד":"dalet",
+  "ה":"he",
+  "ו":"vav",
+  "ז":"zayin",
+  "ח":"khet",
+  "ט":"tet",
+  "י":"yod",
+  "יא":"yod-alef",
+  "יב":"yod-bet",
+  "יג":"yod-gimel"
  }).map(([key,value])=>[key.normalize("NFC"),value]));
  const translit=s=>{
   const input=String(s||"").normalize("NFC");
@@ -2018,9 +2036,9 @@
   const letters=clusters.filter(c=>!c.punct).map(c=>String.fromCodePoint(c.base)).join("");
   const lastTwo=clusters.slice(-2);
   const isVowelledName=letters.endsWith("יי")&&lastTwo.length===2&&(!(lastTwo[0].marks||[]).some(mark=>VOWEL_MAP[mark]!==undefined)||(lastTwo[0].marks||[]).includes(SHEVA))&&(lastTwo[1].marks||[]).includes(0x05b8);
-  if(letters==="יהוה"||letters==="אדני"||(letters==="יי"&&isVowelledName))return "adonai";
+  if(letters==="יהוה"||letters==="אדני"||(letters==="יי"&&isVowelledName))return "Adonai";
   if(isVowelledName&&letters.length>2){
-   return transliterateClusters(clusters.slice(0,-2))+"-adonai";
+   return transliterateClusters(clusters.slice(0,-2))+"-Adonai";
   }
   if(input.includes(MAQAF_CHAR))return input.split(MAQAF_CHAR).map(part=>translit(part)).join("-");
   return transliterateClusters(clusters).toLowerCase();
