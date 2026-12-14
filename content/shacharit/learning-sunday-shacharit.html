@@ -444,7 +444,7 @@ function setupGlobalControls(){
 function loadWordGlosses(){
   return new Promise(function(resolve,reject){
     const script=document.createElement("script");
-    script.src="word-glosses.js?v=20261214b";
+    script.src="word-glosses.js?v=20261214c";
     script.onload=resolve;
     script.onerror=()=>reject(new Error("The shared word-gloss script could not be loaded"));
     document.head.appendChild(script);
