@@ -1995,7 +1995,14 @@
    }
    // Patach gnuva: at the end of a word, patach under ח / ע is
    // pronounced before the final guttural (e.g. koakh, mizbeakh, reiakh).
-   if(isWordFinal&&c.marks.includes(PATAH)&&(c.base===HET||c.base===AYIN)){
+   const precedingVowel=(()=>{
+    for(let j=i-1;j>=0;j--){
+     const prior=vowelOf(clusters[j].marks||[]);
+     if(prior)return prior;
+    }
+    return "";
+   })();
+   if(isWordFinal&&c.marks.includes(PATAH)&&(c.base===HET||c.base===AYIN||(c.base===HE&&hasDagesh))&&precedingVowel&&precedingVowel!=="a"){
     out+=(vowel||"a")+consonant;
     continue;
    }
@@ -2111,7 +2118,13 @@
   "לְרֵיחַ":"le-reiakh",
   "לְאַבְרָהָם":"le-Avraham",
   "וְנֶאֱמַר":"ve-ne'emar",
-  "וִירוּשָׁלָיִם":"vi-Yerushalayim"
+  "וִירוּשָׁלָיִם":"vi-Yerushalayim",
+  "וְהַעֲלֵהוּ":"ve-ha'alehu",
+  "שֶׁתְּרַחֵם":"sheterakhem",
+  "שֶׁיְּכַפֵּר":"sheyekhaper",
+  "שֶׁיְּהֵא":"sheyehe",
+  "שֶׁאֵין":"she-ein",
+  "שֶׁנֶּאֱמַר":"shene'emar"
  }).map(([key,value])=>[key.normalize("NFC"),value]));
  const translit=s=>{
   const input=String(s||"").normalize("NFC");
