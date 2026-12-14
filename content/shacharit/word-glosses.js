@@ -2002,7 +2002,13 @@
   "אַבַּיֵּי":"abaye",
   "בְּנֵי":"bnei",
   "וּבְנֵי":"u-vnei",
-  "הָיְתָה":"hayetah"
+  "הָיְתָה":"hayetah",
+  "בָהּ":"bah",
+  "בַבֹּקֶר":"ba-boker",
+  "רִבִּי":"rabbi",
+  "רַבִּי":"rabbi",
+  "יִשְׁמָעֵאל":"yishmael",
+  "שָׁאוּל":"shaul"
  }).map(([key,value])=>[key.normalize("NFC"),value]));
  const translit=s=>{
   const input=String(s||"").normalize("NFC");
