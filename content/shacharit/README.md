@@ -74,3 +74,8 @@ The integrated reader now retrieves each same-origin source page with `fetch()` 
 Long passages in `opening.html` use the shared rule-based pointed-Hebrew transliterator in `word-glosses.js`; the integrated solo Shacharit reader imports the same content and helper. This pass improves sheva and vowel-carrier handling, connected prefixes, Adonai rendering, selected qamatz forms, proper names and the Rabbi Yishmael list markers. It follows the project's practical Sephardic conventions, including `kh` for ח and fricative כ.
 
 The routine is generated rather than fully human-proofread. Some sheva and qamatz readings remain context-sensitive. Treat the pointed Hebrew and a reliable Chabad siddur as controlling when a pronunciation is uncertain. See `docs/SHACHARIT-OPENING-AUDIT.md` and `docs/SOURCES.md` for the scope and sources of this review.
+
+
+### Second transliteration refinement — 14 December 2026
+
+A further targeted pass corrected furtive patach, consonantal ו after a pronounced vowel, and selected lexical / mobile-sheva forms across the Opening and Korbanot. The 33 generated long-passage blocks all passed the current Hebrew/transliteration alignment check. This remains a rules-based reading aid rather than a complete human pronunciation proofread; see the dated audit and sources for examples and limitations.

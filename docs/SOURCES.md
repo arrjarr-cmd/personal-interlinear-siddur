@@ -157,3 +157,13 @@ The local communal Siddur Tehillat Hashem remains the practical reference. Its e
 - [Friends of the Upper East Side Jewish Community, Adon Olam transliteration](https://images.shulcloud.com/878/uploads/PDFs/ShabbatatHomeGuideFTJC-2020FINAL.pdf#page=26) — a supplementary conventional transliteration comparison for Adon Olam. It is not a source for the Chabad text.
 
 The new transliteration is a rule-based reading aid with a curated exception table, not a fully human-approved transcription. Pointed Hebrew and the Chabad siddur witness remain authoritative.
+
+
+## Context-sensitive transliteration checks — 14 December 2026
+
+- [Aleh Zayis, discussion of patach genuvah](https://alehzayis.com/wp-content/uploads/2022/11/Shabbos-Gilyon_%D7%A0%D7%97_Web-D.pdf#page=2) — describes the final ח / ע / הּ patach as being pronounced before the guttural, with examples including רֵיחַ and נֹחַ. Used as a grammar check for the final-guttural rule; it is not a source for siddur wording.
+- [Hebroni, Genesis 22:3](https://hebroni.com/breakdowns//bereshit-22-3-abraham-rises/) — gives the pointed verse and the transliteration `vayevaka` for וַיְבַקַּע. Used as an auxiliary lexical check for this biblical form; the pointed Hebrew in the project remains the controlling text.
+- [Rabbina, Vayera / Genesis 22:3](https://www.rabbina.com/en/parsha/vayera/) — a second transliteration witness for `vayevaka` in the Akeidah narrative.
+- [Ana B'Koach Kabbalah Study Chart](https://img1.wsimg.com/blobby/go/d569d894-6c19-465f-87bd-a2be20642797/downloads/AnaBKoachPDF.pdf) — auxiliary comparison for forms such as `ge'eh` and `shav'ateinu`. The project retains its own Sephardic conventions, notably `kh` for ח and fricative כ.
+
+These are pronunciation comparators only. The Chabad/Nusach Ari witness at Kvius page 3 remains the principal textual and sequence source; these external spellings do not change the liturgical nusach.

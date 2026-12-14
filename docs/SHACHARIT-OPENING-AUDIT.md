@@ -160,3 +160,24 @@ The pass adds or improves:
 Representative phrase checks included Adon Olam, the Akeidah narrative and prayers, Terumat HaDeshen, the Tamid, the incense verses, Pitum HaKetoret, Abaye's order, Ana BeKoach, Eizehu Mekoman and Rabbi Yishmael's principles. The Pitum readings were also spot-compared with [Rabbina's word-by-word Pitum HaKetoret transliteration](https://www.rabbina.com/en/tools/pitum-haketoret/). That page identifies an Edot HaMizrach text witness; it was used only as an auxiliary pronunciation comparator, not as the source for Chabad wording or order.
 
 **Limitations:** this was a rule-and-exception improvement with targeted phrase checks, not a human review of every word in all 33 blocks. Sheva and qamatz still require contextual judgement; gemination and some traditional pronunciations vary by reading tradition. No claim is made that every form is now perfect or formally collated against the user's unidentified local Tehillat Hashem printing. Browser/device rendering was not re-tested as part of this transliteration-only change; the reader's existing accessibility and layout were left untouched.
+
+
+## Second context-sensitive transliteration pass — 14 December 2026
+
+This pass focused on recurring phonological and lexical exceptions in the 33 long-passage blocks, rather than changing the Chabad Hebrew or the English translations.
+
+### Rules and lexical corrections
+
+- Added contextual furtive-patach handling for final ח / ע (and mappiq ה) when preceded by a non-/a/ vowel. Examples now include `mizbeakh`, `reiakh`, `koakh`, `boteakh` and `rokeakh`, rather than incorrectly placing the patach after the guttural.
+- Improved holam-vav handling where the preceding consonant already has its own vowel. This gives `avonoteinu` and `ba'avonoteinu`, not forms that omit the consonantal vav.
+- Corrected context-dependent items such as `vayevaka` (וַיְבַקַּע), `ne'ekhal`, `ve-ne'ekhalin`, `ma'akhal`, `kor'einu`, `shav'ateinu`, `sheterakhem`, `sheyekhaper`, `sheyehe`, `khofnav`, `kodshei`, `nerd` and `ha-kosht`.
+- Improved name and phrase forms including `Yishmael`, `vi-Yerushalayim`, `le-Avraham`, `ve-ne'emar` and `Tzeva'ot`.
+
+### Validation
+
+- The JavaScript helper parses successfully.
+- All 33 long-passage blocks were regenerated in a test harness from the actual pointed Hebrew in `opening.html`.
+- The word-pairing alignment routine returned a successful alignment for all 33 blocks; no block was rejected for transliteration/Hebrew mismatch.
+- Representative final-guttural, vav-holam, biblical, Mishnah, Aramaic and Ana BeKoach forms were checked individually.
+
+This remains a targeted, rule-and-exception review, not a word-by-word human pronunciation proofread of all 1,907 word occurrences. The exact local Siddur Tehillat Hashem printing remains unidentified, and sheva / qamatz can still require contextual judgement. The reader layout, accessibility controls and prayer content were not changed. Browser/device interaction testing was not performed in this pass.

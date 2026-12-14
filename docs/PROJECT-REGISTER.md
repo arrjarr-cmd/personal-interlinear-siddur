@@ -146,3 +146,12 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 - Updated the standalone and integrated reader helper references and service-worker cache (`personal-siddur-v8`).
 - The implementation is based on an MIT-licensed software reference, with notice recorded. Representative lines were spot-checked, including all principal stages of the new Opening. The Pitum pronunciation was compared selectively with a separate Edot HaMizrach transliteration witness.
 - This is a substantial quality improvement, not complete human review. Internal sheva and qamatz still require context-sensitive review; the exact local Tehillat Hashem edition remains unidentified. The current transliteration should be treated as a reading aid, not as a claim of fully verified pronunciation.
+
+
+## Second Shacharit Opening transliteration pass — 14 December 2026
+
+- Added context-sensitive final-guttural patach handling and refined the distinction between vowel-carrier and consonantal ו.
+- Added targeted lexical exceptions for difficult forms in the Akeidah, Tamid, Ketoret, Ana BeKoach, Abaye and Eizehu / Rabbi Yishmael passages.
+- Verified JavaScript syntax and word-pairing alignment for all 33 automatically transliterated long-passage blocks.
+- Updated both reader references and the offline service-worker cache (`personal-siddur-v9`).
+- This improves the reading aid substantially but does not claim a full human pronunciation proofread. Local Tehillat Hashem edition remains unidentified; context-sensitive sheva / qamatz cases remain possible.

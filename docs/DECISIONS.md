@@ -64,3 +64,12 @@
 - Local conventions: practical Sephardic-style reading; `kh` for ח and fricative כ; `k` for דגש כ; `tz` for צ; `sh` for שׁ and `s` for שׂ; the Divine Name is rendered `Adonai`.
 - Local rules and a curated exception dictionary address prefixes וְ / וּ, the definite article, the distinction between Alef and Ayin, selected qamatz-qatan forms, Divine Name spellings, biblical names, Abaye, and the Hebrew-letter labels in Rabbi Yishmael's list. Phrase transliteration and word-gloss alignment use the same routine.
 - The rule engine is improved but is not a complete human transliteration. Internal sheva and qamatz readings remain context-sensitive, and not every generated word has been individually checked against the exact local Siddur Tehillat Hashem printing. The pointed Hebrew remains the controlling text; mark remaining doubtful forms for review rather than asserting certainty.
+
+
+## Second context-sensitive transliteration pass — 14 December 2026
+
+- Added a rule for furtive patach (patach genuva): where a final ח / ע (and mappiq ה) bears patach after a preceding vowel other than /a/, the transliteration places the /a/ before the final guttural. This corrects families such as koakh, reiakh, rokeakh and mizbeakh. The rule is checked against the grammar references recorded in `docs/SOURCES.md`.
+- Refined holam-bearing ו: when the preceding consonant already carries a pronounced vowel, the ו is treated as consonantal rather than automatically as an /o/ vowel-carrier. This prevents עֲוֹנוֹת from becoming an inaccurate "aonot" and gives avonot / avonoteinu.
+- Added explicit readings for selected mobile-sheva and conventional lexical forms, including vayevaka, sheterakhem, sheyekhaper, sheyehe, shav'ateinu, kor'einu, ne'ekhal, ha-kosht, nerd, khofnav, kodshei, and selected names / place names.
+- The same shared transliteration routine continues to drive phrase-level text and word-level pairing. No Hebrew prayer text, English translation, prayer order or reader layout was changed.
+- Static alignment check: all 33 automatically transliterated long-passage blocks still align to their Hebrew word sequences. This verifies the alignment mechanism, not the correctness of every word's pronunciation; human review of every token and comparison with the exact local Tehillat Hashem printing remain open.
