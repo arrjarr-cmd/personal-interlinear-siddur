@@ -23,8 +23,8 @@ Build the minimum viable siddur that helps me participate confidently in my actu
 2. Ordinary Sunday Chabad Shacharit service map.
 3. Interlinear prayer text with independently toggleable Hebrew, transliteration and English layers, including the approved Shema section and working weekday Shacharit readers through Aleinu.
 4. A separate incremental davening builder that helps the user learn, track familiarity with, and cumulatively review meaningful passages from the complete solo reader.
-4. A separate optional post-prayer supplement: Six Remembrances and a practical daily Tehillim/Chitas guide.
-5. A simple responsive HTML application.
+5. A separate optional post-prayer supplement: Six Remembrances and a practical daily Tehillim/Chitas guide.
+6. A simple responsive HTML application.
 
 The local communal siddur is a large blue bilingual **Siddur Tehillat Hashem**. Exact edition/printing and some local customs remain to be confirmed. The local minyan uses Rashi Tefillin only; no Rabbeinu Tam sequence is part of the current practical scope.
 

@@ -3,7 +3,7 @@
   "use strict";
 
   const STORAGE_KEY = "personal-interlinear-siddur:davening-builder:v1";
-  const SOURCE_PAGE = "learning-sunday-shacharit.html?builder-source=1";
+  const SOURCE_PAGE = "learning-sunday-shacharit.html";
   const LAYERS = [
     { key: "phrase-hebrew", label: "Hebrew", group: "Phrase-level" },
     { key: "phrase-transliteration", label: "Transliteration", group: "Phrase-level" },
