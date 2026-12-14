@@ -82,9 +82,6 @@ footer{font-size:.85rem;color:var(--muted);padding:1rem 0 0}
     <p><strong>One page for personal Shacharit.</strong> This reader brings the prayer text from the existing Shacharit readers into one sequence. The source readers remain unchanged. Every section starts collapsed; expand the section you are using.</p>
     <p>The six controls below distinguish phrase-level text from word-level glosses. All six layers start visible. Global controls affect every section; the controls inside an expanded section affect that section alone.</p>
   </div>
-  <div class="caution">
-    <p><strong>Korbanot are not yet fully transcribed here.</strong> The current Opening reader includes the preparatory intention and Ma Tovu, but maps rather than reproduces the longer individual daily-offering and study passages (including the Tamid, Eizehu Mekoman and Rabbi Yishmael material). Use the corresponding section of your printed Chabad siddur for those readings; this page does not invent a replacement.</p>
-  </div>
   <div class="solo-flow">
     <p><strong>Solo continuity:</strong> after Yishtabach continue directly to the blessings of the Shema; after Emet Veyatziv say the silent Amidah; after its personal concluding prayers continue to Tachanun; then proceed to Ashrei and Uva Letzion, the Song of the Day, and the concluding personal prayers. Kaddish, Barchu and other minyan responses are not part of this reader.</p>
   </div>
@@ -289,7 +286,7 @@ function markLayers(root){
 function notesFor(group){
   const t=group.title;
   if(group.source==="opening" && /Preparatory prayer and Korbanot/i.test(t))
-    return "This section includes the Chabad personal study sequence: Akeidah, Terumat HaDeshen, the daily Tamid, Ketoret, Abaye’s order of service, Eizehu Mekoman and Rabbi Yishmael’s Beraita. These are personal readings, not minyan responses. Some accompanying prayers are omitted on days without Tachanun; follow the printed siddur’s day instructions. Skip Kaddish DeRabbanan when praying alone and continue to Hodu.";
+    return "This section includes the Chabad personal study sequence: the Akeidah with its two day-dependent prayers; Terumat HaDeshen; the Tamid Yehi Ratzon and daily offering; the incense passages and full Pitum HaKetoret; the three closing verses; Ve’arvah; Abaye’s order; Ana BeKoach; Baruch Shem; the final day-dependent Ribbon HaOlamim; Eizehu Mekoman; and Rabbi Yishmael’s principles. The Akeidah prayers, Tamid Yehi Ratzon and final Ribbon HaOlamim are omitted when Tachanun is not said; the biblical Akeidah and Tamid readings remain. These are personal readings, not minyan responses. Kaddish DeRabbanan is omitted when praying alone; continue to Hodu.";
   if(group.source==="opening" && /Closing Pesukei Dezimra/i.test(t))
     return "After Yishtabach continue directly to Yotzer Or. The minyan's Kaddish and Barchu stage is omitted when praying alone.";
   if(group.source==="amidah" && group.key==="silent-amidah")
@@ -447,7 +444,7 @@ function setupGlobalControls(){
 function loadWordGlosses(){
   return new Promise(function(resolve,reject){
     const script=document.createElement("script");
-    script.src="word-glosses.js?v=20261214a";
+    script.src="word-glosses.js?v=20261214b";
     script.onload=resolve;
     script.onerror=()=>reject(new Error("The shared word-gloss script could not be loaded"));
     document.head.appendChild(script);

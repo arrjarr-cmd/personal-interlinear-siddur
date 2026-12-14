@@ -1,6 +1,58 @@
 # Opening of Weekday Shacharit — Sequence Audit
 
-_Date: 12 December 2026 · Status: ordinary Sunday route integrated, with individual Korbanot readings retained as printed-siddur follow-along._
+_Date: 14 December 2026 · Status: Opening/Korbanot text transcribed and sequence checked against a Chabad Nusach Ari siddur witness; transliteration and lexical review remain working material._
+
+
+## Current Korbanot completion audit — 14 December 2026
+
+This update supersedes earlier dated notes below wherever they describe the Korbanot section as a printed-siddur follow-along or incomplete.
+
+### Passages now present
+
+- Akeidah remembrance prayer, Genesis 22:1–19, and distinct Akeidah closing Ribbono shel Olam prayer.
+- Terumat HaDeshen, the separate Tamid Yehi Ratzon, Numbers 28:1–8 daily Tamid and Leviticus 1:11.
+- Incense-introduction prayer; Exodus 30:34–36 and 30:7–8; complete Pitum HaKetoret (368 maneh, eleven spices and weights, and the additional substances).
+- Traditional preparation discussion: vetch lye, Cyprus wine and its alternative, Sodomite salt, smoke-raising herb, Jordan amber, prohibition on honey, preparation/grinding, half-batch rule, and teachings of Rabban Shimon ben Gamliel, Rabbi Natan, Rabbi Yehuda and Bar Kappara.
+- Three concluding verses, each printed three times; Ve’arvah; Abaye's order and its concluding verse; Ana BeKoach; Baruch Shem; the separate Ribbon HaOlamim before Eizehu Mekoman; Eizehu Mekoman and Rabbi Yishmael's thirteen principles.
+
+### Verified order and day-dependent omissions
+
+The Chabad Nusach Ari witness at [Kvius, Morning Prayer, page 3](https://kvius.com/siddur/chabad/3/) confirms the order of the new Ketoret close: three verses (each marked three times), Ve’arvah, Abaye, Ana BeKoach, Baruch Shem, the final Ribbon HaOlamim, and Eizehu Mekoman. The final Ribbon is not the Akeidah prayer; it is the supplication about the daily Tamid and incense service immediately before the Mishnah.
+
+The accompanying omission notes are distinct:
+1. The Akeidah remembrance and its closing prayer are omitted when Tachanun is not said. The Genesis 22 narrative remains.
+2. The Yehi Ratzon immediately before Numbers 28 is omitted when Tachanun is not said. The daily Tamid biblical passage remains.
+3. The final Ribbon HaOlamim before Eizehu Mekoman is omitted when Tachanun is not said.
+
+The three repeated verses are physically written out three times apiece, rather than relying on the reader to infer a repetition instruction.
+
+### Quality and verification status
+
+| Layer / test | Status |
+|---|---|
+| Hebrew text present | All passages listed above are present in opening.html. |
+| Chabad source check | New wording and sequence checked against Kvius's Chabad/Nusach Ari page 3 transcription. |
+| Physical local-edition collation | Not done; the user's exact blue bilingual Siddur Tehillat Hashem printing is still unidentified. |
+| Transliteration | Each new phrase uses the existing automatic pointed-Hebrew transliterator. It is mechanically generated, not human pronunciation-reviewed. The algorithm applies kh to ח and fricative כ and renders the Divine Name as Adonai. |
+| English line translations | Project-authored natural-sense translations are present for all new prayer units. Reviewed for coherence while entering the text, but not formally approved or independently audited line by line against the physical edition. |
+| Word glosses | Static scan: 669 Hebrew word occurrences across 12 Hebrew blocks in ten new prayer units; all forms resolve through the contextual dictionary, with no generic gloss fallback. The shared renderer creates Hebrew/transliteration/English cells from aligned words. This checks lexical coverage and mechanical alignment, not pronunciation or every grammatical nuance. |
+| Reader architecture | Opening text remains single-sourced in opening.html; the integrated reader imports it. Minyan-dependent Kaddish DeRabbanan, Kaddish and Barchu content remains filtered out of the solo page. |
+| Browser / device test | No live browser automation or Android device was available in this pass. HTML/source, import/filter logic, layer hooks, sequence and glossary coverage are checked statically; a rendered interaction and mobile-layout test remains outstanding. |
+
+### Remaining textual uncertainties
+
+- The exact modern botanical species represented by some incense names (especially onycha/צפורן, costus/קשט, the smoke-raising herb/מעלה עשן and Jordan amber/כפת הירדן) are not asserted as settled identifications. The English labels are conventional translations of the traditional terms.
+- The exact local Siddur Tehillat Hashem edition and any local page/printing variants remain unconfirmed.
+- New transliterations should receive a human read-aloud review before being labelled pronunciation-approved. The exact vocalisation of some Aramaic and Mishnaic expressions deserves particular attention.
+- The reader's English is a practical learning translation; it is not a formal scholarly translation or halachic ruling.
+
+### Sources for this update
+
+- [Kvius, Nusach Ari (Chabad), Morning Prayer, page 3](https://kvius.com/siddur/chabad/3/) — primary sequence and Hebrew transcription witness for this addition.
+- [Alter Rebbe, Shulchan Aruch HaRav, Orach Chaim 1](https://www.chabad.org/library/article_cdo/aid/3152639/jewish/Shulchan-Aruch-Chapter-1-Laws-Relating-to-Rising-in-Morning.htm) — daily sacrifices and Eizehu Mekoman.
+- [Alter Rebbe, Shulchan Aruch HaRav, Orach Chaim 48](https://www.chabad.org/library/article_cdo/aid/3285913/jewish/Shulchan-Aruch-Chapter-48-Recitation-of-Passage-Concerning-Daily-Burnt-Offering-together-with-Verses-Concerning-Shabbos-Offering.htm) — Tamid, incense, Abaye and final supplication context.
+
+---
 
 ## Current transliteration and word-gloss audit — 13 December 2026
 

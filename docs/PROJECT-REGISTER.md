@@ -128,3 +128,12 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 - Embedded data parse check: Shema 4 sections / 70 phrase units; Amidah 19 blessings / 40 phrase units. Static heading counts confirm 4 opening groups, 4 Sunday Tachanun groups after minyan-only exclusions, 3 Ashrei/Uva Letzion groups after Kaddish removal, 4 Song of the Day groups and 7 concluding groups. Expected integrated total: 28 sections.
 - The loading state now reports individual source failures and preserves partial content if one optional source cannot be retrieved. A generic “No prayer sections could be assembled” result is reserved for the genuine all-source failure case.
 - Rendered browser verification against the deployed live page remains unavailable in this environment; the next device-level confirmation is the user's reload of the updated page.
+
+
+## Shacharit Opening / Korbanot completion — 14 December 2026
+
+- Completed the Akeidah remembrance and closing prayers, Tamid Yehi Ratzon, incense introduction and scripture, full Pitum HaKetoret with its traditional preparation discussion, three repeated closing verses, and the remaining Chabad closing sequence through Eizehu Mekoman.
+- Live main history: `4027f516` (Akeidah and Tamid prayers), `d5e5698` (complete incense service), `a313082` (repeated verses and closing order). Each content commit was independently verified by re-fetching the live main branch.
+- The integrated solo reader continues to import opening.html as its source and filter minyan-dependent Kaddish/Barchu stages. The obsolete warning that Korbanot text was missing has been removed.
+- Text and order were checked against the Chabad/Nusach Ari Kvius page 3 witness. New phrase-level transliteration is mechanically generated from niqqud, not human-pronunciation-reviewed; translations and the word-gloss layer are working learner aids. Exact local Tehillat Hashem printing remains unconfirmed.
+- Static glossary audit: 669 Hebrew word occurrences across 12 Hebrew blocks (ten new prayer units), with dictionary entries supplied for all words; 12 of 12 blocks now have automatic transliteration and English. This is a coverage check, not human linguistic approval.

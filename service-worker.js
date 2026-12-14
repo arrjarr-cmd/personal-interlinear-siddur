@@ -1,4 +1,4 @@
-const CACHE_NAME = "personal-siddur-v6";
+const CACHE_NAME = "personal-siddur-v7";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -14,7 +14,7 @@ const APP_SHELL = [
   "./content/shacharit/song-of-day-sunday.html",
   "./content/shacharit/kaveh-aleinu.html",
   "./content/shacharit/word-glosses.js",
-  "./content/shacharit/word-glosses.js?v=20261214a",
+  "./content/shacharit/word-glosses.js?v=20261214b",
   "./reader-enhancements.js",
   "./reader-enhancements.js?v=20261212d"
 ];
