@@ -1,6 +1,6 @@
 # Opening of Weekday Shacharit — Sequence Audit
 
-_Date: 14 December 2026 · Status: Opening/Korbanot text transcribed and sequence checked against a Chabad Nusach Ari siddur witness; transliteration and lexical review remain working material._
+_Date: 14 December 2026 · Status: Opening/Korbanot text transcribed and sequence checked against a Chabad Nusach Ari siddur witness; a rule-based transliteration improvement has been implemented and spot-checked; comprehensive human pronunciation and lexical review remains outstanding._
 
 
 ## Current Korbanot completion audit — 14 December 2026
@@ -140,3 +140,23 @@ The deployed opening reader was rechecked after the shared helper fix and asset-
 A targeted glossary pass corrected clear English mismatches in common and biblical forms. It does not certify every contextual gloss. The current app tree, source decisions, publication evidence and remaining uncertainties are summarized in [the repository audit](REPOSITORY-AUDIT.md). Android behavior is user-confirmed but was not retested here.
 
 The following physical-world checks remain open: identify and compare with the exact local Siddur Tehillat Hashem printing, observe local pacing/posture/Kaddish placement, and seek local review where needed. The known transliteration/alignment gaps remain intentionally withheld pending source-based text review.
+
+
+## Transliteration quality pass — 14 December 2026
+
+The 33 long-passage transliteration blocks in the Opening reader no longer use the former crude character-by-character mapper. They now use the revised pointed-Hebrew routine in `word-glosses.js`, and the integrated solo reader imports that same source.
+
+The pass adds or improves:
+- Word-level vowel handling, including initial sheva heuristics and selected mobile-sheva cases.
+- Vocalised וְ / וּ prefixes and the definite article, with more readable hyphenation.
+- The distinction between Alef and Ayin in transliteration; common forms such as `vayomer`, `malakh` and `yireh` no longer receive spurious Alef apostrophes.
+- Vowel-carrier vav versus consonantal vav, notably forms such as `mitzvot`.
+- Explicit readings for selected qamatz/qamatz-qatan forms (`kol`, `khol`, `le-khol`, `mi-kol`, `be-khol`, `ve-khol`).
+- Consistent treatment of the Divine Name as `Adonai`; the Divine Name suffix is distinguished from lexical words such as Abaye.
+- Common biblical and rabbinic names, including Avraham, Yitzchak, Ya'akov, Moshe, Aharon, Yisrael, Abaye, Rabbi Yishmael, Shimon, Gamliel, Natan and Kappara.
+- Hebrew-letter labels in Rabbi Yishmael's thirteen principles, so they appear as Alef, Bet, Gimel, and so on rather than stray consonants.
+- Selected conventional spellings for forms that cannot be resolved reliably by general letter rules.
+
+Representative phrase checks included Adon Olam, the Akeidah narrative and prayers, Terumat HaDeshen, the Tamid, the incense verses, Pitum HaKetoret, Abaye's order, Ana BeKoach, Eizehu Mekoman and Rabbi Yishmael's principles. The Pitum readings were also spot-compared with [Rabbina's word-by-word Pitum HaKetoret transliteration](https://www.rabbina.com/en/tools/pitum-haketoret/). That page identifies an Edot HaMizrach text witness; it was used only as an auxiliary pronunciation comparator, not as the source for Chabad wording or order.
+
+**Limitations:** this was a rule-and-exception improvement with targeted phrase checks, not a human review of every word in all 33 blocks. Sheva and qamatz still require contextual judgement; gemination and some traditional pronunciations vary by reading tradition. No claim is made that every form is now perfect or formally collated against the user's unidentified local Tehillat Hashem printing. Browser/device rendering was not re-tested as part of this transliteration-only change; the reader's existing accessibility and layout were left untouched.

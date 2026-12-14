@@ -1,6 +1,6 @@
 # Project Register
 
-_Last updated: 2026-12-13_
+_Last updated: 2026-12-14_
 
 ## Purpose
 
@@ -137,3 +137,12 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 - The integrated solo reader continues to import opening.html as its source and filter minyan-dependent Kaddish/Barchu stages. The obsolete warning that Korbanot text was missing has been removed.
 - Text and order were checked against the Chabad/Nusach Ari Kvius page 3 witness. New phrase-level transliteration is mechanically generated from niqqud, not human-pronunciation-reviewed; translations and the word-gloss layer are working learner aids. Exact local Tehillat Hashem printing remains unconfirmed.
 - Static glossary audit: 669 Hebrew word occurrences across 12 Hebrew blocks (ten new prayer units), with dictionary entries supplied for all words; 12 of 12 blocks now have automatic transliteration and English. This is a coverage check, not human linguistic approval.
+
+
+## Shacharit Opening transliteration improvement — 14 December 2026
+
+- Replaced the crude letter-by-letter phrase transliteration with an improved rule-based pointed-Hebrew routine and a curated set of local exceptions in `word-glosses.js`.
+- Improved handling of sheva, וְ / וּ prefixes, vowel-carrier vav, Alef versus Ayin, qamatz-qatan exceptions, Divine Name spellings, proper names and Rabbi Yishmael's Hebrew-letter markers.
+- Updated the standalone and integrated reader helper references and service-worker cache (`personal-siddur-v8`).
+- The implementation is based on an MIT-licensed software reference, with notice recorded. Representative lines were spot-checked, including all principal stages of the new Opening. The Pitum pronunciation was compared selectively with a separate Edot HaMizrach transliteration witness.
+- This is a substantial quality improvement, not complete human review. Internal sheva and qamatz still require context-sensitive review; the exact local Tehillat Hashem edition remains unidentified. The current transliteration should be treated as a reading aid, not as a claim of fully verified pronunciation.

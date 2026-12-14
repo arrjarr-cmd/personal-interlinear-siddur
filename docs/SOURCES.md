@@ -148,3 +148,12 @@ The local communal Siddur Tehillat Hashem remains the practical reference. Its e
 - [Alter Rebbe, Shulchan Aruch HaRav, Orach Chaim 1](https://www.chabad.org/library/article_cdo/aid/3152639/jewish/Shulchan-Aruch-Chapter-1-Laws-Relating-to-Rising-in-Morning.htm) — the daily preparatory offerings and the place of Eizehu Mekoman in daily Torah study.
 - [Alter Rebbe, Shulchan Aruch HaRav, Orach Chaim 48](https://www.chabad.org/library/article_cdo/aid/3285913/jewish/Shulchan-Aruch-Chapter-48-Recitation-of-Passage-Concerning-Daily-Burnt-Offering-together-with-Verses-Concerning-Shabbos-Offering.htm) — daily offering and incense practice; Abaye's order and the Ribbon HaOlamim supplication are associated with the daily service.
 - Kvius identifies its Hebrew siddur text as a Wikisource witness; it is used as a Chabad-nusach transcription and sequence reference, not as a formal collation against the user's unidentified local Siddur Tehillat Hashem printing. The English translations in the reader are project-authored, not copied from the source.
+
+
+## Transliteration implementation and comparison witnesses — 14 December 2026
+
+- [SheppCrafd, hebrew-transliterate](https://github.com/SheppCrafd/hebrew-transliterate) — MIT-licensed software reference for generating Latin transliteration from pointed Hebrew. Used as an implementation starting point and adapted with the project's kh / tz / Adonai conventions and local lexical overrides. Its own documentation notes unresolved context-sensitive cases, including sheva and qamatz; it is not a source for prayer wording, nusach or halakhic practice. See `docs/THIRD-PARTY-NOTICES.md`.
+- [Rabbina, Pitum HaKetoret — full text with transliteration](https://www.rabbina.com/en/tools/pitum-haketoret/) — auxiliary word-by-word pronunciation comparator for the incense passage. The page identifies its text as Siddur Edot HaMizrach (Torat Emet 357 edition, compared with the Shaliehsaboo edition). It was used for spot-checking common pronunciations only; it does not supersede the Chabad/Nusach Ari Hebrew text witness at Kvius page 3.
+- [Friends of the Upper East Side Jewish Community, Adon Olam transliteration](https://images.shulcloud.com/878/uploads/PDFs/ShabbatatHomeGuideFTJC-2020FINAL.pdf#page=26) — a supplementary conventional transliteration comparison for Adon Olam. It is not a source for the Chabad text.
+
+The new transliteration is a rule-based reading aid with a curated exception table, not a fully human-approved transcription. Pointed Hebrew and the Chabad siddur witness remain authoritative.

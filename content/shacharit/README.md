@@ -67,3 +67,10 @@ The opening reader now has contextual glosses for common morning blessing and pr
 ### Reliability fix — integrated solo reader (13 December 2026)
 
 The integrated reader now retrieves each same-origin source page with `fetch()` and parses it with `DOMParser`; it no longer harvests content through hidden iframes. Shema and Amidah are explicitly rebuilt from the source readers' embedded prayer data, then the shared word-gloss renderer is loaded to populate individual word rows. This also allows the service worker's precached source pages to be used offline. Per-source fetch or parse errors are now reported individually while other successfully loaded sections remain available.
+
+
+### Transliteration for the Opening / Korbanot
+
+Long passages in `opening.html` use the shared rule-based pointed-Hebrew transliterator in `word-glosses.js`; the integrated solo Shacharit reader imports the same content and helper. This pass improves sheva and vowel-carrier handling, connected prefixes, Adonai rendering, selected qamatz forms, proper names and the Rabbi Yishmael list markers. It follows the project's practical Sephardic conventions, including `kh` for ח and fricative כ.
+
+The routine is generated rather than fully human-proofread. Some sheva and qamatz readings remain context-sensitive. Treat the pointed Hebrew and a reliable Chabad siddur as controlling when a pronunciation is uncertain. See `docs/SHACHARIT-OPENING-AUDIT.md` and `docs/SOURCES.md` for the scope and sources of this review.
