@@ -1902,6 +1902,7 @@
   */
  const HEBREW_BASE_RE=/[א-ת]/u;
  const DAGESH=0x05bc, SHIN_DOT=0x05c1, SIN_DOT=0x05c2, SHEVA=0x05b0;
+ const PATAH=0x05b7, HET=0x05d7;
  const VOWEL_MAP={
   0x05b0:"",0x05b1:"e",0x05b2:"a",0x05b3:"o",0x05b4:"i",
   0x05b5:"e",0x05b6:"e",0x05b7:"a",0x05b8:"a",0x05b9:"o",
@@ -1970,7 +1971,12 @@
    // sheva, however, vav is the consonant v (e.g. mitzvot).
    if(c.base===VAV){
     if(hasDagesh&&vowelOf(c.marks)===null){out+="u";continue;}
-    if(vowel==="o"&&!hasDagesh&&!((clusters[i-1]?.marks||[]).includes(SHEVA))){out+="o";continue;}
+    // Vav with holam is a vowel-carrier only when the preceding
+    // consonant has no vowel of its own. After a pronounced vowel it is
+    // consonantal, as in עֲוֹנוֹת (avonot), not simply "aonot".
+    const previousMarks=clusters[i-1]?.marks||[];
+    const previousVowel=vowelOf(previousMarks);
+    if(vowel==="o"&&!hasDagesh&&!previousMarks.includes(SHEVA)&&!previousVowel){out+="o";continue;}
    }
    let consonant;
    if(c.base===HE)consonant="h";
@@ -1986,6 +1992,12 @@
    if(next&&next.base===YOD&&!next.marks.some(mark=>VOWEL_MAP[mark]!==undefined)&&!next.marks.includes(DAGESH)){
     if(vowel==="i"){i++;}
     else if(vowel==="e"){vowel="ei";i++;}
+   }
+   // Patach gnuva: at the end of a word, patach under ח / ע is
+   // pronounced before the final guttural (e.g. koakh, mizbeakh, reiakh).
+   if(isWordFinal&&c.marks.includes(PATAH)&&(c.base===HET||c.base===AYIN)){
+    out+=(vowel||"a")+consonant;
+    continue;
    }
    out+=consonant+vowel;
   }
@@ -2075,7 +2087,31 @@
   "וְהַמֹּרִיָּה":"ve-ha-Moriya",
   "דְאַבָּא":"de-Abba",
   "אַבָּא":"Abba",
-  "וַיְדַבֵּר":"Vayedaber"
+  "וַיְדַבֵּר":"Vayedaber",
+  "וַיְבַקַּע":"vayevaka",
+  "עֲוֹנוֹת":"avonot",
+  "עֲוֹנוֹתֵינוּ":"avonoteinu",
+  "בַּעֲוֹנוֹתֵינוּ":"ba'avonoteinu",
+  "נֶאֱכָל":"ne'ekhal",
+  "וְנֶאֱכָלִין":"ve-ne'ekhalin",
+  "מַאֲכָל":"ma'akhal",
+  "בִּבְאֵר":"bi-Be'er",
+  "צְבָאוֹת":"Tzeva'ot",
+  "קָרְאֵנוּ":"kor'einu",
+  "נֵרְדְּ":"nerd",
+  "הַקֹּשְׁטְ":"ha-kosht",
+  "וְהַלְּבוֹנָה":"ve-ha-levonah",
+  "חָפְנָיו":"khofnav",
+  "בְּכֹחַ":"be-khoakh",
+  "גֵּאֶה":"ge'eh",
+  "שַׁוְעָתֵנוּ":"shav'ateinu",
+  "יִשְׁמָעֵאל":"Yishmael",
+  "לִמְנוּיָיו":"limnuyav",
+  "קָדְשֵׁי":"kodshei",
+  "לְרֵיחַ":"le-reiakh",
+  "לְאַבְרָהָם":"le-Avraham",
+  "וְנֶאֱמַר":"ve-ne'emar",
+  "וִירוּשָׁלָיִם":"vi-Yerushalayim"
  }).map(([key,value])=>[key.normalize("NFC"),value]));
  const translit=s=>{
   const input=String(s||"").normalize("NFC");
