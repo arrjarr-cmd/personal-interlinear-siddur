@@ -1991,7 +1991,7 @@
   }
   return out;
  };
- const TRANSLIT_OVERRIDES={
+ const TRANSLIT_OVERRIDES=Object.fromEntries(Object.entries({
   "כָּל":"kol",
   "כָל":"khol",
   "לְכָל":"le-khol",
@@ -2003,7 +2003,7 @@
   "בְּנֵי":"bnei",
   "וּבְנֵי":"u-vnei",
   "הָיְתָה":"hayetah"
- };
+ }).map(([key,value])=>[key.normalize("NFC"),value]));
  const translit=s=>{
   const input=String(s||"").normalize("NFC");
   const lookup=input.replace(/[\u0591-\u05af]/g,"").replace(/[,:;.!?׃״׳׀|]/g,"").trim();
@@ -2011,7 +2011,7 @@
   const clusters=clusterHebrewRun(input);
   const letters=clusters.filter(c=>!c.punct).map(c=>String.fromCodePoint(c.base)).join("");
   const lastTwo=clusters.slice(-2);
-  const isVowelledName=letters.endsWith("יי")&&lastTwo.length===2&&(lastTwo[0].marks||[]).includes(SHEVA)&&(lastTwo[1].marks||[]).includes(0x05b8);
+  const isVowelledName=letters.endsWith("יי")&&lastTwo.length===2&&(!(lastTwo[0].marks||[]).some(mark=>VOWEL_MAP[mark]!==undefined)||(lastTwo[0].marks||[]).includes(SHEVA))&&(lastTwo[1].marks||[]).includes(0x05b8);
   if(letters==="יהוה"||letters==="אדני"||(letters==="יי"&&isVowelledName))return "adonai";
   if(isVowelledName&&letters.length>2){
    return transliterateClusters(clusters.slice(0,-2))+"-adonai";
