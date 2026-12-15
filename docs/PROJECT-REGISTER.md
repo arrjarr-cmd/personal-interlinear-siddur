@@ -183,3 +183,13 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 - The view follows the source reader's passage and section order, shows the full existing phrase/word content, and opens each item in the normal learner to change its status. It refreshes through the existing progress-render path.
 - Extended the six independent layer controls to the new collection and versioned the builder assets; service-worker cache advanced to personal-siddur-v12.
 - Validation: JavaScript syntax and static filter/wiring checks passed. GitHub Actions local-link validation succeeded on commit `dff635eff4905447e6310cbcbbf35eb662b88827`; its output confirmed all local href/src targets exist across 17 HTML files. Pages publication was not independently verified: the site-only Pages workflow is manual-only, the repository Pages settings could not be read through the available GitHub interface, and the live page could not be fetched during this check. No Android/device interaction test is claimed.
+
+## Tap for Help and Meaning & Purpose — 15 December 2026
+
+- Added an optional **Tap for Help** presentation mode to the incremental builder. With it enabled, the existing transliteration, English meaning and available word glosses are hidden inside individual phrase disclosures, leaving the Hebrew as the immediate reading surface.
+- The six existing phrase/word layer controls remain master visibility settings. Tap for Help does not override a globally hidden layer.
+- Saved the new boolean preference alongside the existing browser-local builder state. Preserved the v1 storage key, existing statuses and saved progress; older saved objects default safely to Tap for Help off.
+- Added 28 concise, expandable **Meaning & Purpose** cards, one for each current Shacharit service section. Each explains the section's purpose, position in Shacharit and central idea. Cards are authored orientation notes, not translations or halachic rulings.
+- Cards are available in the individual learner and within service-section groups across Browse, Practising, Practising + Learned and comfortable-material review. Existing service notes remain separate.
+- Reused the canonical reader's rendered phrase nodes and passage data. No prayer text, transliteration or gloss was duplicated or changed. Builder asset references were versioned and the service-worker cache advanced to personal-siddur-v13.
+- Static checks cover JS parsing, preference persistence wiring, all 28 explanatory entries, display-layer precedence, rendering locations, unchanged storage key and synchronized offline asset references. Actual browser/device interaction remains a separate verification step.

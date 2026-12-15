@@ -1,4 +1,4 @@
-const CACHE_NAME = "personal-siddur-v12";
+const CACHE_NAME = "personal-siddur-v13";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -7,8 +7,8 @@ const APP_SHELL = [
   "./icons/siddur-mark.svg",
   "./content/shacharit/learning-sunday-shacharit.html",
   "./content/shacharit/davening-builder.html",
-  "./content/shacharit/davening-builder.css?v=3",
-  "./content/shacharit/davening-builder.js?v=3",
+  "./content/shacharit/davening-builder.css?v=4",
+  "./content/shacharit/davening-builder.js?v=4",
   "./content/shacharit/opening.html",
   "./content/shacharit/interlinear.html",
   "./content/shacharit/amidah.html",

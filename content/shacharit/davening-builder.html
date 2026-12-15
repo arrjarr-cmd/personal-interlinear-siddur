@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f7f5ef">
 <meta name="description" content="A gentle, incremental way to learn and build up a personal Shacharit practice.">
 <link rel="icon" href="../../icons/siddur-mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="davening-builder.css?v=3">
+<link rel="stylesheet" href="davening-builder.css?v=4">
 <title>Build Your Shacharit · Personal Interlinear Siddur</title>
 </head>
 <body>
@@ -79,6 +79,10 @@
           </div>
         </fieldset>
       </div>
+      <div class="tap-help-setting">
+        <label for="tap-for-help"><input type="checkbox" id="tap-for-help"> <strong>Tap for Help</strong></label>
+        <p>Keep the Hebrew in view. Open an individual phrase only when you need its transliteration, English meaning or word-by-word glosses.</p>
+      </div>
     </section>
 
     <p id="builder-status" role="status" aria-live="polite">Loading source material…</p>
@@ -144,6 +148,6 @@
 <button id="retry-builder" type="button" class="action-button wrap" hidden>Reload the learning map</button>
 <iframe id="source-reader" title="Existing complete solo Shacharit reader used as the content source" aria-hidden="true" tabindex="-1"></iframe>
 
-<script src="davening-builder.js?v=3"></script>
+<script src="davening-builder.js?v=4"></script>
 </body>
 </html>

@@ -167,3 +167,10 @@ The new transliteration is a rule-based reading aid with a curated exception tab
 - [Ana B'Koach Kabbalah Study Chart](https://img1.wsimg.com/blobby/go/d569d894-6c19-465f-87bd-a2be20642797/downloads/AnaBKoachPDF.pdf) — auxiliary comparison for forms such as `ge'eh` and `shav'ateinu`. The project retains its own Sephardic conventions, notably `kh` for ח and fricative כ.
 
 These are pronunciation comparators only. The Chabad/Nusach Ari witness at Kvius page 3 remains the principal textual and sequence source; these external spellings do not change the liturgical nusach.
+
+## Incremental davening builder: learning-oriented explanation
+
+- [Chabad.org, Tefillah — What it Means to Daven](https://www.chabad.org/library/article_cdo/aid/2313770/jewish/TefillahPrayers-What-it-Means-to-Daven.htm) — broad outline of Shacharit and the place of its main components. Used as an orientation source, alongside the Chabad siddur text.
+- [Chabad.org, Shulchan Aruch: Chapter 51 — Laws Relating to Prayers from Baruch SheAmar until Yishtabach](https://www.chabad.org/library/article_cdo/aid/3285916/jewish/Shulchan-Aruch-Chapter-51-Laws-Relating-to-Prayers-from-Baruch-SheAmar-until-Yishtabach.htm) — the meaning and place of Pesukei Dezimra as a bracket of scriptural praise.
+- [Chabad.org, Online Siddur with Commentary — Kavei El Hashem](https://www.chabad.org/torah-texts/1664011/Online-Siddur-with-Commentary/Conclusion-of-Shachrit/Kavei-El-Hashem) — Chabad siddur navigation for the concluding sequence, including Ein Kelokeinu, Pitum HaKetoret, Tana Devei Eliyahu, Amar Rabbi Elazar, Aleinu and the closing verses.
+- The concise section explanations in the builder are project-authored summaries of the prayer texts, the Chabad siddur order and the approved [Sunday Shacharit service map](SUNDAY-SHACHARIT-SERVICE-MAP.md). They are not copied translations, independent halachic rulings or a replacement for the user's local siddur and prayer leader.

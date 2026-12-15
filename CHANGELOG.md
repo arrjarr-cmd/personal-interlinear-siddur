@@ -1,3 +1,12 @@
+## 2026-12-15 — Tap for Help and Meaning & Purpose
+
+- Added optional **Tap for Help** mode to the incremental builder. Hebrew stays visible; each phrase can reveal its existing transliteration, English meaning and word-by-word glosses on demand.
+- Preserved the six global reading-layer controls as master switches and saved the new display preference without changing the existing storage key or progress states.
+- Added 28 expandable **Meaning & Purpose** cards covering each current service section, explaining its purpose, place in Shacharit and central idea.
+- Made the cards available in the learner and the section-grouped Browse, Practising, Practising + Learned and comfortable-material views.
+- Kept explanatory notes separate from the canonical prayer text, transliteration, word glosses and existing practical/context notes.
+- Advanced builder asset references and the offline service-worker cache to personal-siddur-v13. No prayer wording or liturgical sequence was changed.
+
 ## 2026-12-15 — Practising + Learned view
 
 - Added a fifth **Practising + Learned** view to Build Your Shacharit. It includes every passage marked Practising or Comfortable for davening (Learned) and excludes Not started.

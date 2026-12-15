@@ -94,3 +94,20 @@ h2{font-size:1.3rem;line-height:1.3;margin:.35rem 0 .7rem}
 .practice-passage-heading{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
 .practice-passage-heading .practice-passage-title{flex:1 1 12rem;min-width:0}
 .practice-passage-heading .progress-state{white-space:normal}
+
+.tap-help-setting{border-top:1px solid var(--line);margin-top:.7rem;padding:.65rem .15rem .1rem}
+.tap-help-setting label{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;cursor:pointer}
+.tap-help-setting input{width:1.15rem;height:1.15rem;accent-color:var(--accent)}
+.tap-help-setting p{font-size:.86rem;color:var(--muted);margin:.1rem 0 .2rem}
+.tap-help{margin:.55rem 0 .7rem}
+.tap-help summary{display:flex;align-items:center;min-height:44px;padding:.42rem .7rem;border:1px dashed var(--line);border-radius:8px;color:var(--accent);font-size:.88rem;font-weight:650;cursor:pointer;background:#faf9f5}
+.tap-help summary:focus-visible,.meaning-card summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tap-help-content{padding:.45rem .15rem .2rem}
+.tap-help-content>.layer-phrase-transliteration,.tap-help-content>.layer-phrase-english{margin:.35rem 0}
+.meaning-card{border:1px solid var(--line);border-radius:10px;background:#f7f6f1;margin:.65rem 0 .8rem;overflow:hidden}
+.meaning-card summary{display:flex;align-items:center;min-height:44px;padding:.55rem .75rem;color:var(--accent);font-weight:700;cursor:pointer}
+.meaning-card-body{padding:.05rem .8rem .7rem}
+.meaning-card-item{padding:.45rem 0}
+.meaning-card-item+.meaning-card-item{border-top:1px solid var(--line)}
+.meaning-card-label{display:block;color:var(--accent);font-size:.78rem;letter-spacing:.025em}
+.meaning-card-item p{margin:.12rem 0 .1rem;font-size:.92rem}

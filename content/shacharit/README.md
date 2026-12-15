@@ -92,3 +92,14 @@ A further targeted pass corrected furtive patach, consonantal ו after a pronoun
 - The existing solo reader remains the complete reference version. The builder is a companion and does not replace or edit its prayer content.
 - Offline cache: service-worker shell version personal-siddur-v10 includes the builder page, stylesheet and script; its integrated reader and all seven underlying source pages are also precached.
 - Status: first working learning-system implementation. The unit boundaries inherit the source reader's existing segment divisions and should be refined only where actual use reveals a passage that is too long or too fragmented.
+
+## Incremental learning companion
+
+The separate `davening-builder.html` page reuses the integrated solo reader as its content source. It offers individual passage learning, Practising-only and Practising + Learned collections, full-service browsing and comfortable-material review.
+
+Two optional supports now complement the six existing reading-layer controls:
+
+- **Tap for Help** keeps Hebrew visible and reveals the passage's existing transliteration, English meaning and word glosses one phrase at a time.
+- **Meaning & Purpose** cards give a short orientation to each service section: why it is there, where it sits in Shacharit and its central idea.
+
+These are learning aids; the canonical reader text and existing contextual/minyan notes remain unchanged.

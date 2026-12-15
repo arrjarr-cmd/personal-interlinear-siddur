@@ -42,6 +42,8 @@ The same six layers as the integrated reader are retained and independently cont
 
 All layers begin visible. The controls can be changed at any time and the preferences are saved locally. This permits a natural progression from full support to less support without requiring the user to hide a layer before marking a passage comfortable.
 
+**Tap for Help** is an optional display preference. When enabled, the existing transliteration, phrase-level English and associated word-gloss material for each Hebrew phrase are placed inside a collapsed disclosure. The Hebrew remains in view; opening one disclosure reveals only that phrase's existing support. The six global layer controls remain the master switches: a globally hidden layer stays hidden even after a phrase is opened. The preference is stored as an additional boolean in the existing v1 localStorage object; the key and existing statuses are unchanged.
+
 The builder does not invent a rigid practice routine. A useful optional session can be as simple as reading a new passage with all supports, repeating it with one support hidden, then reviewing the comfortable passages that precede it.
 
 ## Source reuse and order
@@ -98,7 +100,7 @@ No account, server, telemetry, streak, calendar schedule, points or deadline is 
 
 ## Offline behaviour
 
-The service-worker app-shell cache is currently personal-siddur-v12 and includes the builder HTML, CSS and JavaScript. Its source reader and all underlying Shacharit readers, including word-glosses.js, were already part of the app shell. The iframe therefore loads local same-origin pages and can use the same cached sources offline after the app shell has been installed/visited.
+The service-worker app-shell cache is currently personal-siddur-v13 and includes the builder HTML, CSS and JavaScript. Its source reader and all underlying Shacharit readers, including word-glosses.js, were already part of the app shell. The iframe therefore loads local same-origin pages and can use the same cached sources offline after the app shell has been installed/visited.
 
 ## Current limitations and sensible future refinement
 
@@ -113,6 +115,9 @@ The service-worker app-shell cache is currently personal-siddur-v12 and includes
 - Open the builder from the Siddur home page and from its direct page URL.
 - Confirm all 28 section landmarks and a non-zero passage count appear after loading.
 - Open a passage and verify pointed Hebrew, transliteration, English and word glosses display.
+- Enable **Tap for Help**; confirm Hebrew remains visible and each phrase's existing transliteration, meaning and word glosses are revealed only when its help disclosure is opened. Confirm the setting survives refresh and the six global layer controls still override individual disclosures.
+- Open **Meaning & Purpose** in the learner and in the expanded service-section groups; confirm each card describes purpose, place in Shacharit and central idea without replacing the source's contextual note or prayer text.
+- Confirm each of the 28 service sections receives the matching orientation card; unmatched/renamed section titles should safely show no mismatched card.
 - Toggle each of the six layers and confirm the controls operate independently.
 - Mark a passage practising, refresh, and confirm the status remains.
 - Mark one passage Practising and another Comfortable; confirm **Practising + Learned** includes both, excludes Not started, preserves section and passage order, and shows the existing Hebrew, transliteration, English and word-gloss content.
@@ -135,3 +140,21 @@ A fourth learning view, **Practising only**, complements the existing passage le
 The fifth view is a combined working sequence. “Learned” is an explanatory label for the existing **Comfortable for davening** state; it is not a fourth state and does not alter the localStorage schema or the `personal-interlinear-siddur:davening-builder:v1` key. The filter explicitly includes `practising` and `comfortable` and excludes `not-started`.
 
 The view is built from the same `sections` and `units` extracted from the integrated solo reader. It uses `passageClone()` for the complete existing presentation, preserves source order and service-section headings, shows the current status, and opens each passage in the normal learner. Status changes pass through the existing save-and-render path, which regenerates the combined list. The same six saved display preferences are applied to it. No prayer text, passage content, or new progress state is stored separately.
+
+## Tap for Help and Meaning & Purpose cards — 15 December 2026
+
+Two complementary learning supports are now part of the builder.
+
+### Tap for Help
+
+The Reading supports panel includes an optional **Tap for Help** setting. When enabled, the passage renderer gathers the existing phrase transliteration, phrase-level English and associated word-gloss material into a collapsed disclosure immediately after its Hebrew phrase. The user reveals support one phrase at a time rather than switching the whole passage to transliteration or English. Each disclosure is created from the same cloned source nodes; no transliteration, translation or gloss is copied into a second data store.
+
+The six global layer controls remain authoritative. If a layer is globally hidden, opening a phrase disclosure does not override that choice. The boolean preference is persisted alongside the existing progress/layer data under `personal-interlinear-siddur:davening-builder:v1`. Older saved objects without the new property safely default to off; no migration is needed.
+
+### Meaning & Purpose
+
+Each of the 28 current Shacharit service sections has a concise expandable card with three prompts: **Purpose**, **Place in Shacharit**, and **The heart of it**. The notes are orientation aids, not translations, source-text corrections or halachic rulings. They are matched against a distinctive part of the live section title; if a future title no longer matches, the card is omitted rather than attached to the wrong section.
+
+Cards are available in the individual passage learner and within expanded service-section groups in Browse, Practising, Practising + Learned and comfortable-material review. Existing contextual and minyan notes remain separate.
+
+The explanations are project-authored summaries informed by the Chabad siddur sequence, the approved Sunday service map, the reader's actual prayer text and the sources listed in `docs/SOURCES.md`. The broad structure of Shacharit and the role of Pesukei Dezimra are cross-checked against Chabad.org's prayer overview and Shulchan Aruch, chapter 51. The explanations deliberately remain short enough to be useful during learning rather than becoming a second commentary book.

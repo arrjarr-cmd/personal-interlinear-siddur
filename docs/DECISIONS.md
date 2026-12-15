@@ -92,3 +92,12 @@
 - Filtered learning views are projections of the integrated reader's extracted passage objects and shared status map. Do not duplicate prayer text or maintain separate lists that can drift out of sync.
 - The **Practising only** view remains strict. **Practising + Learned** includes Practising and Comfortable and excludes Not started; **Review comfortable material** remains comfortable-only. These views are complementary, not replacements for one another.
 - All passage-collection views preserve the integrated reader's liturgical order, service-section grouping, complete existing text/gloss presentation, and the six independent display-layer preferences. Passage titles return to the normal learner for progress changes.
+
+## Learning supports: phrase-level reveal and section orientation — 15 December 2026
+
+- Add features around the canonical reader output, not a duplicate prayer-data model. The existing rendered Hebrew, transliteration, translation and word-gloss nodes remain the only source for passage content.
+- **Tap for Help** is an optional display mode. Wrap the phrase's existing transliteration, English and related word-gloss content in a collapsed, accessible disclosure. Keep the Hebrew visible. The six global phrase/word controls remain authoritative, including when an individual disclosure is open.
+- Persist the Tap for Help preference as an additional boolean in the existing localStorage object. Preserve the key and all existing status values. Do not introduce another progress state.
+- **Meaning & Purpose** explanations are section-level metadata, separate from prayer content and from the source reader's practical/context notes. Use concise purpose, service-position and central-idea fields. Keep them optional/collapsible, and do not present them as translation or halachic ruling.
+- Match explanations to identifiable live section titles; omit a card on an unmatched title rather than attaching the wrong explanation after a source-order change.
+- Make the explanations accessible from the learner and expanded service-section views. Avoid permanently expanding long explanatory text in the reading surface.
