@@ -1,7 +1,7 @@
 # Incremental Davening Builder — Design and First Implementation
 
-**Date:** 14 December 2026  
-**Status:** Working first version  
+**Date:** 15 December 2026  
+**Status:** Working learning companion; five complementary views  
 **Entry point:** content/shacharit/davening-builder.html  
 **Canonical reference:** content/shacharit/learning-sunday-shacharit.html
 
@@ -13,14 +13,15 @@ The guiding distinction is practical familiarity versus perfect recall. A passag
 
 ## Chosen structure
 
-The experience has three levels:
+The experience combines service navigation with passage-level learning. Its five complementary views are:
 
 1. **Service sections** preserve the 28 landmarks already presented by the integrated solo reader. These provide context and make it possible to locate any passage in the actual service.
 2. **Learning passages** inherit the existing .segment and .unit blocks from the assembled reader. Their lengths therefore follow the source's prayer structure rather than an arbitrary word count. Where an existing section has no segment/unit card, it is kept as one fallback passage instead of being silently omitted.
 3. **Practising view** gathers only passages currently marked Practising, in liturgical order and under their service-section headings. Each passage can be opened directly in the learner to change its status.
 4. **Cumulative review** gathers every passage marked comfortable, in liturgical order and under its service-section heading. As familiarity grows, this becomes a longer practical sequence the user can daven.
+5. **Practising + Learned** gathers every passage marked Practising or Comfortable for davening, excluding Not started. It keeps the same liturgical order and service-section grouping, displays the existing full passage content, and opens each passage in the learner so its status can be changed.
 
-The builder suggests the current focus or next non-comfortable passage, but it does not lock later material. A dedicated Practising-only view displays only passages currently marked Practising and provides a direct route back to each passage's status controls. The user can browse the whole service, start with already-familiar passages, skip, reset or revisit at any time.
+The builder suggests the current focus or next non-comfortable passage, but it does not lock later material. The Practising-only view remains a strict filter; the combined view is a wider working sequence; and cumulative review remains the comfortable-only sequence. All three are projections of the same passage objects and saved status map, not separate text or progress stores. The user can browse the whole service, start with already-familiar passages, skip, reset or revisit at any time.
 
 ## Familiarity states
 
@@ -97,7 +98,7 @@ No account, server, telemetry, streak, calendar schedule, points or deadline is 
 
 ## Offline behaviour
 
-The service-worker app-shell cache is advanced to personal-siddur-v10 and includes the builder HTML, CSS and JavaScript. Its source reader and all underlying Shacharit readers, including word-glosses.js, were already part of the app shell. The iframe therefore loads local same-origin pages and can use the same cached sources offline after the app shell has been installed/visited.
+The service-worker app-shell cache is currently personal-siddur-v12 and includes the builder HTML, CSS and JavaScript. Its source reader and all underlying Shacharit readers, including word-glosses.js, were already part of the app shell. The iframe therefore loads local same-origin pages and can use the same cached sources offline after the app shell has been installed/visited.
 
 ## Current limitations and sensible future refinement
 
@@ -114,6 +115,9 @@ The service-worker app-shell cache is advanced to personal-siddur-v10 and includ
 - Open a passage and verify pointed Hebrew, transliteration, English and word glosses display.
 - Toggle each of the six layers and confirm the controls operate independently.
 - Mark a passage practising, refresh, and confirm the status remains.
+- Mark one passage Practising and another Comfortable; confirm **Practising + Learned** includes both, excludes Not started, preserves section and passage order, and shows the existing Hebrew, transliteration, English and word-gloss content.
+- Change a passage in the combined view by opening it in the learner; confirm the combined list refreshes immediately when its status changes, including when it is reset to Not started.
+- Toggle all six display layers while the combined view is visible and confirm each layer updates independently.
 - Mark a passage practising, open the Practising-only view, and confirm only practising passages appear in the right service section and order; open one to change its status.
 - Change a practising passage to comfortable or not started and confirm it disappears from the Practising-only view.
 - Mark a passage comfortable, open cumulative review, and confirm it appears in the right service section and order.
@@ -125,3 +129,9 @@ The service-worker app-shell cache is advanced to personal-siddur-v10 and includ
 ## Practising-only view — 15 December 2026
 
 A fourth learning view, **Practising only**, complements the existing passage learner, full service browser and comfortable-material review. It filters strictly to units whose saved state is Practising; Not started and Comfortable units are excluded. Results are grouped by existing service section and remain in the source reader's liturgical order. Each title opens the passage in the learner, where the user can change its state. The list is regenerated whenever statuses change, and the empty state explains how to populate it. It reuses the same rendered text and six layer preferences as the other views.
+
+## Practising + Learned view — 15 December 2026
+
+The fifth view is a combined working sequence. “Learned” is an explanatory label for the existing **Comfortable for davening** state; it is not a fourth state and does not alter the localStorage schema or the `personal-interlinear-siddur:davening-builder:v1` key. The filter explicitly includes `practising` and `comfortable` and excludes `not-started`.
+
+The view is built from the same `sections` and `units` extracted from the integrated solo reader. It uses `passageClone()` for the complete existing presentation, preserves source order and service-section headings, shows the current status, and opens each passage in the normal learner. Status changes pass through the existing save-and-render path, which regenerates the combined list. The same six saved display preferences are applied to it. No prayer text, passage content, or new progress state is stored separately.

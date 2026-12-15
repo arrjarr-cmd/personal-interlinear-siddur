@@ -1,3 +1,12 @@
+## 2026-12-15 — Practising + Learned view
+
+- Added a fifth **Practising + Learned** view to Build Your Shacharit. It includes every passage marked Practising or Comfortable for davening (Learned) and excludes Not started.
+- Preserved the existing three progress values and localStorage key. Learned is a view label for Comfortable, not a new state or data migration.
+- Reused the integrated reader's passage objects and normal passage renderer, preserving Shacharit order, service-section grouping, Hebrew, transliteration, English and word glosses.
+- Added visible status labels and direct links to the normal learner; changing a passage's status refreshes the combined view through the existing progress-render path.
+- Extended all six independent display-layer controls to the combined collection and added an explanatory empty state.
+- Advanced builder asset references and the service-worker cache to personal-siddur-v12. No prayer text or source-reader content was changed.
+
 ## 2026-12-15 — Practising-only view
 
 - Added a dedicated Practising only view to Build Your Shacharit, showing only passages currently marked Practising, grouped in Shacharit order.

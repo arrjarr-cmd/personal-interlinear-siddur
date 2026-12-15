@@ -56,4 +56,4 @@ The repository is public and the GitHub Pages site is live. The prior Pages buil
 
 ## Incremental davening
 
-Open content/shacharit/davening-builder.html to learn Shacharit gradually. The builder reuses the complete solo reader's prayer text, offers a next suggested passage and cumulative review, and saves familiarity states locally in the current browser. See the design note at docs/DAVENING-BUILDER-DESIGN.md for its learning model and limitations.
+Open content/shacharit/davening-builder.html to learn Shacharit gradually. The builder reuses the complete solo reader's prayer text, offers a suggested next passage, Practising-only and combined Practising + Learned views, full-service browsing and a comfortable-material review, and saves familiarity states locally in the current browser. See docs/DAVENING-BUILDER-DESIGN.md for its learning model and limitations.

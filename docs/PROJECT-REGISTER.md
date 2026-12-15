@@ -1,6 +1,6 @@
 # Project Register
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_
 
 ## Purpose
 
@@ -175,3 +175,11 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 - Each passage title opens that passage in the learner, where its status can be changed. The view refreshes automatically when progress changes, and an empty-state message explains how passages enter the list.
 - The view uses the existing passage renderer and the same six phrase/word display controls; no prayer text is duplicated.
 - Advanced the builder asset query versions and service-worker cache to v11 so returning users receive the updated offline page.
+
+## Practising + Learned view — 15 December 2026
+
+- Added a fifth view to **Build Your Shacharit**, combining all passages marked Practising or Comfortable for davening (Learned) while excluding Not started.
+- Preserved the three existing status values, the v1 localStorage key, existing browser-local progress and the canonical solo reader as the source of truth. No migration or prayer-text duplication was introduced.
+- The view follows the source reader's passage and section order, shows the full existing phrase/word content, and opens each item in the normal learner to change its status. It refreshes through the existing progress-render path.
+- Extended the six independent layer controls to the new collection and versioned the builder assets; service-worker cache advanced to personal-siddur-v12.
+- Validation for this milestone: JavaScript syntax and static filter/wiring checks; automated link workflow and Pages behavior are recorded separately after the commit. No Android/device interaction test is claimed.

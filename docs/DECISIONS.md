@@ -85,3 +85,10 @@
 - The cumulative review contains all passages marked comfortable in their liturgical order, grouped under the existing service sections. This is a practical growing davening sequence, not a test.
 - Persist statuses, current focus and the six phrase/word display preferences in localStorage. State is browser-local, not account-synchronised; clearing site data may remove it. If storage is unavailable, keep the session usable and disclose that changes may not persist.
 - The builder's hidden same-origin iframe is a reuse mechanism, not a second text store. The integrated reader signals readiness only after its source assembly and word-gloss script have completed. The iframe loads the same cached local reader and source pages for offline use.
+
+## Combined progress view — 15 December 2026
+
+- “Learned” is an explanatory label for the existing **Comfortable for davening** status, not a new stored state. Keep `not-started`, `practising` and `comfortable` as the only progress values, and preserve the existing localStorage key/schema unless a separately justified migration is approved.
+- Filtered learning views are projections of the integrated reader's extracted passage objects and shared status map. Do not duplicate prayer text or maintain separate lists that can drift out of sync.
+- The **Practising only** view remains strict. **Practising + Learned** includes Practising and Comfortable and excludes Not started; **Review comfortable material** remains comfortable-only. These views are complementary, not replacements for one another.
+- All passage-collection views preserve the integrated reader's liturgical order, service-section grouping, complete existing text/gloss presentation, and the six independent display-layer preferences. Passage titles return to the normal learner for progress changes.

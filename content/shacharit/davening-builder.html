@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f7f5ef">
 <meta name="description" content="A gentle, incremental way to learn and build up a personal Shacharit practice.">
 <link rel="icon" href="../../icons/siddur-mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="davening-builder.css?v=2">
+<link rel="stylesheet" href="davening-builder.css?v=3">
 <title>Build Your Shacharit · Personal Interlinear Siddur</title>
 </head>
 <body>
@@ -54,6 +54,7 @@
     <nav class="mode-nav" aria-label="Learning views">
       <button type="button" class="mode-button active" data-mode="study" aria-pressed="true">Learn a passage</button>
       <button type="button" class="mode-button" data-mode="practising" aria-pressed="false">Practising only</button>
+      <button type="button" class="mode-button" data-mode="practising-learned" aria-pressed="false">Practising + Learned</button>
       <button type="button" class="mode-button" data-mode="browse" aria-pressed="false">Browse Shacharit</button>
       <button type="button" class="mode-button" data-mode="review" aria-pressed="false">Review comfortable material</button>
     </nav>
@@ -119,6 +120,13 @@
       <div id="practising-content"></div>
     </section>
 
+    <section id="practising-learned-view" class="panel" aria-labelledby="practising-learned-heading" hidden>
+      <h2 id="practising-learned-heading">Practising and learned passages</h2>
+      <p class="subtitle">A combined sequence of passages marked Practising or Comfortable for davening (Learned). Not-started passages are left out. Open any passage in the learner to change its status.</p>
+      <p id="practising-learned-count" class="lesson-current-state">0 passages</p>
+      <div id="practising-learned-content"></div>
+    </section>
+
     <section id="review-view" class="panel" aria-labelledby="review-heading" hidden>
       <h2 id="review-heading">Your comfortable davening</h2>
       <p class="subtitle">This brings together every passage you have marked comfortable, in the order it appears in Shacharit. It is your growing practice sequence, not a memorisation test.</p>
@@ -136,6 +144,6 @@
 <button id="retry-builder" type="button" class="action-button wrap" hidden>Reload the learning map</button>
 <iframe id="source-reader" title="Existing complete solo Shacharit reader used as the content source" aria-hidden="true" tabindex="-1"></iframe>
 
-<script src="davening-builder.js?v=2"></script>
+<script src="davening-builder.js?v=3"></script>
 </body>
 </html>

@@ -20,9 +20,11 @@
   const browseView = document.getElementById("browse-view");
   const practisingView = document.getElementById("practising-view");
   const reviewView = document.getElementById("review-view");
+  const practisingLearnedView = document.getElementById("practising-learned-view");
   const lessonContent = document.getElementById("lesson-content");
   const practisingContent = document.getElementById("practising-content");
   const reviewContent = document.getElementById("review-content");
+  const practisingLearnedContent = document.getElementById("practising-learned-content");
   const units = [];
   const sections = [];
   let currentIndex = 0;
@@ -220,6 +222,7 @@
     updateStorageNote();
     renderBrowse();
     renderPractising();
+    renderPractisingLearned();
     renderReview();
   }
 
@@ -238,7 +241,7 @@
   }
 
   function setMode(mode) {
-    const views = { study: studyView, practising: practisingView, browse: browseView, review: reviewView };
+    const views = { study: studyView, practising: practisingView, "practising-learned": practisingLearnedView, browse: browseView, review: reviewView };
     Object.entries(views).forEach(([name, view]) => {
       view.hidden = name !== mode;
     });
@@ -380,6 +383,71 @@
     applyLayers(practisingContent);
   }
 
+  function renderPractisingLearned() {
+    if (!practisingLearnedContent) return;
+    practisingLearnedContent.replaceChildren();
+
+    const selectedSections = sections.map(section => ({
+      section: section,
+      units: section.units.filter(unit => {
+        const status = getStatus(unit);
+        return status === "practising" || status === "comfortable";
+      })
+    })).filter(item => item.units.length);
+
+    const total = selectedSections.reduce((sum, item) => sum + item.units.length, 0);
+    const practising = units.filter(unit => getStatus(unit) === "practising").length;
+    const comfortable = units.filter(unit => getStatus(unit) === "comfortable").length;
+    document.getElementById("practising-learned-count").textContent =
+      total + " passage" + (total === 1 ? "" : "s") +
+      " · " + practising + " practising · " + comfortable + " comfortable";
+
+    if (!total) {
+      const empty = document.createElement("p");
+      empty.className = "empty-state";
+      empty.textContent = "No passages are marked Practising or Comfortable for davening yet. In Learn a passage, mark any passage as Practising or Comfortable for davening and it will appear here.";
+      practisingLearnedContent.appendChild(empty);
+      return;
+    }
+
+    selectedSections.forEach(item => {
+      const details = document.createElement("details");
+      details.className = "review-group";
+      details.open = true;
+      const summary = document.createElement("summary");
+      summary.textContent = item.section.title + " · " + item.units.length +
+        " passage" + (item.units.length === 1 ? "" : "s");
+      details.appendChild(summary);
+
+      const body = document.createElement("div");
+      body.className = "review-group-body";
+      item.units.forEach(unit => {
+        const status = getStatus(unit);
+        const header = document.createElement("div");
+        header.className = "practice-passage-heading";
+
+        const heading = document.createElement("button");
+        heading.type = "button";
+        heading.className = "practice-passage-title";
+        heading.textContent = unit.title;
+        heading.setAttribute("aria-label", "Open " + unit.title + " in the passage learner");
+        heading.addEventListener("click", () => {
+          const index = units.findIndex(candidate => candidate.id === unit.id);
+          selectUnit(index);
+        });
+
+        const badge = document.createElement("span");
+        badge.className = "progress-state state-" + status;
+        badge.textContent = statusLabel(status);
+        header.append(heading, badge);
+        body.append(header, passageClone(unit));
+      });
+      details.appendChild(body);
+      practisingLearnedContent.appendChild(details);
+    });
+    applyLayers(practisingLearnedContent);
+  }
+
   function renderReview() {
     if (!reviewContent) return;
     reviewContent.replaceChildren();
@@ -444,9 +512,7 @@
         state.layers[key] = input.checked;
         saveState();
         lessonContent.querySelectorAll(".layer-" + key).forEach(el => { el.hidden = !input.checked; });
-        reviewContent.querySelectorAll(".layer-" + key).forEach(el => { el.hidden = !input.checked; });
-        applyLayers(lessonContent);
-        applyLayers(reviewContent);
+        [lessonContent, practisingContent, practisingLearnedContent, reviewContent].forEach(applyLayers);
       });
     });
   }
@@ -509,6 +575,7 @@
       button.addEventListener("click", () => {
         setMode(button.dataset.mode);
         if (button.dataset.mode === "practising") renderPractising();
+        if (button.dataset.mode === "practising-learned") renderPractisingLearned();
         if (button.dataset.mode === "review") renderReview();
       });
     });
