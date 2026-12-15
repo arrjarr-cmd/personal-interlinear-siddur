@@ -17,9 +17,10 @@ The experience has three levels:
 
 1. **Service sections** preserve the 28 landmarks already presented by the integrated solo reader. These provide context and make it possible to locate any passage in the actual service.
 2. **Learning passages** inherit the existing .segment and .unit blocks from the assembled reader. Their lengths therefore follow the source's prayer structure rather than an arbitrary word count. Where an existing section has no segment/unit card, it is kept as one fallback passage instead of being silently omitted.
-3. **Cumulative review** gathers every passage marked comfortable, in liturgical order and under its service-section heading. As familiarity grows, this becomes a longer practical sequence the user can daven.
+3. **Practising view** gathers only passages currently marked Practising, in liturgical order and under their service-section headings. Each passage can be opened directly in the learner to change its status.
+4. **Cumulative review** gathers every passage marked comfortable, in liturgical order and under its service-section heading. As familiarity grows, this becomes a longer practical sequence the user can daven.
 
-The builder suggests the current focus or next non-comfortable passage, but it does not lock later material. The user can browse the whole service, start with already-familiar passages, skip, reset or revisit at any time.
+The builder suggests the current focus or next non-comfortable passage, but it does not lock later material. A dedicated Practising-only view displays only passages currently marked Practising and provides a direct route back to each passage's status controls. The user can browse the whole service, start with already-familiar passages, skip, reset or revisit at any time.
 
 ## Familiarity states
 
@@ -113,7 +114,14 @@ The service-worker app-shell cache is advanced to personal-siddur-v10 and includ
 - Open a passage and verify pointed Hebrew, transliteration, English and word glosses display.
 - Toggle each of the six layers and confirm the controls operate independently.
 - Mark a passage practising, refresh, and confirm the status remains.
+- Mark a passage practising, open the Practising-only view, and confirm only practising passages appear in the right service section and order; open one to change its status.
+- Change a practising passage to comfortable or not started and confirm it disappears from the Practising-only view.
 - Mark a passage comfortable, open cumulative review, and confirm it appears in the right service section and order.
 - Browse to a later passage and confirm the suggested flow is optional.
 - Open the complete solo reader and confirm it continues to load and operate independently.
 - Visit the builder and integrated reader once online, then test both offline after the service worker has installed and cached the app shell.
+
+
+## Practising-only view — 15 December 2026
+
+A fourth learning view, **Practising only**, complements the existing passage learner, full service browser and comfortable-material review. It filters strictly to units whose saved state is Practising; Not started and Comfortable units are excluded. Results are grouped by existing service section and remain in the source reader's liturgical order. Each title opens the passage in the learner, where the user can change its state. The list is regenerated whenever statuses change, and the empty state explains how to populate it. It reuses the same rendered text and six layer preferences as the other views.

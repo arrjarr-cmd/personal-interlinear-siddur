@@ -166,3 +166,12 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 - Progress is local to the browser/device profile and is not synchronised. Clearing browser site data can erase it.
 - The full solo reader remains unchanged as the canonical reading experience and fallback. The builder is a working first version; passage sizing and day-to-day usability should be refined from actual use rather than speculative feature expansion.
 - Offline shell cache advanced to personal-siddur-v10; new builder assets and all existing source reader dependencies are precached.
+
+
+## Practising-only view — 15 December 2026
+
+- Added a dedicated **Practising only** view to Build Your Shacharit.
+- It displays only passages whose current status is Practising, grouped by their existing Shacharit service sections and shown in liturgical order. Passages marked Not started or Comfortable do not appear.
+- Each passage title opens that passage in the learner, where its status can be changed. The view refreshes automatically when progress changes, and an empty-state message explains how passages enter the list.
+- The view uses the existing passage renderer and the same six phrase/word display controls; no prayer text is duplicated.
+- Advanced the builder asset query versions and service-worker cache to v11 so returning users receive the updated offline page.

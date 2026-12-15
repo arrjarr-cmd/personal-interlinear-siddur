@@ -1,3 +1,10 @@
+## 2026-12-15 — Practising-only view
+
+- Added a dedicated Practising only view to Build Your Shacharit, showing only passages currently marked Practising, grouped in Shacharit order.
+- Made each passage directly openable in the learner so its status can be adjusted; the filtered list refreshes as progress changes.
+- Reused the existing prayer content, passage renderer and six text-layer controls. No prayer text was changed.
+- Versioned the builder assets and advanced the service-worker cache to v11 for updated offline use.
+
 ## 2026-12-14 — Incremental Davening Builder
 
 - Added a separate mobile-first **Build Your Shacharit** learning page. It reuses the complete solo reader's rendered content and existing passage boundaries rather than duplicating prayer text.

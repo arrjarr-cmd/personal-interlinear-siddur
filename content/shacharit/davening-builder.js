@@ -18,8 +18,10 @@
   const statusMessage = document.getElementById("builder-status");
   const studyView = document.getElementById("study-view");
   const browseView = document.getElementById("browse-view");
+  const practisingView = document.getElementById("practising-view");
   const reviewView = document.getElementById("review-view");
   const lessonContent = document.getElementById("lesson-content");
+  const practisingContent = document.getElementById("practising-content");
   const reviewContent = document.getElementById("review-content");
   const units = [];
   const sections = [];
@@ -217,6 +219,7 @@
       : "A suggestion, not a required sequence. You can choose any passage.";
     updateStorageNote();
     renderBrowse();
+    renderPractising();
     renderReview();
   }
 
@@ -235,7 +238,7 @@
   }
 
   function setMode(mode) {
-    const views = { study: studyView, browse: browseView, review: reviewView };
+    const views = { study: studyView, practising: practisingView, browse: browseView, review: reviewView };
     Object.entries(views).forEach(([name, view]) => {
       view.hidden = name !== mode;
     });
@@ -326,6 +329,55 @@
       details.appendChild(list);
       container.appendChild(details);
     });
+  }
+
+  function renderPractising() {
+    if (!practisingContent) return;
+    practisingContent.replaceChildren();
+
+    const practisingSections = sections.map(section => ({
+      section: section,
+      units: section.units.filter(unit => getStatus(unit) === "practising")
+    })).filter(item => item.units.length);
+
+    const total = practisingSections.reduce((sum, item) => sum + item.units.length, 0);
+    const count = document.getElementById("practising-count");
+    count.textContent = total + " passage" + (total === 1 ? "" : "s") + " being practised";
+
+    if (!total) {
+      const empty = document.createElement("p");
+      empty.className = "empty-state";
+      empty.textContent = "Nothing is marked Practising at the moment. When you mark a passage as Practising, it will appear here.";
+      practisingContent.appendChild(empty);
+      return;
+    }
+
+    practisingSections.forEach(item => {
+      const details = document.createElement("details");
+      details.className = "review-group";
+      details.open = true;
+      const summary = document.createElement("summary");
+      summary.textContent = item.section.title + " · " + item.units.length + " being practised";
+      details.appendChild(summary);
+
+      const body = document.createElement("div");
+      body.className = "review-group-body";
+      item.units.forEach(unit => {
+        const heading = document.createElement("button");
+        heading.type = "button";
+        heading.className = "practice-passage-title";
+        heading.textContent = unit.title;
+        heading.setAttribute("aria-label", "Open " + unit.title + " in the passage learner");
+        heading.addEventListener("click", () => {
+          const index = units.findIndex(candidate => candidate.id === unit.id);
+          selectUnit(index);
+        });
+        body.append(heading, passageClone(unit));
+      });
+      details.appendChild(body);
+      practisingContent.appendChild(details);
+    });
+    applyLayers(practisingContent);
   }
 
   function renderReview() {
@@ -456,6 +508,7 @@
     document.querySelectorAll("[data-mode]").forEach(button => {
       button.addEventListener("click", () => {
         setMode(button.dataset.mode);
+        if (button.dataset.mode === "practising") renderPractising();
         if (button.dataset.mode === "review") renderReview();
       });
     });
