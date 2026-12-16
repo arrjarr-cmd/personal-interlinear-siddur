@@ -101,3 +101,12 @@
 - **Meaning & Purpose** explanations are section-level metadata, separate from prayer content and from the source reader's practical/context notes. Use concise purpose, service-position and central-idea fields. Keep them optional/collapsible, and do not present them as translation or halachic ruling.
 - Match explanations to identifiable live section titles; omit a card on an unmatched title rather than attaching the wrong explanation after a source-order change.
 - Make the explanations accessible from the learner and expanded service-section views. Avoid permanently expanding long explanatory text in the reading surface.
+
+
+## Static-site packaging and offline cache discipline — 16 December 2026
+
+- Keep the application as plain HTML, CSS and JavaScript; a repository-wide polish is not a reason to introduce a framework, bundler or backend.
+- Keep shared script URLs and service-worker cache entries aligned. Where existing readers still request different reader-helper URL variants, retain those cache entries until the consuming pages are deliberately standardised.
+- Include the main linked prayer and learning pages in the service-worker app shell; continue caching other same-origin pages when users open them online.
+- Any optional Pages artifact must include every local runtime asset required by its HTML, including the shared reader helper, learning-builder styles/scripts and linked pronunciation key.
+- Treat cache version changes as part of an asset/shell change. Browser-local learning data must remain independent of service-worker cache updates.
