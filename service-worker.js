@@ -1,10 +1,12 @@
-const CACHE_NAME = "personal-siddur-v13";
+const CACHE_NAME = "personal-siddur-v14";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./offline.html",
   "./manifest.webmanifest",
   "./icons/siddur-mark.svg",
+  "./content/tefillin-guide-v1.0.html",
+  "./content/shacharit/service-map.html",
   "./content/shacharit/learning-sunday-shacharit.html",
   "./content/shacharit/davening-builder.html",
   "./content/shacharit/davening-builder.css?v=4",
@@ -16,8 +18,9 @@ const APP_SHELL = [
   "./content/shacharit/ashrei-uva-letzion.html",
   "./content/shacharit/song-of-day-sunday.html",
   "./content/shacharit/kaveh-aleinu.html",
-  "./content/shacharit/word-glosses.js",
   "./content/shacharit/word-glosses.js?v=20261214d",
+  "./content/post-prayer/six-remembrances.html",
+  "./content/post-prayer/daily-tehillim.html",
   "./reader-enhancements.js",
   "./reader-enhancements.js?v=20261212d"
 ];
