@@ -29,12 +29,13 @@ jobs:
           enablement: true
       - name: Prepare public site files
         run: |
-          mkdir -p _site/content/shacharit _site/content/post-prayer _site/icons
-          cp index.html offline.html manifest.webmanifest service-worker.js _site/
+          mkdir -p _site/content/shacharit _site/content/post-prayer _site/icons _site/docs
+          cp index.html offline.html manifest.webmanifest service-worker.js reader-enhancements.js _site/
           cp content/tefillin-guide.html content/tefillin-guide-v1.0.html _site/content/
-          cp content/shacharit/*.html content/shacharit/word-glosses.js _site/content/shacharit/
+          cp content/shacharit/*.html content/shacharit/*.css content/shacharit/*.js _site/content/shacharit/
           cp content/post-prayer/*.html _site/content/post-prayer/
           cp icons/siddur-mark.svg _site/icons/
+          cp docs/PRONUNCIATION-GUIDE.md _site/docs/
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:

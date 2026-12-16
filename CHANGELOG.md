@@ -1,3 +1,10 @@
+## 2026-12-16 — Repository-wide tidy and offline reliability
+
+- Updated the six Shacharit pages that still referenced the previous `word-glosses.js` URL so they load the current shared renderer version.
+- Rebuilt the service-worker app shell with one current word-gloss asset entry, added the linked Tefillin guide, service map and post-prayer supplements, and advanced the cache to personal-siddur-v14. Existing reader-helper URL variants remain cached because current pages still request both.
+- Corrected the optional Pages artifact: it now includes the shared reader helper, the builder's CSS and JavaScript, and the pronunciation guide linked by the site.
+- Refined keyboard focus visibility on the home-page cards and brought the builder and integrated reader's small navigation/display controls to consistent 44-pixel minimum touch targets.
+- Refreshed the README and project records. Prayer wording, translations, transliteration, ordering, the canonical reader source, the three progress states and the existing local-storage key/preferences were left unchanged.
 ## 2026-12-15 — Tap for Help and Meaning & Purpose
 
 - Added optional **Tap for Help** mode to the incremental builder. Hebrew stays visible; each phrase can reveal its existing transliteration, English meaning and word-by-word glosses on demand.

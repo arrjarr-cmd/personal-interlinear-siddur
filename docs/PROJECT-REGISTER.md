@@ -1,6 +1,6 @@
 # Project Register
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_
 
 ## Purpose
 
@@ -193,3 +193,12 @@ Approval remains meaningful: do not label new prayer content approved or issue a
 - Cards are available in the individual learner and within service-section groups across Browse, Practising, Practising + Learned and comfortable-material review. Existing service notes remain separate.
 - Reused the canonical reader's rendered phrase nodes and passage data. No prayer text, transliteration or gloss was duplicated or changed. Builder asset references were versioned and the service-worker cache advanced to personal-siddur-v13.
 - Static checks cover JavaScript parsing, preference persistence wiring, all 28 explanatory entries, display-layer precedence, rendering locations, the unchanged storage key and synchronized offline asset references. GitHub Actions local-link validation passed on commit `e5c9756beb7db3458defe6d0fb6140b3c39f8b6d`; the checker confirmed all local href/src targets exist across 17 HTML files. The published Pages page could not be independently fetched during this check, and no rendered browser or Android interaction test is claimed.
+
+## Repository-wide finishing pass — 16 December 2026
+
+- Audited the live `main` branch at starting commit `a22c461840f6fac8a31032b38205cb7124030996`; it matched the supplied reference commit.
+- Standardised the shared word-gloss URL across all Shacharit readers that use it and changed the service-worker app shell to cache the current renderer once. The shell now precaches the linked Rashi Tefillin guide, Sunday service map, Shacharit readers and post-prayer supplements; the cache is `personal-siddur-v14`.
+- Corrected the optional Pages artifact so it contains the shared reader helper, builder CSS/JavaScript and the pronunciation guide referenced by the application.
+- Made small accessibility refinements to focus indication and touch-target sizing. No new framework, dependency, prayer content or learning feature was introduced.
+- Preserved the canonical solo reader as the builder's source, all six independent display layers, Tap for Help, Meaning & Purpose, the five learning views, the three familiarity values, and `personal-interlinear-siddur:davening-builder:v1` including its saved Tap for Help preference.
+- No prayer text, transliteration, translation, gloss or liturgical order was edited. The Maariv archive and earlier Tefillin guide were retained.

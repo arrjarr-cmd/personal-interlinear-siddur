@@ -1,4 +1,8 @@
-# Repository audit — 12 December 2026
+# Repository audit — historical baseline (12 December 2026) and follow-up (16 December 2026)
+
+> The first audit below is a dated snapshot. Its branch names, commit references, file counts and deployment run numbers describe the repository at that time, not the current branch. The current follow-up is recorded after it.
+
+## Historical baseline — 12 December 2026
 
 ## Scope and method
 
@@ -31,3 +35,34 @@ The current default branch is `main`, at `61d2295b6d1bd6fe6ce9e3a2e15b8a271c19cf
 ## Practical next work
 
 Keep the exact-printing comparison and observation of local service customs deferred until they can be done in the physical setting. Online work that can proceed safely is targeted glossary review, source-based review of the withheld transliteration, and continued link/accessibility checks after changes. Preserve the established Chabad Hebrew and settled scope unless a source provides evidence for a correction.
+
+
+## Current repository-wide follow-up — 16 December 2026
+
+### Scope and starting state
+
+Fetched the current public repository and recursively inspected the live `main` tree before editing. The starting branch head was `a22c461840f6fac8a31032b38205cb7124030996`, exactly matching the handover reference. The tree contained 50 files: 17 HTML pages and 22 Markdown documents, with the remainder comprising scripts, styles, workflows, the manifest and icon.
+
+The app remains a deliberately small static site. The complete solo Shacharit reader is still the canonical prayer-text source; the builder still extracts its rendered passage nodes rather than maintaining a second prayer-text catalogue.
+
+### Findings and changes
+
+- Six Shacharit readers were still requesting the older word-gloss query version even though the shared renderer had since been updated. Their references now match the current `word-glosses.js?v=20261214d` used by the canonical reader.
+- The service-worker shell previously omitted the home-linked Rashi Tefillin guide, service map and post-prayer supplements. These are now part of the initial offline shell, and the cache advances to `personal-siddur-v14`. The exact reader-helper URLs requested by existing pages remain in the shell; the stale duplicate word-gloss entry was removed.
+- The optional Pages Actions artifact copied HTML and the word-gloss script, but omitted the builder's CSS/JavaScript, the shared reader helper and the pronunciation guide linked by the site. Its packaging commands now include those assets. The workflow remains manual-only; it was not manually dispatched during this cleanup.
+- Improved home-card keyboard focus visibility and aligned small touch controls in the learning builder and integrated solo reader to a 44-pixel minimum.
+- Removed no historical or editorial files. The older Tefillin working guide and the Maariv v1.0 archive remain intact.
+
+### Invariants checked by source inspection
+
+The following were left intact: the Chabad Hebrew and liturgical order; the practical Sephardic transliteration convention; the canonical solo-reader source; the six independent builder display layers; Tap for Help and its saved preference; all 28 Meaning & Purpose entries; the five learning views; the three progress values; and the existing `personal-interlinear-siddur:davening-builder:v1` local-storage key. No prayer text, translation, transliteration or gloss content was changed.
+
+### Validation boundaries
+
+The starting `main` commit had successful GitHub Actions runs for local link validation and Pages build/deployment. New pushes of the cleanup commits trigger those repository workflows again; their resulting statuses are the deployment evidence for this follow-up. JavaScript syntax is checked separately. The connected GitHub interface does not provide a local browser or Android interaction session, and no such interaction test is claimed here. Source inspection is not a substitute for testing actual disclosure, keyboard, touch, offline and storage behaviour in a browser.
+
+The live Pages publishing source remains not independently readable through the connected GitHub settings interface. Successful Pages build/deployment run status confirms the build workflow result, not the setting selected in the repository's Pages configuration. The optional manual workflow was corrected but not run because that would publish its artifact to the configured production site.
+
+### Remaining work deliberately deferred
+
+No attempt was made to re-audit every lexical gloss, compare the text against the exact local Siddur Tehillat Hashem printing, resolve room-specific minhagim, or redesign the prayer text layouts wholesale. Those require separate textual evidence or practical observation. The cleanup favours reliability and consistency over a broad architectural rewrite.
